@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:17:44+00:00",
+ "updated": "2026-12-06T19:19:23+00:00",
  "items": [
   {
    "cat": "pokemon",
@@ -347,34 +347,34 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 11.0,
-     "7d": -21.7,
-     "30d": -11.5,
+     "1d": 0.0,
+     "7d": 0.8,
+     "30d": -5.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -20.5,
+     "1d": 0.0,
      "7d": -20.0,
-     "30d": -14.7,
+     "30d": 41.0,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -9.3,
-     "now": 320.45,
-     "base": 348.75,
+     "pct": 0.8,
+     "now": 355.85,
+     "base": 362.19,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 34.88
+     "floor": 36.22
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 7.3,
-     "now": 32776.71,
-     "base": 30550.0,
+     "pct": -20.0,
+     "now": 26072.96,
+     "base": 31260.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 3055.0
+     "floor": 3126.0
     }
    }
   },
@@ -740,9 +740,9 @@
      "flag": "SPIKE_WATCH",
      "pct": 30.2,
      "now": 96.96,
-     "base": 80.12,
+     "base": 79.22,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.01
+     "floor": 7.92
     },
     "PSA 10": {
      "flag": "normal",
@@ -1124,9 +1124,9 @@
      "flag": "normal",
      "pct": 2.0,
      "now": 3800.0,
-     "base": 3983.61,
+     "base": 3967.23,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 398.36
+     "floor": 396.72
     }
    }
   },
@@ -1490,9 +1490,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.5,
+     "pct": -3.8,
      "now": 21.44,
-     "base": 22.45,
+     "base": 22.28,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -1517,12 +1517,12 @@
    "title": "Umbreon VMAX #215 Prices",
    "set": "Pokemon Evolving Skies",
    "prices": {
-    "Ungraded": 1800.0,
-    "Grade 7": 1667.4,
+    "Ungraded": 1762.5,
+    "Grade 7": 1667.5,
     "Grade 8": 1800.0,
     "Grade 9": 1859.98,
     "Grade 9.5": 2256.72,
-    "PSA 10": 3280.5
+    "PSA 10": 3234.75
    },
    "monthly": {
     "Grade 9.5": [
@@ -1630,7 +1630,7 @@
      ],
      [
       1796108400,
-      1667.4
+      1667.5
      ]
     ],
     "Grade 9": [
@@ -1738,7 +1738,7 @@
      ],
      [
       1796108400,
-      3280.5
+      3234.75
      ]
     ],
     "Grade 8": [
@@ -1846,21 +1846,21 @@
      ],
      [
       1796108400,
-      1800.0
+      1762.5
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 11.6,
-     "30d": 1.5,
+     "1d": -2.1,
+     "7d": 9.3,
+     "30d": 6.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -2.1,
-     "30d": -5.0,
+     "1d": -1.4,
+     "7d": -3.5,
+     "30d": -6.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -1895,11 +1895,11 @@
    "set": "Pokemon Evolving Skies",
    "prices": {
     "Ungraded": 950.0,
-    "Grade 7": 806.36,
-    "Grade 8": 841.82,
-    "Grade 9": 909.16,
+    "Grade 7": 806.31,
+    "Grade 8": 840.68,
+    "Grade 9": 916.82,
     "Grade 9.5": 1300.0,
-    "PSA 10": 1635.0
+    "PSA 10": 1613.09
    },
    "monthly": {
     "Grade 9.5": [
@@ -2007,7 +2007,7 @@
      ],
      [
       1796108400,
-      806.36
+      806.31
      ]
     ],
     "Grade 9": [
@@ -2061,7 +2061,7 @@
      ],
      [
       1796108400,
-      909.16
+      916.82
      ]
     ],
     "PSA 10": [
@@ -2115,7 +2115,7 @@
      ],
      [
       1796108400,
-      1635.0
+      1613.09
      ]
     ],
     "Grade 8": [
@@ -2169,7 +2169,7 @@
      ],
      [
       1796108400,
-      841.82
+      840.68
      ]
     ],
     "Ungraded": [
@@ -2231,13 +2231,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 18.0,
-     "30d": -5.0,
+     "30d": -1.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -3.4,
-     "30d": -11.1,
+     "1d": -1.3,
+     "7d": -4.7,
+     "30d": -9.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -2271,9 +2271,9 @@
    "title": "Charizard ex #199 Prices",
    "set": "Pokemon Scarlet & Violet 151",
    "prices": {
-    "Ungraded": 272.98,
-    "Grade 7": 205.0,
-    "Grade 8": 255.74,
+    "Ungraded": 274.5,
+    "Grade 7": 204.0,
+    "Grade 8": 255.09,
     "Grade 9": 310.0,
     "Grade 9.5": 429.0,
     "PSA 10": 1052.5
@@ -2384,7 +2384,7 @@
      ],
      [
       1796108400,
-      205.0
+      204.0
      ]
     ],
     "Grade 9": [
@@ -2546,7 +2546,7 @@
      ],
      [
       1796108400,
-      255.74
+      255.09
      ]
     ],
     "Ungraded": [
@@ -2600,21 +2600,21 @@
      ],
      [
       1796108400,
-      272.98
+      274.5
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 1.7,
-     "30d": -11.9,
+     "1d": 0.6,
+     "7d": 2.3,
+     "30d": -8.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -4.3,
-     "30d": -12.6,
+     "30d": -14.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -3377,9 +3377,9 @@
      "flag": "normal",
      "pct": 2.4,
      "now": 725.0,
-     "base": 744.18,
+     "base": 739.65,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 74.42
+     "floor": 73.97
     },
     "PSA 10": {
      "flag": "normal",
@@ -3401,12 +3401,12 @@
    "title": "Lugia V #186 Prices",
    "set": "Pokemon Silver Tempest",
    "prices": {
-    "Ungraded": 389.76,
+    "Ungraded": 385.0,
     "Grade 7": 286.38,
-    "Grade 8": 366.71,
-    "Grade 9": 425.0,
+    "Grade 8": 366.69,
+    "Grade 9": 411.39,
     "Grade 9.5": 484.31,
-    "PSA 10": 937.07
+    "PSA 10": 986.61
    },
    "monthly": {
     "Grade 9.5": [
@@ -3568,7 +3568,7 @@
      ],
      [
       1796108400,
-      425.0
+      411.39
      ]
     ],
     "PSA 10": [
@@ -3622,7 +3622,7 @@
      ],
      [
       1796108400,
-      937.07
+      986.61
      ]
     ],
     "Grade 8": [
@@ -3676,7 +3676,7 @@
      ],
      [
       1796108400,
-      366.71
+      366.69
      ]
     ],
     "Ungraded": [
@@ -3730,21 +3730,21 @@
      ],
      [
       1796108400,
-      389.76
+      385.0
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -1.8,
-     "30d": -8.8,
+     "1d": -1.2,
+     "7d": -3.0,
+     "30d": -14.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -2.6,
-     "30d": -13.9,
+     "1d": 5.3,
+     "7d": 2.5,
+     "30d": -7.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -4113,14 +4113,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 0.1,
-     "7d": -4.7,
+     "1d": 0.0,
+     "7d": 1.0,
      "30d": -4.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.7,
-     "7d": 0.5,
+     "1d": 0.0,
+     "7d": 1.3,
      "30d": -9.4,
      "30d_src": "daily snapshots"
     }
@@ -4128,19 +4128,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.9,
-     "now": 750.0,
-     "base": 793.56,
+     "pct": 1.0,
+     "now": 750.46,
+     "base": 790.53,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 79.36
+     "floor": 79.05
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.7,
-     "now": 1912.54,
-     "base": 2088.53,
+     "pct": 1.3,
+     "now": 1925.0,
+     "base": 2078.57,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 208.85
+     "floor": 207.86
     }
    }
   },
@@ -4489,8 +4489,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -6.1,
-     "7d": -14.9,
+     "1d": 0.0,
+     "7d": -14.0,
      "30d": -13.5,
      "30d_src": "daily snapshots"
     },
@@ -4504,19 +4504,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -10.2,
-     "now": 494.0,
-     "base": 550.0,
+     "pct": -15.3,
+     "now": 463.64,
+     "base": 547.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 55.0
+     "floor": 54.75
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 2.7,
      "now": 1329.0,
-     "base": 1331.47,
+     "base": 1330.95,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 133.15
+     "floor": 133.09
     }
    }
   },
@@ -4866,34 +4866,34 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -8.0,
-     "7d": -15.6,
-     "30d": -10.0,
+     "1d": 0.0,
+     "7d": -10.4,
+     "30d": -17.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.5,
-     "30d": -5.5,
+     "7d": -3.5,
+     "30d": -5.3,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -3.0,
-     "now": 977.96,
-     "base": 1007.77,
+     "pct": -11.3,
+     "now": 900.0,
+     "base": 1015.05,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 100.78
+     "floor": 101.5
     },
     "PSA 10": {
      "flag": "normal",
      "pct": -3.5,
      "now": 3964.5,
-     "base": 4087.5,
+     "base": 4050.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 408.75
+     "floor": 405.0
     }
    }
   },
@@ -4908,12 +4908,12 @@
    "title": "Charizard ex #234 Prices",
    "set": "Pokemon Paldean Fates",
    "prices": {
-    "Ungraded": 214.36,
+    "Ungraded": 215.92,
     "Grade 7": 158.0,
     "Grade 8": 197.25,
     "Grade 9": 217.5,
     "Grade 9.5": 355.0,
-    "PSA 10": 597.64
+    "PSA 10": 600.0
    },
    "monthly": {
     "Grade 9.5": [
@@ -5129,7 +5129,7 @@
      ],
      [
       1796108400,
-      597.64
+      600.0
      ]
     ],
     "Grade 8": [
@@ -5237,21 +5237,21 @@
      ],
      [
       1796108400,
-      214.36
+      215.92
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -4.1,
-     "30d": -9.0,
+     "1d": 0.7,
+     "7d": -3.4,
+     "30d": -6.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -1.6,
-     "30d": -12.8,
+     "1d": 0.4,
+     "7d": -1.2,
+     "30d": -12.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -5637,17 +5637,17 @@
      "flag": "normal",
      "pct": 2.0,
      "now": 208.52,
-     "base": 217.68,
+     "base": 214.69,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 21.77
+     "floor": 21.47
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.9,
+     "pct": -6.6,
      "now": 647.19,
-     "base": 695.07,
+     "base": 692.74,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 69.51
+     "floor": 69.27
     }
    }
   },
@@ -6026,17 +6026,17 @@
      "flag": "normal",
      "pct": 9.0,
      "now": 81.73,
-     "base": 87.67,
+     "base": 85.34,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.77
+     "floor": 8.53
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 0.4,
      "now": 6050.0,
-     "base": 6025.0,
+     "base": 6025.78,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 602.5
+     "floor": 602.58
     }
    }
   },
@@ -6404,7 +6404,7 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.2,
+     "1d": 0.0,
      "7d": -4.2,
      "30d": -6.7,
      "30d_src": "daily snapshots"
@@ -6421,8 +6421,8 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.9,
-     "now": 36379.12,
+     "pct": -6.7,
+     "now": 36452.06,
      "base": 39090.38,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 3909.04
@@ -6788,7 +6788,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -0.8,
+     "7d": 0.0,
      "30d": 18.2,
      "30d_src": "daily snapshots"
     },
@@ -6831,11 +6831,11 @@
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
    "prices": {
     "Ungraded": 712.8,
-    "Grade 7": 733.43,
+    "Grade 7": 731.94,
     "Grade 8": 1443.0,
     "Grade 9": 2287.82,
     "Grade 9.5": 4000.0,
-    "PSA 10": 15100.0
+    "PSA 10": 15050.0
    },
    "monthly": {
     "Grade 9.5": [
@@ -6943,7 +6943,7 @@
      ],
      [
       1796108400,
-      733.43
+      731.94
      ]
     ],
     "Grade 9": [
@@ -7051,7 +7051,7 @@
      ],
      [
       1796108400,
-      15100.0
+      15050.0
      ]
     ],
     "Grade 8": [
@@ -7168,7 +7168,7 @@
     "set_price": 33.07,
     "all_printings_low": {
      "cardmarket": 0.02,
-     "tcgplayer": 2.15,
+     "tcgplayer": 2.29,
      "ebay": 39.99,
      "amazon": 1.29,
      "coolstuffinc": 0.99
@@ -7182,9 +7182,9 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": 11.0,
+     "1d": -0.3,
+     "7d": -0.3,
+     "30d": 10.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -7199,11 +7199,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 11.0,
+     "pct": 5.2,
      "now": 15100.0,
-     "base": 13600.0,
+     "base": 14350.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1360.0
+     "floor": 1435.0
     }
    }
   },
@@ -7553,8 +7553,8 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -4.9,
-     "30d": -14.9,
+     "7d": 2.3,
+     "30d": -14.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -7569,17 +7569,17 @@
      "flag": "normal",
      "pct": 2.3,
      "now": 16.39,
-     "base": 18.3,
+     "base": 18.09,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 2.5,
+     "pct": -2.0,
      "now": 850.0,
-     "base": 829.14,
+     "base": 858.29,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 82.91
+     "floor": 85.83
     }
    }
   },
@@ -7930,7 +7930,7 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 2.2,
-     "30d": -15.3,
+     "30d": -12.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -8304,13 +8304,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 5.6,
-     "7d": -2.9,
+     "1d": 0.0,
+     "7d": 4.9,
      "30d": -13.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -3.0,
+     "1d": 0.0,
      "7d": -8.4,
      "30d": -5.8,
      "30d_src": "daily snapshots"
@@ -8319,19 +8319,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.2,
-     "now": 14.36,
+     "pct": 4.9,
+     "now": 15.16,
      "base": 15.48,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.6,
-     "now": 682.9,
-     "base": 720.6,
+     "pct": -8.4,
+     "now": 662.74,
+     "base": 721.91,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 72.06
+     "floor": 72.19
     }
    }
   },
@@ -8699,8 +8699,7 @@
      "now": 20.63,
      "base": 18.27,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5.0,
-     "day_jump": "confirmed"
+     "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
@@ -8722,12 +8721,12 @@
    "title": "Summoned Skull [1st Edition] MRD-003 Prices",
    "set": "YuGiOh Metal Raiders",
    "prices": {
-    "Ungraded": 255.0,
-    "Grade 7": 313.35,
+    "Ungraded": 197.5,
+    "Grade 7": 314.05,
     "Grade 8": 661.47,
-    "Grade 9": 1130.71,
-    "Grade 9.5": 1759.49,
-    "PSA 10": 5846.47
+    "Grade 9": 1009.99,
+    "Grade 9.5": 1758.28,
+    "PSA 10": 5830.01
    },
    "monthly": {
     "Grade 9.5": [
@@ -8781,7 +8780,7 @@
      ],
      [
       1796108400,
-      1759.49
+      1758.28
      ]
     ],
     "Grade 7": [
@@ -8835,7 +8834,7 @@
      ],
      [
       1796108400,
-      313.35
+      314.05
      ]
     ],
     "Grade 9": [
@@ -8889,7 +8888,7 @@
      ],
      [
       1796108400,
-      1130.71
+      1009.99
      ]
     ],
     "PSA 10": [
@@ -8943,7 +8942,7 @@
      ],
      [
       1796108400,
-      5846.47
+      5830.01
      ]
     ],
     "Grade 8": [
@@ -9051,32 +9050,32 @@
      ],
      [
       1796108400,
-      255.0
+      197.5
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 1.5,
-     "30d": 1.5,
+     "1d": -22.5,
+     "7d": -22.5,
+     "30d": -21.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -0.2,
-     "30d": 6.3,
+     "1d": -0.3,
+     "7d": -0.5,
+     "30d": 6.0,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.0,
+     "pct": 1.5,
      "now": 255.0,
-     "base": 274.07,
+     "base": 251.21,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 27.41
+     "floor": 25.12
     },
     "PSA 10": {
      "flag": "normal",
@@ -9433,13 +9432,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -5.4,
+     "1d": 0.0,
      "7d": -5.4,
      "30d": -2.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.1,
+     "1d": 0.0,
      "7d": -0.1,
      "30d": -0.5,
      "30d_src": "daily snapshots"
@@ -9448,19 +9447,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.0,
-     "now": 31.99,
+     "pct": -5.4,
+     "now": 30.27,
      "base": 31.99,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.2,
-     "now": 584.25,
-     "base": 585.44,
+     "pct": -0.3,
+     "now": 583.45,
+     "base": 585.3,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 58.54
+     "floor": 58.53
     }
    }
   },
@@ -9809,8 +9808,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 1.8,
-     "7d": -25.9,
+     "1d": 0.0,
+     "7d": 0.0,
      "30d": -3.3,
      "30d_src": "daily snapshots"
     },
@@ -9824,8 +9823,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -5.0,
-     "now": 57.0,
+     "pct": -3.3,
+     "now": 58.0,
      "base": 60.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 6.0
@@ -10198,13 +10197,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -1.0,
-     "7d": 3.9,
+     "1d": 0.0,
+     "7d": 7.4,
      "30d": 6.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.8,
+     "1d": 0.0,
      "7d": -11.1,
      "30d": -0.2,
      "30d_src": "daily snapshots"
@@ -10213,19 +10212,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 8.5,
-     "now": 807.69,
+     "pct": 7.4,
+     "now": 799.99,
      "base": 760.12,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 76.01
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.6,
-     "now": 45479.04,
-     "base": 45228.96,
+     "pct": -11.1,
+     "now": 45126.99,
+     "base": 47614.42,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 4522.9
+     "floor": 4761.44
     }
    }
   },
@@ -10589,19 +10588,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.8,
+     "pct": -6.4,
      "now": 44.98,
-     "base": 48.76,
+     "base": 48.05,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 15.0,
+     "pct": 14.9,
      "now": 1175.0,
-     "base": 1021.66,
+     "base": 1022.44,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 102.17
+     "floor": 102.24
     }
    }
   },
@@ -11341,9 +11340,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -1.8,
+     "pct": -1.2,
      "now": 42.85,
-     "base": 43.66,
+     "base": 43.38,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -11703,31 +11702,31 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -12.3,
-     "7d": 0.0,
-     "30d": -5.1,
+     "1d": 0.0,
+     "7d": 1.4,
+     "30d": -1.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 29.7,
-     "7d": -6.4,
-     "30d": -6.9,
+     "1d": 0.0,
+     "7d": 29.5,
+     "30d": -7.1,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 15.7,
-     "now": 4763.03,
-     "base": 4249.0,
+     "pct": 1.4,
+     "now": 4174.93,
+     "base": 4211.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 424.9
+     "floor": 421.15
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -17.3,
-     "now": 283163.12,
+     "pct": 29.5,
+     "now": 367212.5,
      "base": 342200.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 34220.0
@@ -12097,9 +12096,9 @@
      "flag": "normal",
      "pct": -10.9,
      "now": 74.0,
-     "base": 74.75,
+     "base": 74.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.47
+     "floor": 7.5
     },
     "PSA 10": {
      "flag": "normal",
@@ -12457,8 +12456,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 7.0,
-     "7d": -11.1,
+     "1d": 0.0,
+     "7d": 4.7,
      "30d": -11.9,
      "30d_src": "daily snapshots"
     },
@@ -12472,8 +12471,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -11.3,
-     "now": 53.77,
+     "pct": 4.7,
+     "now": 57.56,
      "base": 60.62,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 6.06
@@ -12481,7 +12480,7 @@
     "PSA 10": {
      "flag": "normal",
      "pct": 0.0,
-     "now": 4285.37,
+     "now": 4285.38,
      "base": 4285.29,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 428.53
@@ -12504,7 +12503,7 @@
     "Grade 8": 2050.0,
     "Grade 9": 3429.37,
     "Grade 9.5": 4625.0,
-    "PSA 10": 11237.5
+    "PSA 10": 11079.5
    },
    "monthly": {
     "Grade 9.5": [
@@ -12720,7 +12719,7 @@
      ],
      [
       1796108400,
-      11237.5
+      11079.5
      ]
     ],
     "Grade 8": [
@@ -12840,9 +12839,9 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -7.9,
-     "30d": -23.0,
+     "1d": -1.4,
+     "7d": -9.2,
+     "30d": -24.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -13211,14 +13210,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 3.9,
-     "7d": 16.5,
-     "30d": -5.9,
+     "1d": 0.0,
+     "7d": 1.0,
+     "30d": -2.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 1.5,
-     "7d": -1.2,
+     "1d": 0.0,
+     "7d": -0.9,
      "30d": -19.0,
      "30d_src": "daily snapshots"
     }
@@ -13226,19 +13225,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -8.7,
-     "now": 99.89,
-     "base": 109.44,
+     "pct": 1.0,
+     "now": 103.75,
+     "base": 109.37,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 10.94
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -9.5,
-     "now": 1753.86,
-     "base": 1938.0,
+     "pct": -7.8,
+     "now": 1780.45,
+     "base": 1931.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 193.8
+     "floor": 193.15
     }
    }
   },
@@ -13588,14 +13587,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 3.2,
+     "1d": 0.0,
      "7d": 1.9,
      "30d": -13.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 18.1,
+     "7d": 0.0,
      "30d": 159.4,
      "30d_src": "daily snapshots"
     }
@@ -13603,8 +13602,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -15.0,
-     "now": 247.2,
+     "pct": 1.9,
+     "now": 255.0,
      "base": 290.75,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 29.08
@@ -13980,19 +13979,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -24.6,
+     "pct": -24.3,
      "now": 1500.0,
-     "base": 1990.62,
+     "base": 1981.25,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 199.06
+     "floor": 198.12
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 0.1,
      "now": 11357.39,
-     "base": 12863.59,
+     "base": 12540.76,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1286.36
+     "floor": 1254.08
     }
    }
   },
@@ -14342,14 +14341,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -1.1,
-     "7d": -9.0,
+     "1d": 0.0,
+     "7d": -6.4,
      "30d": -11.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.3,
+     "7d": 5.7,
      "30d": -1.6,
      "30d_src": "daily snapshots"
     }
@@ -14357,8 +14356,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -8.4,
-     "now": 1608.96,
+     "pct": -9.3,
+     "now": 1591.98,
      "base": 1755.59,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 175.56
@@ -14744,9 +14743,9 @@
      "flag": "normal",
      "pct": 2.1,
      "now": 457.08,
-     "base": 567.82,
+     "base": 560.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 56.78
+     "floor": 56.0
     }
    }
   },
@@ -15113,17 +15112,17 @@
      "flag": "SPIKE_WATCH",
      "pct": 25.7,
      "now": 25.14,
-     "base": 19.99,
+     "base": 20.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.7,
+     "pct": 3.4,
      "now": 105.0,
-     "base": 101.24,
+     "base": 101.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 10.12
+     "floor": 10.15
     }
    }
   },
@@ -15488,19 +15487,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 5.2,
+     "pct": 3.4,
      "now": 70.28,
-     "base": 66.83,
+     "base": 68.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6.68
+     "floor": 6.8
     },
     "PSA 10": {
      "flag": "normal",
      "pct": -8.7,
      "now": 229.26,
-     "base": 242.39,
+     "base": 242.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.24
+     "floor": 24.25
     }
    }
   },
@@ -15515,12 +15514,12 @@
    "title": "Ja Morant #249 Prices [Rookie]",
    "set": "2019 Panini Prizm",
    "prices": {
-    "Ungraded": 4.49,
+    "Ungraded": 2.85,
     "Grade 7": 6.0,
     "Grade 8": 7.86,
-    "Grade 9": 13.1,
-    "Grade 9.5": 14.0,
-    "PSA 10": 20.54
+    "Grade 9": 13.49,
+    "Grade 9.5": 15.0,
+    "PSA 10": 21.38
    },
    "monthly": {
     "Grade 9.5": [
@@ -15574,7 +15573,7 @@
      ],
      [
       1796108400,
-      14.0
+      15.0
      ]
     ],
     "Grade 7": [
@@ -15682,7 +15681,7 @@
      ],
      [
       1796108400,
-      13.1
+      13.49
      ]
     ],
     "PSA 10": [
@@ -15736,7 +15735,7 @@
      ],
      [
       1796108400,
-      20.54
+      21.38
      ]
     ],
     "Grade 8": [
@@ -15844,21 +15843,21 @@
      ],
      [
       1796108400,
-      4.49
+      2.85
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 9.2,
-     "30d": 12.5,
+     "1d": -36.5,
+     "7d": -30.7,
+     "30d": -28.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -4.5,
-     "30d": -23.9,
+     "1d": 4.1,
+     "7d": -0.6,
+     "30d": -23.5,
      "30d_src": "daily snapshots"
     }
    },
@@ -16227,14 +16226,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 1.7,
-     "7d": 1.7,
+     "1d": 0.0,
+     "7d": 0.3,
      "30d": -18.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -9.3,
-     "7d": 1.3,
+     "1d": 0.0,
+     "7d": 2.6,
      "30d": -12.2,
      "30d_src": "daily snapshots"
     }
@@ -16242,17 +16241,17 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -20.0,
-     "now": 3.0,
+     "pct": 0.3,
+     "now": 3.05,
      "base": 3.75,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 13.1,
-     "now": 22.06,
-     "base": 20.75,
+     "pct": 2.6,
+     "now": 20.0,
+     "base": 20.59,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -16621,7 +16620,7 @@
      "flag": "normal",
      "pct": 5.6,
      "now": 9.0,
-     "base": 10.45,
+     "base": 10.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -16983,7 +16982,7 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 4.6,
-     "30d": 9.3,
+     "30d": 18.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -17004,11 +17003,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 8.6,
+     "pct": 8.3,
      "now": 360.0,
-     "base": 331.5,
+     "base": 332.39,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 33.15
+     "floor": 33.24
     }
    }
   },
@@ -17024,12 +17023,12 @@
    "title": "Jim Brown #62 Prices [Rookie]",
    "set": "1958 Topps",
    "prices": {
-    "Ungraded": 458.99,
+    "Ungraded": 458.94,
     "Grade 7": 6433.0,
     "Grade 8": 28670.0,
     "Grade 9": 31537.0,
     "Grade 9.5": 34691.0,
-    "PSA 10": 92927.41
+    "PSA 10": 92932.36
    },
    "monthly": {
     "Grade 9.5": [
@@ -17245,7 +17244,7 @@
      ],
      [
       1796108400,
-      92927.41
+      92932.36
      ]
     ],
     "Grade 8": [
@@ -17353,13 +17352,13 @@
      ],
      [
       1796108400,
-      458.99
+      458.94
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
+     "1d": -0.0,
      "7d": 6.3,
      "30d": 7.9,
      "30d_src": "daily snapshots"
@@ -17374,19 +17373,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -0.5,
+     "pct": 1.8,
      "now": 458.99,
-     "base": 461.27,
+     "base": 450.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 46.13
+     "floor": 45.1
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 6.3,
      "now": 92927.41,
-     "base": 95408.7,
+     "base": 95282.22,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 9540.87
+     "floor": 9528.22
     }
    }
   },
@@ -17401,12 +17400,12 @@
    "title": "Joe Montana #216 Prices [Rookie]",
    "set": "1981 Topps",
    "prices": {
-    "Ungraded": 107.47,
-    "Grade 7": 254.68,
-    "Grade 8": 536.04,
-    "Grade 9": 3672.48,
-    "Grade 9.5": 9515.83,
-    "PSA 10": 54789.46
+    "Ungraded": 110.24,
+    "Grade 7": 243.99,
+    "Grade 8": 558.66,
+    "Grade 9": 3671.99,
+    "Grade 9.5": 9507.52,
+    "PSA 10": 54649.23
    },
    "monthly": {
     "Grade 9.5": [
@@ -17460,7 +17459,7 @@
      ],
      [
       1796108400,
-      9515.83
+      9507.52
      ]
     ],
     "Grade 7": [
@@ -17514,7 +17513,7 @@
      ],
      [
       1796108400,
-      254.68
+      243.99
      ]
     ],
     "Grade 9": [
@@ -17568,7 +17567,7 @@
      ],
      [
       1796108400,
-      3672.48
+      3671.99
      ]
     ],
     "PSA 10": [
@@ -17622,7 +17621,7 @@
      ],
      [
       1796108400,
-      54789.46
+      54649.23
      ]
     ],
     "Grade 8": [
@@ -17676,7 +17675,7 @@
      ],
      [
       1796108400,
-      536.04
+      558.66
      ]
     ],
     "Ungraded": [
@@ -17730,21 +17729,21 @@
      ],
      [
       1796108400,
-      107.47
+      110.24
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -15.7,
-     "30d": -0.9,
+     "1d": 2.6,
+     "7d": -11.8,
+     "30d": 1.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -0.4,
-     "30d": -1.1,
+     "1d": -0.3,
+     "7d": -0.7,
+     "30d": -1.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -17778,10 +17777,10 @@
    "title": "Jerry Rice #161 Prices [Rookie]",
    "set": "1986 Topps",
    "prices": {
-    "Ungraded": 46.0,
-    "Grade 7": 154.69,
-    "Grade 8": 375.01,
-    "Grade 9": 4209.56,
+    "Ungraded": 50.5,
+    "Grade 7": 148.15,
+    "Grade 8": 344.67,
+    "Grade 9": 3290.84,
     "Grade 9.5": 10695.56,
     "PSA 10": 71464.5
    },
@@ -17891,7 +17890,7 @@
      ],
      [
       1796108400,
-      154.69
+      148.15
      ]
     ],
     "Grade 9": [
@@ -17945,7 +17944,7 @@
      ],
      [
       1796108400,
-      4209.56
+      3290.84
      ]
     ],
     "PSA 10": [
@@ -18053,7 +18052,7 @@
      ],
      [
       1796108400,
-      375.01
+      344.67
      ]
     ],
     "Ungraded": [
@@ -18107,15 +18106,15 @@
      ],
      [
       1796108400,
-      46.0
+      50.5
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -8.0,
-     "30d": -23.3,
+     "1d": 9.8,
+     "7d": 1.0,
+     "30d": -26.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -19286,11 +19285,11 @@
    "title": "Christian McCaffrey #249 Prices [Rookie]",
    "set": "2017 Panini Prizm",
    "prices": {
-    "Ungraded": 40.0,
+    "Ungraded": 43.66,
     "Grade 8": 25.0,
-    "Grade 9": 72.0,
+    "Grade 9": 70.0,
     "Grade 9.5": 90.2,
-    "PSA 10": 218.5
+    "PSA 10": 219.99
    },
    "monthly": {
     "Grade 9.5": [
@@ -19399,7 +19398,7 @@
      ],
      [
       1796108400,
-      72.0
+      70.0
      ]
     ],
     "PSA 10": [
@@ -19453,7 +19452,7 @@
      ],
      [
       1796108400,
-      218.5
+      219.99
      ]
     ],
     "Grade 8": [
@@ -19561,21 +19560,21 @@
      ],
      [
       1796108400,
-      40.0
+      43.66
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": -2.1,
+     "1d": 9.1,
+     "7d": 9.1,
+     "30d": 16.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 1.6,
-     "30d": 12.1,
+     "1d": 0.7,
+     "7d": 2.3,
+     "30d": 12.8,
      "30d_src": "daily snapshots"
     }
    },
@@ -19946,13 +19945,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": -3.3,
-     "30d": -11.9,
+     "30d": 1.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 1.8,
-     "30d": 2.8,
+     "30d": 1.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -19986,12 +19985,12 @@
    "title": "Lamar Jackson #212 Prices [Rookie]",
    "set": "2018 Panini Prizm",
    "prices": {
-    "Ungraded": 22.13,
+    "Ungraded": 22.19,
     "Grade 7": 26.0,
     "Grade 8": 34.9,
-    "Grade 9": 50.28,
+    "Grade 9": 52.0,
     "Grade 9.5": 77.0,
-    "PSA 10": 270.38
+    "PSA 10": 255.03
    },
    "monthly": {
     "Grade 9.5": [
@@ -20153,7 +20152,7 @@
      ],
      [
       1796108400,
-      50.28
+      52.0
      ]
     ],
     "PSA 10": [
@@ -20207,7 +20206,7 @@
      ],
      [
       1796108400,
-      270.38
+      255.03
      ]
     ],
     "Grade 8": [
@@ -20315,21 +20314,21 @@
      ],
      [
       1796108400,
-      22.13
+      22.19
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 4.0,
-     "30d": 5.7,
+     "1d": 0.3,
+     "7d": 4.3,
+     "30d": 6.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -15.5,
-     "30d": -21.2,
+     "1d": -5.7,
+     "7d": -20.3,
+     "30d": -25.6,
      "30d_src": "daily snapshots"
     }
    },
@@ -20338,7 +20337,7 @@
      "flag": "normal",
      "pct": 4.4,
      "now": 22.13,
-     "base": 23.23,
+     "base": 22.75,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -20698,13 +20697,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -14.5,
+     "1d": 0.0,
      "7d": -14.5,
      "30d": -5.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -9.6,
+     "1d": 0.0,
      "7d": -9.6,
      "30d": -28.6,
      "30d_src": "daily snapshots"
@@ -20713,17 +20712,17 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -3.2,
-     "now": 3.38,
-     "base": 3.49,
+     "pct": -15.9,
+     "now": 2.89,
+     "base": 3.44,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -10.5,
-     "now": 28.92,
-     "base": 32.31,
+     "pct": -15.7,
+     "now": 26.15,
+     "base": 31.03,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -20740,12 +20739,12 @@
    "title": "Joe Burrow #307 Prices [Rookie]",
    "set": "2020 Panini Prizm",
    "prices": {
-    "Ungraded": 20.12,
+    "Ungraded": 20.0,
     "Grade 7": 13.25,
-    "Grade 8": 23.0,
-    "Grade 9": 35.88,
-    "Grade 9.5": 37.49,
-    "PSA 10": 168.0
+    "Grade 8": 23.99,
+    "Grade 9": 35.77,
+    "Grade 9.5": 41.57,
+    "PSA 10": 161.2
    },
    "monthly": {
     "Grade 9.5": [
@@ -20799,7 +20798,7 @@
      ],
      [
       1796108400,
-      37.49
+      41.57
      ]
     ],
     "Grade 7": [
@@ -20907,7 +20906,7 @@
      ],
      [
       1796108400,
-      35.88
+      35.77
      ]
     ],
     "PSA 10": [
@@ -20961,7 +20960,7 @@
      ],
      [
       1796108400,
-      168.0
+      161.2
      ]
     ],
     "Grade 8": [
@@ -21015,7 +21014,7 @@
      ],
      [
       1796108400,
-      23.0
+      23.99
      ]
     ],
     "Ungraded": [
@@ -21069,40 +21068,40 @@
      ],
      [
       1796108400,
-      20.12
+      20.0
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -11.5,
-     "30d": 57.2,
+     "1d": -0.6,
+     "7d": -12.0,
+     "30d": 56.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 1.8,
-     "30d": 60.0,
+     "1d": -4.0,
+     "7d": -2.3,
+     "30d": 53.5,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
-     "flag": "SPIKE_WATCH",
-     "pct": 41.1,
+     "flag": "normal",
+     "pct": 31.9,
      "now": 20.12,
-     "base": 14.26,
+     "base": 15.25,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "SPIKE_WATCH",
-     "pct": 50.0,
+     "pct": 49.1,
      "now": 168.0,
-     "base": 112.0,
+     "base": 112.67,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 11.2
+     "floor": 11.27
     }
    }
   },
@@ -21829,14 +21828,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 11.7,
-     "7d": 6.3,
+     "1d": 0.0,
+     "7d": -0.9,
      "30d": 21.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 3.8,
-     "7d": 11.9,
+     "1d": 0.0,
+     "7d": 12.5,
      "30d": 9.9,
      "30d_src": "daily snapshots"
     }
@@ -21844,16 +21843,16 @@
    "signal": {
     "Ungraded": {
      "flag": "below_price_floor",
-     "now": 3.0,
+     "now": 3.35,
      "base": 2.79
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 8.3,
-     "now": 65.0,
-     "base": 61.43,
+     "pct": 12.5,
+     "now": 67.5,
+     "base": 60.87,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6.14
+     "floor": 6.09
     }
    }
   },
@@ -22219,7 +22218,7 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 2.25,
-     "base": 2.395
+     "base": 2.4
     },
     "PSA 10": {
      "flag": "normal",
@@ -22577,28 +22576,28 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -6.0,
-     "7d": -4.6,
+     "1d": 0.0,
+     "7d": -16.4,
      "30d": -6.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 1.1,
-     "7d": 14.7,
-     "30d": 0.0,
+     "1d": 0.0,
+     "7d": 7.0,
+     "30d": 11.6,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "below_price_floor",
-     "now": 2.0,
+     "now": 1.88,
      "base": 1.99
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 12.0,
-     "now": 49.44,
+     "pct": 13.2,
+     "now": 50.0,
      "base": 44.16,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
@@ -22951,31 +22950,32 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 40.0,
-     "7d": 8.2,
-     "30d": 12.0,
+     "1d": 0.0,
+     "7d": 1.4,
+     "30d": -3.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 6.3,
+     "1d": 0.0,
      "7d": 23.2,
-     "30d": 17.0,
+     "30d": 16.6,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -27.5,
-     "now": 6.0,
-     "base": 7.72,
+     "pct": 8.5,
+     "now": 8.4,
+     "base": 7.74,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5.0
+     "floor": 5.0,
+     "day_jump": "confirmed"
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 15.9,
-     "now": 350.0,
+     "pct": 23.2,
+     "now": 372.04,
      "base": 318.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 31.8
@@ -23330,8 +23330,8 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.6,
-     "30d": 39.4,
+     "7d": 0.0,
+     "30d": 2.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -23709,13 +23709,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 26.7,
-     "30d": 15.1,
+     "30d": 20.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -0.4,
-     "30d": -1.6,
+     "30d": -9.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -24086,13 +24086,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -7.7,
+     "7d": 0.0,
      "30d": 3.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -2.4,
+     "7d": -7.7,
      "30d": -39.8,
      "30d_src": "daily snapshots"
     }
@@ -24463,15 +24463,15 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -0.1,
-     "7d": -18.4,
-     "30d": -18.4,
+     "1d": 0.0,
+     "7d": -0.1,
+     "30d": -19.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -18.4,
-     "7d": -18.3,
-     "30d": -20.2,
+     "1d": 0.0,
+     "7d": -18.4,
+     "30d": -18.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -24479,15 +24479,15 @@
     "Ungraded": {
      "flag": "normal",
      "pct": -18.4,
-     "now": 2252.32,
+     "now": 2251.16,
      "base": 2760.44,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 276.04
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.1,
-     "now": 634482.24,
+     "pct": -18.4,
+     "now": 517960.43,
      "base": 633997.79,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 63399.78
@@ -24840,13 +24840,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 14.8,
-     "7d": 6.2,
+     "1d": 0.0,
+     "7d": 4.1,
      "30d": 4.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.4,
+     "1d": 0.0,
      "7d": 0.4,
      "30d": 0.4,
      "30d_src": "daily snapshots"
@@ -24855,16 +24855,16 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -9.3,
-     "now": 11.11,
+     "pct": 6.2,
+     "now": 12.75,
      "base": 12.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.0,
-     "now": 5031.34,
+     "pct": 0.4,
+     "now": 5049.99,
      "base": 5031.34,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 503.13
@@ -25594,8 +25594,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -0.7,
-     "7d": 0.4,
+     "1d": 0.0,
+     "7d": 1.1,
      "30d": -2.6,
      "30d_src": "daily snapshots"
     },
@@ -25609,8 +25609,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 1.8,
-     "now": 127.5,
+     "pct": 1.1,
+     "now": 126.61,
      "base": 131.69,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 13.17
@@ -25971,14 +25971,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -0.3,
-     "7d": 1.4,
+     "1d": 0.0,
+     "7d": -5.4,
      "30d": 23.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.4,
-     "7d": -1.8,
+     "1d": 0.0,
+     "7d": -1.7,
      "30d": -8.2,
      "30d_src": "daily snapshots"
     }
@@ -25986,19 +25986,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 12.4,
-     "now": 270.27,
-     "base": 240.5,
+     "pct": 11.0,
+     "now": 269.51,
+     "base": 242.84,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.05
+     "floor": 24.28
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -7.8,
-     "now": 848.02,
-     "base": 920.0,
+     "pct": -8.0,
+     "now": 845.0,
+     "base": 918.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 92.0
+     "floor": 91.8
     }
    }
   },
@@ -26365,17 +26365,17 @@
      "flag": "normal",
      "pct": 10.5,
      "now": 24.04,
-     "base": 23.77,
+     "base": 23.31,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.3,
+     "pct": -5.0,
      "now": 185.0,
-     "base": 195.45,
+     "base": 194.65,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 19.55
+     "floor": 19.47
     }
    }
   },
@@ -26742,17 +26742,17 @@
      "flag": "normal",
      "pct": 4.6,
      "now": 88.82,
-     "base": 95.03,
+     "base": 93.02,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 9.5
+     "floor": 9.3
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 1.3,
      "now": 398.64,
-     "base": 406.98,
+     "base": 404.94,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 40.7
+     "floor": 40.49
     }
    }
   },
@@ -27125,11 +27125,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.2,
+     "pct": -5.9,
      "now": 644.3,
-     "base": 686.95,
+     "base": 684.65,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 68.7
+     "floor": 68.47
     }
    }
   },
@@ -27480,13 +27480,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -7.1,
+     "7d": -11.0,
      "30d": 21.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.7,
+     "7d": 0.0,
      "30d": -7.7,
      "30d_src": "daily snapshots"
     }
@@ -27494,9 +27494,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 7.4,
+     "pct": 3.3,
      "now": 5.0,
-     "base": 4.65,
+     "base": 4.84,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -28246,13 +28246,13 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 1.38,
-     "base": 1.52
+     "base": 1.51
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.3,
+     "pct": -3.0,
      "now": 21.51,
-     "base": 22.25,
+     "base": 22.17,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -28269,12 +28269,12 @@
    "title": "Paul Skenes #US100 Prices [Rookie]",
    "set": "2024 Topps Update",
    "prices": {
-    "Ungraded": 3.0,
+    "Ungraded": 2.63,
     "Grade 7": 15.5,
     "Grade 8": 17.83,
     "Grade 9": 20.0,
-    "Grade 9.5": 20.92,
-    "PSA 10": 90.0
+    "Grade 9.5": 20.8,
+    "PSA 10": 87.5
    },
    "monthly": {
     "Grade 9.5": [
@@ -28328,7 +28328,7 @@
      ],
      [
       1796108400,
-      20.92
+      20.8
      ]
     ],
     "Grade 7": [
@@ -28490,7 +28490,7 @@
      ],
      [
       1796108400,
-      90.0
+      87.5
      ]
     ],
     "Grade 8": [
@@ -28598,21 +28598,21 @@
      ],
      [
       1796108400,
-      3.0
+      2.63
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -13.5,
-     "30d": 14.5,
+     "1d": -12.3,
+     "7d": -24.2,
+     "30d": 0.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -6.7,
-     "30d": -5.3,
+     "1d": -2.8,
+     "7d": -9.3,
+     "30d": -7.9,
      "30d_src": "daily snapshots"
     }
    },
@@ -28978,8 +28978,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -5.0,
-     "7d": 6.7,
+     "1d": 0.0,
+     "7d": -7.4,
      "30d": 9.5,
      "30d_src": "daily snapshots"
     },
@@ -28993,11 +28993,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 7.9,
-     "now": 373.58,
-     "base": 346.35,
+     "pct": 4.6,
+     "now": 354.89,
+     "base": 339.43,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 34.64
+     "floor": 33.94
     },
     "PSA 10": {
      "flag": "normal",
@@ -29020,12 +29020,12 @@
    "title": "Charizard VMAX #SV107 Prices",
    "set": "Pokemon Shining Fates",
    "prices": {
-    "Ungraded": 101.0,
+    "Ungraded": 100.0,
     "Grade 7": 77.52,
     "Grade 8": 102.39,
-    "Grade 9": 113.0,
-    "Grade 9.5": 124.0,
-    "PSA 10": 225.0
+    "Grade 9": 104.25,
+    "Grade 9.5": 104.49,
+    "PSA 10": 226.73
    },
    "monthly": {
     "Grade 9.5": [
@@ -29079,7 +29079,7 @@
      ],
      [
       1796108400,
-      124.0
+      104.49
      ]
     ],
     "Grade 7": [
@@ -29187,7 +29187,7 @@
      ],
      [
       1796108400,
-      113.0
+      104.25
      ]
     ],
     "PSA 10": [
@@ -29241,7 +29241,7 @@
      ],
      [
       1796108400,
-      225.0
+      226.73
      ]
     ],
     "Grade 8": [
@@ -29349,21 +29349,21 @@
      ],
      [
       1796108400,
-      101.0
+      100.0
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -3.7,
-     "30d": -2.0,
+     "1d": -1.0,
+     "7d": -4.7,
+     "30d": -1.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -0.8,
-     "30d": -6.7,
+     "1d": 0.8,
+     "7d": -0.0,
+     "30d": -3.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -29732,14 +29732,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 1.8,
-     "7d": 4.9,
+     "1d": 0.0,
+     "7d": 3.6,
      "30d": -10.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.8,
-     "7d": 8.5,
+     "1d": 0.0,
+     "7d": 2.1,
      "30d": -8.6,
      "30d_src": "daily snapshots"
     }
@@ -29747,16 +29747,16 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 1.7,
-     "now": 305.38,
-     "base": 318.76,
+     "pct": 3.6,
+     "now": 311.0,
+     "base": 313.9,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 31.88
+     "floor": 31.39
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.3,
-     "now": 689.0,
+     "pct": 2.1,
+     "now": 694.51,
      "base": 760.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 76.0
@@ -30105,14 +30105,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 5.6,
-     "7d": -1.1,
+     "1d": 0.0,
+     "7d": 6.3,
      "30d": -12.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.8,
-     "7d": 2.7,
+     "1d": 0.0,
+     "7d": 3.3,
      "30d": -12.9,
      "30d_src": "daily snapshots"
     }
@@ -30120,19 +30120,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.6,
-     "now": 515.0,
-     "base": 593.09,
+     "pct": 6.3,
+     "now": 543.86,
+     "base": 591.88,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 59.31
+     "floor": 59.19
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 4.1,
-     "now": 1119.06,
-     "base": 1238.23,
+     "pct": 3.3,
+     "now": 1110.0,
+     "base": 1237.87,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 123.82
+     "floor": 123.79
     }
    }
   },
@@ -30147,12 +30147,12 @@
    "title": "Mega Charizard X ex #130 Prices",
    "set": "Pokemon Phantasmal Flames",
    "prices": {
-    "Ungraded": 199.75,
-    "Grade 7": 194.85,
-    "Grade 8": 271.75,
-    "Grade 9": 425.5,
-    "Grade 9.5": 726.44,
-    "PSA 10": 3499.5
+    "Ungraded": 193.16,
+    "Grade 7": 194.9,
+    "Grade 8": 249.48,
+    "Grade 9": 365.0,
+    "Grade 9.5": 735.42,
+    "PSA 10": 3650.0
    },
    "monthly": {
     "Grade 9.5": [
@@ -30206,7 +30206,7 @@
      ],
      [
       1796108400,
-      726.44
+      735.42
      ]
     ],
     "Grade 7": [
@@ -30256,7 +30256,7 @@
      ],
      [
       1796108400,
-      194.85
+      194.9
      ]
     ],
     "Grade 9": [
@@ -30310,7 +30310,7 @@
      ],
      [
       1796108400,
-      425.5
+      365.0
      ]
     ],
     "PSA 10": [
@@ -30364,7 +30364,7 @@
      ],
      [
       1796108400,
-      3499.5
+      3650.0
      ]
     ],
     "Grade 8": [
@@ -30418,7 +30418,7 @@
      ],
      [
       1796108400,
-      271.75
+      249.48
      ]
     ],
     "Ungraded": [
@@ -30472,21 +30472,21 @@
      ],
      [
       1796108400,
-      199.75
+      193.16
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 10.7,
-     "30d": -0.7,
+     "1d": -3.3,
+     "7d": 7.1,
+     "30d": 2.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 84.9,
-     "30d": 72.8,
+     "1d": 4.3,
+     "7d": 92.9,
+     "30d": 84.8,
      "30d_src": "daily snapshots"
     }
    },
@@ -30521,10 +30521,10 @@
    "title": "Monster Reborn LOB-118 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
    "prices": {
-    "Ungraded": 13.25,
+    "Ungraded": 14.74,
     "Grade 7": 34.0,
     "Grade 8": 42.0,
-    "Grade 9": 87.32,
+    "Grade 9": 86.89,
     "Grade 9.5": 96.0,
     "PSA 10": 500.0
    },
@@ -30688,7 +30688,7 @@
      ],
      [
       1796108400,
-      87.32
+      86.89
      ]
     ],
     "PSA 10": [
@@ -30850,7 +30850,7 @@
      ],
      [
       1796108400,
-      13.25
+      14.74
      ]
     ]
    },
@@ -30867,9 +30867,9 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -0.4,
-     "30d": -14.5,
+     "1d": 11.2,
+     "7d": 10.8,
+     "30d": -4.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -31256,14 +31256,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 10.0,
-     "7d": -6.9,
+     "1d": 0.0,
+     "7d": -2.5,
      "30d": -8.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.1,
-     "7d": 0.2,
+     "1d": 0.0,
+     "7d": 0.1,
      "30d": 0.7,
      "30d_src": "daily snapshots"
     }
@@ -31271,8 +31271,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -16.7,
-     "now": 5.0,
+     "pct": -8.3,
+     "now": 5.5,
      "base": 6.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
@@ -31280,8 +31280,8 @@
     "PSA 10": {
      "flag": "normal",
      "pct": 0.5,
-     "now": 208.12,
-     "base": 207.17,
+     "now": 208.25,
+     "base": 207.24,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 20.72
     }
@@ -32035,13 +32035,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -6.8,
+     "7d": -9.0,
      "30d": -13.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": 0.0,
      "30d": 0.3,
      "30d_src": "daily snapshots"
     }
@@ -32051,17 +32051,17 @@
      "flag": "normal",
      "pct": -13.7,
      "now": 363.61,
-     "base": 421.52,
+     "base": 421.27,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 42.15
+     "floor": 42.13
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 0.2,
      "now": 11724.12,
-     "base": 11701.33,
+     "base": 11703.06,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1170.13
+     "floor": 1170.31
     }
    }
   },
@@ -32360,7 +32360,7 @@
     "set_code": "LED7-EN000",
     "set_price": 37.57,
     "all_printings_low": {
-     "cardmarket": 0.74,
+     "cardmarket": 0.8,
      "tcgplayer": 0.73,
      "ebay": 1.33,
      "amazon": 3.59,
@@ -32745,7 +32745,7 @@
     "set_price": 98.04,
     "all_printings_low": {
      "cardmarket": 0.5,
-     "tcgplayer": 0.47,
+     "tcgplayer": 0.48,
      "ebay": 11.95,
      "amazon": 28.99,
      "coolstuffinc": 4.99
@@ -33134,7 +33134,7 @@
     "set_price": 478.09,
     "all_printings_low": {
      "cardmarket": 0.1,
-     "tcgplayer": 0.74,
+     "tcgplayer": 0.77,
      "ebay": 2.9,
      "amazon": 5.9,
      "coolstuffinc": 1.49
@@ -33912,7 +33912,7 @@
     "set_price": 27.0,
     "all_printings_low": {
      "cardmarket": 1.62,
-     "tcgplayer": 4.75,
+     "tcgplayer": 4.81,
      "ebay": 7.5,
      "amazon": 69.99,
      "coolstuffinc": 13.99
@@ -33922,13 +33922,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": 0.7,
+     "30d": 4.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.5,
-     "30d": 1.5,
+     "30d": 1.3,
      "30d_src": "daily snapshots"
     }
    },
@@ -33964,11 +33964,11 @@
    "set": "YuGiOh 2025 Mega Pack Tin",
    "prices": {
     "Ungraded": 20.77,
-    "Grade 7": 29.59,
-    "Grade 8": 49.58,
-    "Grade 9": 99.35,
-    "Grade 9.5": 109.0,
-    "PSA 10": 153.46
+    "Grade 7": 30.74,
+    "Grade 8": 51.32,
+    "Grade 9": 103.23,
+    "Grade 9.5": 114.0,
+    "PSA 10": 158.17
    },
    "monthly": {
     "Grade 9.5": [
@@ -34022,7 +34022,7 @@
      ],
      [
       1796108400,
-      109.0
+      114.0
      ]
     ],
     "Grade 7": [
@@ -34076,7 +34076,7 @@
      ],
      [
       1796108400,
-      29.59
+      30.74
      ]
     ],
     "Grade 9": [
@@ -34130,7 +34130,7 @@
      ],
      [
       1796108400,
-      99.35
+      103.23
      ]
     ],
     "PSA 10": [
@@ -34184,7 +34184,7 @@
      ],
      [
       1796108400,
-      153.46
+      158.17
      ]
     ],
     "Grade 8": [
@@ -34238,7 +34238,7 @@
      ],
      [
       1796108400,
-      49.58
+      51.32
      ]
     ],
     "Ungraded": [
@@ -34300,8 +34300,8 @@
     "set_code": "MP25-EN102",
     "set_price": null,
     "all_printings_low": {
-     "cardmarket": 6.65,
-     "tcgplayer": 11.88
+     "cardmarket": 6.68,
+     "tcgplayer": 12.4
     }
    },
    "change": {
@@ -34312,9 +34312,9 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.3,
-     "30d": -0.6,
+     "1d": 3.1,
+     "7d": 3.4,
+     "30d": 2.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -34683,14 +34683,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -0.2,
-     "7d": -1.2,
+     "1d": 0.0,
+     "7d": 2.9,
      "30d": -6.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.8,
-     "7d": -4.6,
+     "1d": 0.0,
+     "7d": -4.9,
      "30d": -8.1,
      "30d_src": "daily snapshots"
     }
@@ -34698,19 +34698,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 3.1,
-     "now": 375.0,
-     "base": 386.37,
+     "pct": 2.9,
+     "now": 374.26,
+     "base": 382.56,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 38.64
+     "floor": 38.26
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.7,
-     "now": 1371.12,
-     "base": 1454.0,
+     "pct": -5.6,
+     "now": 1359.75,
+     "base": 1440.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 145.4
+     "floor": 144.05
     }
    }
   },
@@ -35479,12 +35479,12 @@
    "title": "Cam Ward #352 Prices [Rookie]",
    "set": "2025 Panini Prizm",
    "prices": {
-    "Ungraded": 1.49,
+    "Ungraded": 1.44,
     "Grade 7": 3.25,
     "Grade 8": 9.0,
-    "Grade 9": 11.35,
-    "Grade 9.5": 31.22,
-    "PSA 10": 71.99
+    "Grade 9": 10.65,
+    "Grade 9.5": 31.26,
+    "PSA 10": 81.36
    },
    "monthly": {
     "Grade 9.5": [
@@ -35534,7 +35534,7 @@
      ],
      [
       1796108400,
-      31.22
+      31.26
      ]
     ],
     "Grade 7": [
@@ -35614,7 +35614,7 @@
      ],
      [
       1796108400,
-      11.35
+      10.65
      ]
     ],
     "PSA 10": [
@@ -35664,7 +35664,7 @@
      ],
      [
       1796108400,
-      71.99
+      81.36
      ]
     ],
     "Grade 8": [
@@ -35764,21 +35764,21 @@
      ],
      [
       1796108400,
-      1.49
+      1.44
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 20.2,
-     "30d": 44.7,
+     "1d": -3.4,
+     "7d": 16.1,
+     "30d": 39.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": 0.0,
+     "1d": 13.0,
+     "7d": 13.0,
+     "30d": 13.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -36161,17 +36161,17 @@
      "flag": "normal",
      "pct": 1.1,
      "now": 610.89,
-     "base": 709.38,
+     "base": 703.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 70.94
+     "floor": 70.38
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 1.5,
      "now": 5695.56,
-     "base": 5775.63,
+     "base": 5739.89,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 577.56
+     "floor": 573.99
     }
    }
   },
@@ -36186,19 +36186,15 @@
    "title": "Stephen Curry #101 Prices [Rookie]",
    "set": "2009 Topps Chrome",
    "prices": {
-    "Ungraded": 10356.0,
-    "Grade 7": 6557.31,
+    "Ungraded": 15000.0,
+    "Grade 7": 11929.5,
     "Grade 8": 12250.0,
-    "Grade 9": 16100.74,
-    "Grade 9.5": 17711.0,
-    "PSA 10": 59712.6
+    "Grade 9": 17349.49,
+    "Grade 9.5": 21191.2,
+    "PSA 10": 60387.5
    },
    "monthly": {
     "Grade 9.5": [
-     [
-      1761976800,
-      8801.06
-     ],
      [
       1764572400,
       8799.0
@@ -36244,15 +36240,15 @@
       17711.0
      ],
      [
-      1796108400,
+      1793512800,
       17711.0
+     ],
+     [
+      1796108400,
+      21191.2
      ]
     ],
     "Grade 7": [
-     [
-      1761976800,
-      5324.75
-     ],
      [
       1764572400,
       5324.75
@@ -36298,15 +36294,15 @@
       6763.47
      ],
      [
-      1796108400,
+      1793512800,
       6557.31
+     ],
+     [
+      1796108400,
+      11929.5
      ]
     ],
     "Grade 9": [
-     [
-      1761976800,
-      7867.8
-     ],
      [
       1764572400,
       8052.75
@@ -36352,15 +36348,15 @@
       16100.74
      ],
      [
-      1796108400,
+      1793512800,
       16100.74
+     ],
+     [
+      1796108400,
+      17349.49
      ]
     ],
     "PSA 10": [
-     [
-      1761976800,
-      27544.35
-     ],
      [
       1764572400,
       26952.61
@@ -36406,15 +36402,15 @@
       47158.81
      ],
      [
-      1796108400,
+      1793512800,
       59712.6
+     ],
+     [
+      1796108400,
+      60387.5
      ]
     ],
     "Grade 8": [
-     [
-      1761976800,
-      7500.0
-     ],
      [
       1764572400,
       7520.63
@@ -36460,15 +36456,15 @@
       12250.0
      ],
      [
+      1793512800,
+      12250.0
+     ],
+     [
       1796108400,
       12250.0
      ]
     ],
     "Ungraded": [
-     [
-      1761976800,
-      2425.0
-     ],
      [
       1764572400,
       2425.0
@@ -36514,22 +36510,26 @@
       10356.0
      ],
      [
-      1796108400,
+      1793512800,
       10356.0
+     ],
+     [
+      1796108400,
+      15000.0
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": 0.0,
+     "1d": 44.8,
+     "7d": 44.8,
+     "30d": 44.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": 26.6,
+     "1d": 1.1,
+     "7d": 1.1,
+     "30d": 28.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -36540,7 +36540,8 @@
      "now": 10356.0,
      "base": 10356.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1035.6
+     "floor": 1035.6,
+     "day_jump": "pending confirmation"
     },
     "PSA 10": {
      "flag": "normal",
@@ -36563,12 +36564,12 @@
    "title": "Nikola Jokic #335 Prices [Rookie]",
    "set": "2015 Panini Prizm",
    "prices": {
-    "Ungraded": 168.94,
-    "Grade 7": 107.61,
-    "Grade 8": 181.0,
+    "Ungraded": 164.25,
+    "Grade 7": 107.47,
+    "Grade 8": 197.5,
     "Grade 9": 337.0,
-    "Grade 9.5": 450.43,
-    "PSA 10": 910.0
+    "Grade 9.5": 452.26,
+    "PSA 10": 905.97
    },
    "monthly": {
     "Grade 9.5": [
@@ -36622,7 +36623,7 @@
      ],
      [
       1796108400,
-      450.43
+      452.26
      ]
     ],
     "Grade 7": [
@@ -36676,7 +36677,7 @@
      ],
      [
       1796108400,
-      107.61
+      107.47
      ]
     ],
     "Grade 9": [
@@ -36784,7 +36785,7 @@
      ],
      [
       1796108400,
-      910.0
+      905.97
      ]
     ],
     "Grade 8": [
@@ -36838,7 +36839,7 @@
      ],
      [
       1796108400,
-      181.0
+      197.5
      ]
     ],
     "Ungraded": [
@@ -36892,21 +36893,21 @@
      ],
      [
       1796108400,
-      168.94
+      164.25
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -1.0,
-     "30d": -6.9,
+     "1d": -2.8,
+     "7d": -3.8,
+     "30d": -8.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -2.0,
-     "30d": -0.5,
+     "1d": -0.4,
+     "7d": -2.5,
+     "30d": -4.3,
      "30d_src": "daily snapshots"
     }
    },
@@ -37275,14 +37276,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 20.5,
-     "7d": 20.5,
+     "1d": 0.0,
+     "7d": 7.1,
      "30d": -46.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -6.3,
-     "7d": -9.7,
+     "1d": 0.0,
+     "7d": -13.0,
      "30d": -10.8,
      "30d_src": "daily snapshots"
     }
@@ -37290,19 +37291,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -35.8,
-     "now": 2.0,
+     "pct": 7.1,
+     "now": 2.41,
      "base": 3.12,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -7.8,
-     "now": 57.45,
-     "base": 62.3,
+     "pct": -13.0,
+     "now": 53.82,
+     "base": 60.9,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6.23
+     "floor": 6.09
     }
    }
   },
@@ -37645,13 +37646,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -12.5,
+     "7d": -19.5,
      "30d": -4.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 7.0,
+     "7d": -0.4,
      "30d": -9.2,
      "30d_src": "daily snapshots"
     }
@@ -37661,7 +37662,7 @@
      "flag": "normal",
      "pct": -15.2,
      "now": 16.03,
-     "base": 17.8,
+     "base": 18.09,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -37669,9 +37670,9 @@
      "flag": "normal",
      "pct": 1.6,
      "now": 274.0,
-     "base": 285.0,
+     "base": 283.38,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 28.5
+     "floor": 28.34
     }
    }
   },
@@ -38373,13 +38374,13 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -0.8,
+     "1d": 0.0,
      "7d": -0.8,
      "30d": -5.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.0,
+     "1d": 0.0,
      "7d": -0.0,
      "30d": -0.0,
      "30d_src": "daily snapshots"
@@ -38388,8 +38389,8 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.5,
-     "now": 4257.19,
+     "pct": -5.3,
+     "now": 4223.59,
      "base": 4458.75,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 445.88
@@ -38397,7 +38398,7 @@
     "PSA 10": {
      "flag": "normal",
      "pct": -0.0,
-     "now": 18903.39,
+     "now": 18901.13,
      "base": 18907.97,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 1890.8
@@ -38415,12 +38416,12 @@
    "title": "Shohei Ohtani #150 Prices [Rookie]",
    "set": "2018 Topps Chrome",
    "prices": {
-    "Ungraded": 408.42,
+    "Ungraded": 411.36,
     "Grade 7": 350.0,
     "Grade 8": 378.78,
-    "Grade 9": 421.5,
-    "Grade 9.5": 577.14,
-    "PSA 10": 845.46
+    "Grade 9": 414.39,
+    "Grade 9.5": 589.46,
+    "PSA 10": 855.67
    },
    "monthly": {
     "Grade 9.5": [
@@ -38474,7 +38475,7 @@
      ],
      [
       1796108400,
-      577.14
+      589.46
      ]
     ],
     "Grade 7": [
@@ -38582,7 +38583,7 @@
      ],
      [
       1796108400,
-      421.5
+      414.39
      ]
     ],
     "PSA 10": [
@@ -38636,7 +38637,7 @@
      ],
      [
       1796108400,
-      845.46
+      855.67
      ]
     ],
     "Grade 8": [
@@ -38744,21 +38745,21 @@
      ],
      [
       1796108400,
-      408.42
+      411.36
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -6.6,
-     "30d": -10.5,
+     "1d": 0.7,
+     "7d": -6.0,
+     "30d": -7.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -3.9,
-     "30d": -7.2,
+     "1d": 1.2,
+     "7d": -2.7,
+     "30d": -9.9,
      "30d_src": "daily snapshots"
     }
    },
@@ -39144,7 +39145,7 @@
      "flag": "normal",
      "pct": -11.2,
      "now": 6.21,
-     "base": 6.93,
+     "base": 6.79,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -39169,12 +39170,12 @@
    "title": "Aaron Judge #287 Prices [Rookie]",
    "set": "2017 Topps",
    "prices": {
-    "Ungraded": 28.5,
-    "Grade 7": 39.73,
-    "Grade 8": 50.0,
-    "Grade 9": 83.5,
-    "Grade 9.5": 100.0,
-    "PSA 10": 249.93
+    "Ungraded": 27.05,
+    "Grade 7": 39.65,
+    "Grade 8": 48.83,
+    "Grade 9": 81.0,
+    "Grade 9.5": 102.37,
+    "PSA 10": 245.0
    },
    "monthly": {
     "Grade 9.5": [
@@ -39228,7 +39229,7 @@
      ],
      [
       1796108400,
-      100.0
+      102.37
      ]
     ],
     "Grade 7": [
@@ -39282,7 +39283,7 @@
      ],
      [
       1796108400,
-      39.73
+      39.65
      ]
     ],
     "Grade 9": [
@@ -39336,7 +39337,7 @@
      ],
      [
       1796108400,
-      83.5
+      81.0
      ]
     ],
     "PSA 10": [
@@ -39390,7 +39391,7 @@
      ],
      [
       1796108400,
-      249.93
+      245.0
      ]
     ],
     "Grade 8": [
@@ -39444,7 +39445,7 @@
      ],
      [
       1796108400,
-      50.0
+      48.83
      ]
     ],
     "Ungraded": [
@@ -39498,21 +39499,21 @@
      ],
      [
       1796108400,
-      28.5
+      27.05
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -3.4,
-     "30d": 7.3,
+     "1d": -5.1,
+     "7d": -8.3,
+     "30d": 1.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 5.6,
-     "30d": -7.5,
+     "1d": -2.0,
+     "7d": 3.5,
+     "30d": -9.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -39546,12 +39547,12 @@
    "title": "Vladimir Guerrero Jr. #201 Prices [Rookie]",
    "set": "2019 Topps Chrome",
    "prices": {
-    "Ungraded": 2.0,
+    "Ungraded": 2.38,
     "Grade 7": 2.76,
     "Grade 8": 10.5,
     "Grade 9": 13.75,
     "Grade 9.5": 19.99,
-    "PSA 10": 32.98
+    "PSA 10": 29.14
    },
    "monthly": {
     "Grade 9.5": [
@@ -39767,7 +39768,7 @@
      ],
      [
       1796108400,
-      32.98
+      29.14
      ]
     ],
     "Grade 8": [
@@ -39875,21 +39876,21 @@
      ],
      [
       1796108400,
-      2.0
+      2.38
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -33.8,
-     "30d": -29.1,
+     "1d": 19.0,
+     "7d": -21.2,
+     "30d": -15.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.1,
-     "30d": -1.2,
+     "1d": -11.6,
+     "7d": -11.6,
+     "30d": -12.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -39897,13 +39898,13 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 2.0,
-     "base": 2.82
+     "base": 2.825
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.3,
+     "pct": -2.8,
      "now": 32.98,
-     "base": 34.11,
+     "base": 33.91,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -39920,9 +39921,9 @@
    "title": "Paul Skenes #USC88 Prices [Rookie]",
    "set": "2024 Topps Chrome Update",
    "prices": {
-    "Ungraded": 4.13,
+    "Ungraded": 4.32,
     "Grade 7": 13.0,
-    "Grade 8": 15.65,
+    "Grade 8": 15.67,
     "Grade 9": 18.75,
     "Grade 9.5": 25.0,
     "PSA 10": 100.0
@@ -40195,7 +40196,7 @@
      ],
      [
       1796108400,
-      15.65
+      15.67
      ]
     ],
     "Ungraded": [
@@ -40249,15 +40250,15 @@
      ],
      [
       1796108400,
-      4.13
+      4.32
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": -14.7,
+     "1d": 4.6,
+     "7d": 4.6,
+     "30d": -10.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -40612,7 +40613,7 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 1.58,
-     "base": 1.54
+     "base": 1.58
     },
     "PSA 10": {
      "flag": "normal",
@@ -41592,9 +41593,9 @@
      "flag": "normal",
      "pct": 2.3,
      "now": 88.5,
-     "base": 89.12,
+     "base": 88.24,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.91
+     "floor": 8.82
     },
     "PSA 10": {
      "flag": "SPIKE_ALERT",
@@ -41967,19 +41968,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.2,
+     "pct": -6.4,
      "now": 82.49,
-     "base": 87.95,
+     "base": 88.13,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.79
+     "floor": 8.81
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -12.6,
+     "pct": -10.7,
      "now": 333.79,
-     "base": 381.71,
+     "base": 373.76,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 38.17
+     "floor": 37.38
     }
    }
   },
@@ -42331,13 +42332,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 2.5,
-     "30d": 1.8,
+     "30d": 0.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 10.2,
-     "30d": -4.9,
+     "30d": -2.5,
      "30d_src": "daily snapshots"
     }
    },
@@ -42354,9 +42355,9 @@
      "flag": "normal",
      "pct": 10.2,
      "now": 227.5,
-     "base": 230.75,
+     "base": 229.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 23.08
+     "floor": 22.98
     }
    }
   },
@@ -42371,12 +42372,12 @@
    "title": "Charmeleon #169 Prices",
    "set": "Pokemon Scarlet & Violet 151",
    "prices": {
-    "Ungraded": 50.83,
+    "Ungraded": 49.47,
     "Grade 7": 49.0,
-    "Grade 8": 53.29,
-    "Grade 9": 74.0,
-    "Grade 9.5": 81.0,
-    "PSA 10": 369.51
+    "Grade 8": 53.65,
+    "Grade 9": 75.0,
+    "Grade 9.5": 75.74,
+    "PSA 10": 369.99
    },
    "monthly": {
     "Grade 9.5": [
@@ -42430,7 +42431,7 @@
      ],
      [
       1796108400,
-      81.0
+      75.74
      ]
     ],
     "Grade 7": [
@@ -42538,7 +42539,7 @@
      ],
      [
       1796108400,
-      74.0
+      75.0
      ]
     ],
     "PSA 10": [
@@ -42592,7 +42593,7 @@
      ],
      [
       1796108400,
-      369.51
+      369.99
      ]
     ],
     "Grade 8": [
@@ -42646,7 +42647,7 @@
      ],
      [
       1796108400,
-      53.29
+      53.65
      ]
     ],
     "Ungraded": [
@@ -42700,21 +42701,21 @@
      ],
      [
       1796108400,
-      50.83
+      49.47
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 0.3,
-     "30d": -4.1,
+     "1d": -2.7,
+     "7d": -2.4,
+     "30d": -6.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -3.4,
-     "30d": -13.1,
+     "1d": 0.1,
+     "7d": -3.3,
+     "30d": -12.9,
      "30d_src": "daily snapshots"
     }
    },
@@ -43100,9 +43101,9 @@
      "flag": "normal",
      "pct": -5.6,
      "now": 74.66,
-     "base": 79.09,
+     "base": 78.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.91
+     "floor": 7.85
     },
     "PSA 10": {
      "flag": "normal",
@@ -43125,7 +43126,7 @@
    "title": "Zapdos ex #192 Prices",
    "set": "Pokemon Scarlet & Violet 151",
    "prices": {
-    "Ungraded": 11.12,
+    "Ungraded": 10.32,
     "Grade 7": 11.63,
     "Grade 8": 17.43,
     "Grade 9": 29.99,
@@ -43454,15 +43455,15 @@
      ],
      [
       1796108400,
-      11.12
+      10.32
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 7.1,
-     "30d": 8.3,
+     "1d": -7.2,
+     "7d": -0.6,
+     "30d": 0.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -43860,11 +43861,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -10.5,
+     "pct": -9.5,
      "now": 190.0,
-     "base": 212.32,
+     "base": 209.89,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 21.23
+     "floor": 20.99
     }
    }
   },
@@ -43879,10 +43880,10 @@
    "title": "Caterpie #172 Prices",
    "set": "Pokemon Scarlet & Violet 151",
    "prices": {
-    "Ungraded": 15.35,
+    "Ungraded": 15.85,
     "Grade 7": 16.5,
     "Grade 8": 18.49,
-    "Grade 9": 32.76,
+    "Grade 9": 33.11,
     "Grade 9.5": 36.0,
     "PSA 10": 156.66
    },
@@ -44046,7 +44047,7 @@
      ],
      [
       1796108400,
-      32.76
+      33.11
      ]
     ],
     "PSA 10": [
@@ -44208,15 +44209,15 @@
      ],
      [
       1796108400,
-      15.35
+      15.85
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -0.1,
-     "30d": -4.4,
+     "1d": 3.3,
+     "7d": 3.1,
+     "30d": -1.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -44593,13 +44594,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": -5.7,
-     "30d": -4.1,
+     "30d": -2.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -3.1,
+     "30d": -2.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -44985,7 +44986,7 @@
      "flag": "normal",
      "pct": 6.6,
      "now": 17.74,
-     "base": 17.45,
+     "base": 17.41,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -45347,13 +45348,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": 4.7,
-     "30d": -9.2,
+     "30d": -9.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -7.0,
-     "30d": -8.3,
+     "30d": -5.8,
      "30d_src": "daily snapshots"
     }
    },
@@ -45386,7 +45387,7 @@
    "title": "Blue-Eyes White Dragon SKE-001 Prices",
    "set": "YuGiOh Starter Deck: Kaiba Evolution",
    "prices": {
-    "Ungraded": 3.76,
+    "Ungraded": 4.07,
     "Grade 7": 19.0,
     "Grade 8": 23.14,
     "Grade 9": 60.98,
@@ -45715,15 +45716,15 @@
      ],
      [
       1796108400,
-      3.76
+      4.07
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 3.9,
-     "30d": 43.0,
+     "1d": 8.2,
+     "7d": 12.4,
+     "30d": 54.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -46096,7 +46097,7 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": -26.6,
-     "30d": 1.5,
+     "30d": -26.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -46886,7 +46887,7 @@
      "flag": "normal",
      "pct": -13.4,
      "now": 8.06,
-     "base": 8.57,
+     "base": 8.65,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -47309,11 +47310,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 14.6,
+     "pct": 11.1,
      "now": 57.69,
-     "base": 50.34,
+     "base": 51.92,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5.03
+     "floor": 5.19
     },
     "PSA 10": {
      "flag": "normal",
@@ -48063,9 +48064,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 9.4,
+     "pct": 8.5,
      "now": 16.81,
-     "base": 15.37,
+     "base": 15.5,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -48469,9 +48470,9 @@
     "Ungraded": 4152.0,
     "Grade 7": 25000.0,
     "Grade 8": 31100.0,
-    "Grade 9": 41117.64,
-    "Grade 9.5": 73286.08,
-    "PSA 10": 990000.0
+    "Grade 9": 46340.42,
+    "Grade 9.5": 73384.02,
+    "PSA 10": 585829.02
    },
    "monthly": {
     "Grade 9.5": [
@@ -48525,7 +48526,7 @@
      ],
      [
       1796108400,
-      73286.08
+      73384.02
      ]
     ],
     "Grade 7": [
@@ -48633,7 +48634,7 @@
      ],
      [
       1796108400,
-      41117.64
+      46340.42
      ]
     ],
     "PSA 10": [
@@ -48687,7 +48688,7 @@
      ],
      [
       1796108400,
-      990000.0
+      585829.02
      ]
     ],
     "Grade 8": [
@@ -48803,13 +48804,13 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": -38.4,
-     "30d": -35.8,
+     "30d": -40.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 188.5,
-     "30d": 133.3,
+     "1d": -40.8,
+     "7d": 70.7,
+     "30d": 70.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -48828,7 +48829,8 @@
      "now": 990000.0,
      "base": 343098.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 34309.8
+     "floor": 34309.8,
+     "day_jump": "pending confirmation"
     }
    }
   },
@@ -49177,14 +49179,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 1.1,
-     "7d": 8.1,
+     "1d": 0.0,
+     "7d": 0.6,
      "30d": -26.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -10.8,
+     "7d": 0.0,
      "30d": 12.1,
      "30d_src": "daily snapshots"
     }
@@ -49192,11 +49194,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -8.9,
-     "now": 904.75,
-     "base": 993.24,
+     "pct": 0.6,
+     "now": 914.88,
+     "base": 991.24,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 99.32
+     "floor": 99.12
     },
     "PSA 10": {
      "flag": "normal",
@@ -49218,12 +49220,12 @@
    "title": "Venusaur [1st Edition] #15 Prices",
    "set": "Pokemon Base Set",
    "prices": {
-    "Ungraded": 1000.0,
+    "Ungraded": 989.0,
     "Grade 7": 2480.62,
-    "Grade 8": 4035.0,
-    "Grade 9": 7058.48,
-    "Grade 9.5": 7764.0,
-    "PSA 10": 65421.62
+    "Grade 8": 3910.0,
+    "Grade 9": 7053.36,
+    "Grade 9.5": 7759.0,
+    "PSA 10": 63960.81
    },
    "monthly": {
     "Grade 9.5": [
@@ -49277,7 +49279,7 @@
      ],
      [
       1796108400,
-      7764.0
+      7759.0
      ]
     ],
     "Grade 7": [
@@ -49385,7 +49387,7 @@
      ],
      [
       1796108400,
-      7058.48
+      7053.36
      ]
     ],
     "PSA 10": [
@@ -49439,7 +49441,7 @@
      ],
      [
       1796108400,
-      65421.62
+      63960.81
      ]
     ],
     "Grade 8": [
@@ -49493,7 +49495,7 @@
      ],
      [
       1796108400,
-      4035.0
+      3910.0
      ]
     ],
     "Ungraded": [
@@ -49547,21 +49549,21 @@
      ],
      [
       1796108400,
-      1000.0
+      989.0
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 0.0,
-     "30d": -4.8,
+     "1d": -1.1,
+     "7d": -1.1,
+     "30d": -9.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -3.2,
-     "30d": -4.9,
+     "1d": -2.2,
+     "7d": -5.4,
+     "30d": -6.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -49930,7 +49932,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 9.6,
+     "7d": 7.2,
      "30d": 0.0,
      "30d_src": "daily snapshots"
     },
@@ -50322,10 +50324,9 @@
      "flag": "normal",
      "pct": 14.6,
      "now": 1145.0,
-     "base": 1082.2,
+     "base": 1081.43,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 108.22,
-     "day_jump": "confirmed"
+     "floor": 108.14
     },
     "PSA 10": {
      "flag": "normal",
@@ -50726,9 +50727,9 @@
     "Ungraded": 198.81,
     "Grade 7": 242.25,
     "Grade 8": 461.59,
-    "Grade 9": 631.73,
+    "Grade 9": 631.38,
     "Grade 9.5": 1773.93,
-    "PSA 10": 6043.73
+    "PSA 10": 6034.65
    },
    "monthly": {
     "Grade 9.5": [
@@ -50890,7 +50891,7 @@
      ],
      [
       1796108400,
-      631.73
+      631.38
      ]
     ],
     "PSA 10": [
@@ -50944,7 +50945,7 @@
      ],
      [
       1796108400,
-      6043.73
+      6034.65
      ]
     ],
     "Grade 8": [
@@ -51059,14 +51060,14 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 23.3,
+     "7d": 8.7,
      "30d": 24.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": -14.9,
-     "30d": -14.9,
+     "1d": -0.2,
+     "7d": -15.0,
+     "30d": -15.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -51811,13 +51812,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 18.7,
+     "7d": 18.9,
      "30d": -9.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.6,
+     "7d": 14.0,
      "30d": -8.6,
      "30d_src": "daily snapshots"
     }
@@ -51835,9 +51836,9 @@
      "flag": "normal",
      "pct": 14.0,
      "now": 33708.35,
-     "base": 37738.25,
+     "base": 37684.56,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 3773.83
+     "floor": 3768.46
     }
    }
   },
@@ -52205,8 +52206,7 @@
      "now": 173.74,
      "base": 300.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 30.0,
-     "day_jump": "confirmed"
+     "floor": 30.0
     },
     "PSA 10": {
      "flag": "normal",
@@ -52563,8 +52563,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -17.0,
-     "7d": -6.0,
+     "1d": 0.0,
+     "7d": -16.1,
      "30d": -0.1,
      "30d_src": "daily snapshots"
     },
@@ -52578,19 +52578,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 19.5,
-     "now": 353.66,
-     "base": 295.88,
+     "pct": -16.1,
+     "now": 293.5,
+     "base": 301.36,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 29.59
+     "floor": 30.14
     },
     "PSA 10": {
      "flag": "normal",
      "pct": -12.2,
      "now": 14314.43,
-     "base": 14830.26,
+     "base": 14855.48,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1483.03
+     "floor": 1485.55
     }
    }
   },
@@ -52608,7 +52608,7 @@
     "Grade 7": 258.0,
     "Grade 8": 475.0,
     "Grade 9": 724.0,
-    "Grade 9.5": 752.24,
+    "Grade 9.5": 750.25,
     "PSA 10": 5320.0
    },
    "monthly": {
@@ -52663,7 +52663,7 @@
      ],
      [
       1796108400,
-      752.24
+      750.25
      ]
     ],
     "Grade 7": [
@@ -52941,7 +52941,7 @@
     "Ungraded": {
      "1d": 0.0,
      "7d": -8.9,
-     "30d": 6.8,
+     "30d": 2.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -53315,8 +53315,8 @@
    },
    "change": {
     "Ungraded": {
-     "1d": -8.4,
-     "7d": 5.3,
+     "1d": 0.0,
+     "7d": -8.6,
      "30d": 8.8,
      "30d_src": "daily snapshots"
     },
@@ -53329,9 +53329,9 @@
    },
    "signal": {
     "Ungraded": {
-     "flag": "SPIKE_WATCH",
-     "pct": 31.5,
-     "now": 54.57,
+     "flag": "normal",
+     "pct": 20.5,
+     "now": 50.0,
      "base": 41.5,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
@@ -53340,9 +53340,9 @@
      "flag": "SPIKE_WATCH",
      "pct": 37.3,
      "now": 2162.5,
-     "base": 1575.47,
+     "base": 1575.36,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 157.55
+     "floor": 157.54
     }
    }
   },
@@ -53686,16 +53686,15 @@
      "now": 1878.44,
      "base": 1191.76,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 119.18,
-     "day_jump": "confirmed"
+     "floor": 119.18
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 10.1,
+     "pct": 5.2,
      "now": 86761.61,
-     "base": 78788.65,
+     "base": 82502.07,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7878.87
+     "floor": 8250.21
     }
    }
   },
@@ -53709,12 +53708,12 @@
    "title": "Ash Blossom & Joyous Spring [1st Edition] MACR-EN036 Prices",
    "set": "YuGiOh Maximum Crisis",
    "prices": {
-    "Ungraded": 19.29,
-    "Grade 7": 31.09,
-    "Grade 8": 51.85,
+    "Ungraded": 19.24,
+    "Grade 7": 28.55,
+    "Grade 8": 48.02,
     "Grade 9": 56.97,
     "Grade 9.5": 63.0,
-    "PSA 10": 864.84
+    "PSA 10": 882.42
    },
    "monthly": {
     "Grade 9.5": [
@@ -53822,7 +53821,7 @@
      ],
      [
       1796108400,
-      31.09
+      28.55
      ]
     ],
     "Grade 9": [
@@ -53930,7 +53929,7 @@
      ],
      [
       1796108400,
-      864.84
+      882.42
      ]
     ],
     "Grade 8": [
@@ -53984,7 +53983,7 @@
      ],
      [
       1796108400,
-      51.85
+      48.02
      ]
     ],
     "Ungraded": [
@@ -54038,21 +54037,21 @@
      ],
      [
       1796108400,
-      19.29
+      19.24
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": -8.2,
-     "30d": -2.1,
+     "1d": -0.3,
+     "7d": -8.4,
+     "30d": -2.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 4.2,
-     "30d": 12.2,
+     "1d": 2.0,
+     "7d": 6.4,
+     "30d": 14.4,
      "30d_src": "daily snapshots"
     }
    },
@@ -54420,14 +54419,14 @@
    },
    "change": {
     "Ungraded": {
-     "1d": 18.8,
-     "7d": 14.4,
+     "1d": 0.0,
+     "7d": 8.1,
      "30d": 21.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.0,
+     "7d": 0.0,
      "30d": 0.0,
      "30d_src": "daily snapshots"
     }
@@ -54435,9 +54434,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -9.0,
-     "now": 9.1,
-     "base": 9.44,
+     "pct": 14.4,
+     "now": 10.81,
+     "base": 9.45,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -54461,12 +54460,12 @@
    "title": "Blue-Eyes Toon Dragon [1st Edition] SDP-020 Prices",
    "set": "YuGiOh Starter Deck: Pegasus",
    "prices": {
-    "Ungraded": 5.0,
+    "Ungraded": 4.85,
     "Grade 7": 24.0,
-    "Grade 8": 29.55,
+    "Grade 8": 29.64,
     "Grade 9": 89.5,
     "Grade 9.5": 98.0,
-    "PSA 10": 267.13
+    "PSA 10": 267.5
    },
    "monthly": {
     "Grade 9.5": [
@@ -54682,7 +54681,7 @@
      ],
      [
       1796108400,
-      267.13
+      267.5
      ]
     ],
     "Grade 8": [
@@ -54736,7 +54735,7 @@
      ],
      [
       1796108400,
-      29.55
+      29.64
      ]
     ],
     "Ungraded": [
@@ -54790,21 +54789,21 @@
      ],
      [
       1796108400,
-      5.0
+      4.85
      ]
     ]
    },
    "change": {
     "Ungraded": {
-     "1d": 0.0,
-     "7d": 8.5,
-     "30d": -3.5,
+     "1d": -3.0,
+     "7d": 5.2,
+     "30d": -6.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.0,
-     "7d": 0.4,
-     "30d": -0.1,
+     "1d": 0.1,
+     "7d": 0.6,
+     "30d": 0.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -55197,9 +55196,9 @@
      "flag": "normal",
      "pct": 6.9,
      "now": 4935.65,
-     "base": 4645.49,
+     "base": 4642.83,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 464.55
+     "floor": 464.28
     }
    }
   }

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T05:07:29+00:00",
+ "generated": "2026-12-16T20:22:59+00:00",
  "as_of": "2026-12-16",
- "prices_updated": "2026-12-16T05:05:00+00:00",
+ "prices_updated": "2026-12-16T20:20:27+00:00",
  "rule": "research/spike-rule.md",
  "items": {
   "pokemon-base-set/charizard-4": {
@@ -107,7 +107,7 @@
     "d7_pct": -13.6,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 27,
+     "n_short": 25,
      "n_base": 0,
      "n_sales_listed": 27
     }
@@ -143,11 +143,11 @@
     "floor": 172.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 24,
-    "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 7,
+    "n_base": 21,
+    "confirm": "3 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:05+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:33+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
    },
    "PSA 10": {
@@ -162,26 +162,31 @@
     "n_base": 11,
     "confirm": "0 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:05+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:33+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215"
    }
   },
   "pokemon-scarlet-&-violet-151/charizard-ex-199": {
    "name": "Charizard ex #199 (151)",
    "Ungraded": {
+    "variant": "snapshot",
+    "now": 285.6,
+    "n_snapshots": 57,
+    "n_changes": 20,
+    "days_of_history": 60,
+    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": 0.9,
-    "now": 282.5,
-    "base": 280.0,
-    "floor": 28.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 20,
-    "n_base": 9,
-    "confirm": "2 of 20 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:07+00:00",
-    "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charizard-ex-199"
+    "pct": 2.6,
+    "base": 278.41,
+    "floor": 27.84,
+    "d30_pct": 2.6,
+    "d7_pct": 2.0,
+    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
+    "sales_check": {
+     "n_short": 30,
+     "n_base": 0,
+     "n_sales_listed": 30
+    }
    },
    "PSA 10": {
     "flag": "normal",
@@ -195,7 +200,7 @@
     "n_base": 20,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:07+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:35+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charizard-ex-199"
    }
   },
@@ -203,32 +208,32 @@
    "name": "Giratina VSTAR GG69 (Crown Zenith)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 5.1,
-    "now": 240.5,
-    "base": 228.8,
-    "floor": 22.88,
+    "pct": 0.7,
+    "now": 229.99,
+    "base": 228.5,
+    "floor": 22.85,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 8,
-    "n_base": 19,
-    "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
+    "n_short": 11,
+    "n_base": 17,
+    "confirm": "0 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:08+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:36+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-crown-zenith/giratina-vstar-gg69"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -4.6,
-    "now": 405.5,
-    "base": 425.0,
-    "floor": 42.5,
+    "pct": -5.1,
+    "now": 413.0,
+    "base": 435.0,
+    "floor": 43.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 12,
-    "n_base": 17,
-    "confirm": "0 of 12 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:08+00:00",
+    "n_short": 16,
+    "n_base": 13,
+    "confirm": "0 of 16 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 29,
+    "sales_fetched_at": "2026-12-16T20:20:36+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-crown-zenith/giratina-vstar-gg69"
    }
   },
@@ -236,32 +241,32 @@
    "name": "Umbreon ex #161 (Prismatic Evolutions)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -8.1,
-    "now": 855.0,
-    "base": 930.0,
-    "floor": 93.0,
+    "pct": 10.8,
+    "now": 953.27,
+    "base": 860.0,
+    "floor": 86.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 14,
-    "n_base": 13,
-    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
+    "n_short": 23,
+    "n_base": 5,
+    "confirm": "9 of 23 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:13+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:41+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -2.5,
-    "now": 3850.0,
-    "base": 3950.0,
-    "floor": 395.0,
+    "pct": 0.0,
+    "now": 3900.0,
+    "base": 3900.0,
+    "floor": 390.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 8,
+    "n_short": 9,
     "n_base": 18,
-    "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
+    "confirm": "0 of 9 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:13+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:41+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161"
    }
   },
@@ -269,32 +274,32 @@
    "name": "Charizard ex #234 (Paldean Fates)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 13.2,
+    "pct": 13.3,
     "now": 215.0,
-    "base": 190.0,
-    "floor": 19.0,
+    "base": 189.75,
+    "floor": 18.98,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 15,
-    "n_base": 13,
-    "confirm": "2 of 15 recent sales beyond \u00b125% of baseline",
+    "n_short": 18,
+    "n_base": 10,
+    "confirm": "2 of 18 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:14+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:42+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-paldean-fates/charizard-ex-234"
    },
    "PSA 10": {
     "flag": "normal",
     "pct": 3.0,
     "now": 618.0,
-    "base": 599.99,
+    "base": 600.0,
     "floor": 60.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 21,
-    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 6,
+    "n_base": 20,
+    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:14+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:42+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-paldean-fates/charizard-ex-234"
    }
   },
@@ -302,17 +307,17 @@
    "name": "Pikachu ex #238 (Surging Sparks)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -0.2,
-    "now": 184.63,
+    "pct": 6.1,
+    "now": 196.25,
     "base": 185.0,
     "floor": 18.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 16,
-    "n_base": 13,
-    "confirm": "2 of 16 recent sales beyond \u00b125% of baseline",
+    "n_short": 20,
+    "n_base": 9,
+    "confirm": "2 of 20 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:15+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:42+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238"
    },
    "PSA 10": {
@@ -327,7 +332,7 @@
     "n_base": 11,
     "confirm": "0 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:15+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:42+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238"
    }
   },
@@ -335,17 +340,17 @@
    "name": "Blue-Eyes White Dragon LOB-001 (Unlimited)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 12.7,
-    "now": 88.75,
-    "base": 78.75,
-    "floor": 7.88,
+    "pct": -24.4,
+    "now": 62.39,
+    "base": 82.5,
+    "floor": 8.25,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 26,
-    "confirm": "2 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 5,
+    "n_base": 25,
+    "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:16+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:44+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/blue-eyes-white-dragon-lob-001"
    },
    "PSA 10": {
@@ -373,17 +378,17 @@
    "name": "Michael Jordan 1986 Fleer #57",
    "Ungraded": {
     "flag": "normal",
-    "pct": -6.1,
-    "now": 3350.0,
+    "pct": 3.0,
+    "now": 3675.0,
     "base": 3566.5,
     "floor": 356.65,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
-    "n_short": 3,
+    "n_short": 4,
     "n_base": 14,
-    "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 18,
-    "sales_fetched_at": "2026-12-16T05:05:31+00:00",
+    "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 19,
+    "sales_fetched_at": "2026-12-16T20:20:59+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/michael-jordan-57"
    },
    "PSA 10": {
@@ -421,7 +426,7 @@
     "n_base": 23,
     "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:37+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:04+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2003-topps-chrome/lebron-james-111"
    },
    "PSA 10": {
@@ -449,32 +454,32 @@
    "name": "Luka Doncic 2018 Prizm #280",
    "Ungraded": {
     "flag": "normal",
-    "pct": -10.4,
-    "now": 60.0,
-    "base": 67.0,
-    "floor": 6.7,
+    "pct": -8.6,
+    "now": 61.0,
+    "base": 66.77,
+    "floor": 6.68,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 11,
-    "n_base": 19,
-    "confirm": "2 of 11 recent sales beyond \u00b125% of baseline",
+    "n_short": 13,
+    "n_base": 17,
+    "confirm": "2 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:41+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:09+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2018-panini-prizm/luka-doncic-280"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": 4.4,
+    "pct": 6.3,
     "now": 245.0,
-    "base": 234.75,
-    "floor": 23.48,
+    "base": 230.5,
+    "floor": 23.05,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 14,
-    "n_base": 12,
-    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:41+00:00",
+    "n_short": 16,
+    "n_base": 10,
+    "confirm": "1 of 16 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 27,
+    "sales_fetched_at": "2026-12-16T20:21:09+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2018-panini-prizm/luka-doncic-280"
    }
   },
@@ -563,32 +568,32 @@
    "name": "Joe Burrow 2020 Prizm #307",
    "Ungraded": {
     "flag": "normal",
-    "pct": -6.6,
-    "now": 18.21,
-    "base": 19.5,
+    "pct": 5.2,
+    "now": 19.99,
+    "base": 19.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 11,
-    "n_base": 19,
-    "confirm": "3 of 11 recent sales beyond \u00b125% of baseline",
+    "n_short": 15,
+    "n_base": 12,
+    "confirm": "4 of 15 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:56+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:24+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/joe-burrow-307"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -3.5,
+    "pct": -4.3,
     "now": 165.0,
-    "base": 170.99,
-    "floor": 17.1,
+    "base": 172.45,
+    "floor": 17.25,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 6,
-    "n_base": 21,
-    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
+    "n_short": 7,
+    "n_base": 19,
+    "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:56+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:24+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/joe-burrow-307"
    }
   },
@@ -639,17 +644,17 @@
    "name": "Mike Trout 2011 Topps Update #US175",
    "Ungraded": {
     "flag": "normal",
-    "pct": 5.5,
-    "now": 266.5,
-    "base": 252.5,
-    "floor": 25.25,
+    "pct": 12.0,
+    "now": 280.0,
+    "base": 250.0,
+    "floor": 25.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 20,
-    "confirm": "2 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 11,
+    "n_base": 19,
+    "confirm": "2 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:09+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2011-topps-update/mike-trout-us175"
    },
    "PSA 10": {
@@ -664,7 +669,7 @@
     "n_base": 23,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:09+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2011-topps-update/mike-trout-us175"
    }
   },
@@ -682,22 +687,22 @@
     "n_base": 17,
     "confirm": "2 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:11+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:41+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/shohei-ohtani-us1"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -9.4,
-    "now": 358.36,
+    "pct": -9.0,
+    "now": 360.0,
     "base": 395.66,
     "floor": 39.57,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 12,
+    "n_short": 13,
     "n_base": 8,
-    "confirm": "0 of 12 recent sales beyond \u00b125% of baseline",
+    "confirm": "0 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 23,
-    "sales_fetched_at": "2026-12-16T05:06:11+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:41+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/shohei-ohtani-us1"
    }
   },
@@ -718,9 +723,9 @@
     "d7_pct": 0.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 29,
+     "n_short": 28,
      "n_base": 0,
-     "n_sales_listed": 30
+     "n_sales_listed": 29
     }
    },
    "PSA 10": {
@@ -753,22 +758,22 @@
     "n_base": 25,
     "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:06+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:33+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-evolving-skies/rayquaza-vmax-218"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": 1.9,
-    "now": 1651.5,
-    "base": 1619.99,
-    "floor": 162.0,
+    "pct": 2.6,
+    "now": 1653.0,
+    "base": 1610.99,
+    "floor": 161.1,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 14,
-    "n_base": 9,
-    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
+    "n_short": 15,
+    "n_base": 8,
+    "confirm": "0 of 15 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:06+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:33+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-evolving-skies/rayquaza-vmax-218"
    }
   },
@@ -776,32 +781,32 @@
    "name": "Giratina V #186 (Lost Origin)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 8.4,
+    "pct": 6.8,
     "now": 735.0,
-    "base": 678.24,
-    "floor": 67.82,
+    "base": 688.5,
+    "floor": 68.85,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 26,
-    "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:09+00:00",
+    "n_short": 6,
+    "n_base": 22,
+    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 29,
+    "sales_fetched_at": "2026-12-16T20:20:37+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-lost-origin/giratina-v-186"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": 3.5,
-    "now": 2639.64,
-    "base": 2550.0,
-    "floor": 255.0,
+    "pct": 5.2,
+    "now": 2657.32,
+    "base": 2525.5,
+    "floor": 252.55,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 7,
-    "n_base": 19,
-    "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
+    "n_short": 8,
+    "n_base": 18,
+    "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:09+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:37+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-lost-origin/giratina-v-186"
    }
   },
@@ -809,65 +814,70 @@
    "name": "Lugia V #186 (Silver Tempest)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 1.4,
-    "now": 390.3,
-    "base": 385.0,
-    "floor": 38.5,
+    "pct": 9.6,
+    "now": 389.15,
+    "base": 355.0,
+    "floor": 35.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 11,
-    "n_base": 16,
-    "confirm": "0 of 11 recent sales beyond \u00b125% of baseline",
+    "n_short": 14,
+    "n_base": 11,
+    "confirm": "1 of 14 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:10+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:38+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-silver-tempest/lugia-v-186"
    },
    "PSA 10": {
+    "variant": "snapshot",
+    "now": 960.26,
+    "n_snapshots": 57,
+    "n_changes": 20,
+    "days_of_history": 60,
+    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": 4.3,
-    "now": 980.0,
-    "base": 940.0,
-    "floor": 94.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 17,
-    "n_base": 7,
-    "confirm": "0 of 17 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:10+00:00",
-    "sales_url": "https://www.pricecharting.com/game/pokemon-silver-tempest/lugia-v-186"
+    "pct": -5.3,
+    "base": 1013.51,
+    "floor": 101.35,
+    "d30_pct": -5.3,
+    "d7_pct": 0.0,
+    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
+    "sales_check": {
+     "n_short": 27,
+     "n_base": 0,
+     "n_sales_listed": 29
+    }
    }
   },
   "pokemon-fusion-strike/gengar-vmax-271": {
    "name": "Gengar VMAX #271 (Fusion Strike)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 18.2,
-    "now": 792.19,
-    "base": 670.0,
-    "floor": 67.0,
+    "pct": 3.0,
+    "now": 780.0,
+    "base": 757.16,
+    "floor": 75.72,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 16,
-    "n_base": 13,
-    "confirm": "7 of 16 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:11+00:00",
+    "n_short": 19,
+    "n_base": 9,
+    "confirm": "2 of 19 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 30,
+    "sales_fetched_at": "2026-12-16T20:20:39+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-fusion-strike/gengar-vmax-271"
    },
    "PSA 10": {
     "flag": "normal",
     "pct": 1.5,
     "now": 2025.0,
-    "base": 1995.0,
-    "floor": 199.5,
+    "base": 1995.5,
+    "floor": 199.55,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 12,
-    "n_base": 17,
-    "confirm": "0 of 12 recent sales beyond \u00b125% of baseline",
+    "n_short": 15,
+    "n_base": 14,
+    "confirm": "0 of 15 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:11+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:39+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-fusion-strike/gengar-vmax-271"
    }
   },
@@ -875,17 +885,17 @@
    "name": "Charizard GX #SV49 (Hidden Fates)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 9.7,
-    "now": 545.0,
-    "base": 497.0,
-    "floor": 49.7,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "pct": -23.9,
+    "now": 415.0,
+    "base": 544.99,
+    "floor": 54.5,
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 20,
-    "confirm": "3 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 23,
+    "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:12+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:40+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-hidden-fates/charizard-gx-sv49"
    },
    "PSA 10": {
@@ -900,7 +910,7 @@
     "n_base": 20,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:12+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:40+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-hidden-fates/charizard-gx-sv49"
    }
   },
@@ -916,7 +926,7 @@
     "flag": "insufficient_data",
     "basis": "cold start: 3 changed snapshots 8-37d old (need 5)",
     "sales_check": {
-     "n_short": 0,
+     "n_short": 2,
      "n_base": 16,
      "n_sales_listed": 29
     }
@@ -1021,18 +1031,18 @@
   "yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-lob-120": {
    "name": "Right Leg of the Forbidden One LOB-120 (Unlimited)",
    "Ungraded": {
-    "flag": "normal",
-    "pct": -11.7,
-    "now": 12.81,
-    "base": 14.5,
+    "flag": "DROP_ALERT",
+    "pct": -58.0,
+    "now": 5.93,
+    "base": 14.12,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 26,
-    "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 16,
+    "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:20+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:48+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-lob-120"
    },
    "PSA 10": {
@@ -1060,17 +1070,17 @@
    "name": "Left Arm of the Forbidden One LOB-123 (Unlimited)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -13.3,
-    "now": 13.0,
-    "base": 15.0,
+    "pct": -19.7,
+    "now": 11.28,
+    "base": 14.04,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 24,
-    "confirm": "1 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 4,
+    "n_base": 17,
+    "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:22+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:49+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/left-arm-of-the-forbidden-one-lob-123"
    },
    "PSA 10": {
@@ -1098,17 +1108,17 @@
    "name": "Gaia the Fierce Knight LOB-006 (Unlimited)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 36.2,
-    "now": 17.75,
-    "base": 13.03,
+    "pct": 13.3,
+    "now": 15.88,
+    "base": 14.02,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 3,
-    "n_base": 24,
-    "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
+    "n_short": 4,
+    "n_base": 20,
+    "confirm": "2 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:22+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:50+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/gaia-the-fierce-knight-lob-006"
    },
    "PSA 10": {
@@ -1149,7 +1159,7 @@
     "d7_pct": 0.1,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 29,
+     "n_short": 30,
      "n_base": 0,
      "n_sales_listed": 30
     }
@@ -1192,7 +1202,7 @@
     "d7_pct": 1.1,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 1,
+     "n_short": 2,
      "n_base": 21,
      "n_sales_listed": 30
     }
@@ -1259,24 +1269,19 @@
   "yugioh-magic-ruler/relinquished-1st-edition-mrl-029": {
    "name": "Relinquished 1st Ed MRL-029",
    "Ungraded": {
-    "variant": "snapshot",
-    "now": 56.5,
-    "n_snapshots": 57,
-    "n_changes": 12,
-    "days_of_history": 60,
-    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": -2.6,
-    "base": 58.0,
-    "floor": 5.8,
-    "d30_pct": -2.6,
-    "d7_pct": -2.6,
-    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
-    "sales_check": {
-     "n_short": 2,
-     "n_base": 14,
-     "n_sales_listed": 30
-    }
+    "pct": 19.2,
+    "now": 58.99,
+    "base": 49.5,
+    "floor": 5.0,
+    "basis": "median of sold prices, last 7d vs prior 30d",
+    "variant": "sales",
+    "n_short": 4,
+    "n_base": 9,
+    "confirm": "2 of 4 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 30,
+    "sales_fetched_at": "2026-12-16T20:20:54+00:00",
+    "sales_url": "https://www.pricecharting.com/game/yugioh-magic-ruler/relinquished-1st-edition-mrl-029"
    },
    "PSA 10": {
     "variant": "snapshot",
@@ -1346,24 +1351,24 @@
    "name": "Jinzo PSV-000 (Unlimited)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -18.6,
-    "now": 35.0,
+    "pct": 0.0,
+    "now": 42.99,
     "base": 42.99,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
+    "n_short": 7,
     "n_base": 13,
-    "confirm": "2 of 4 recent sales beyond \u00b125% of baseline",
+    "confirm": "2 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:28+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:56+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-pharaoh's-servant/jinzo-psv-000"
    },
    "PSA 10": {
     "variant": "snapshot",
     "now": 1176.36,
     "n_snapshots": 57,
-    "n_changes": 13,
+    "n_changes": 14,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "normal",
@@ -1394,7 +1399,7 @@
     "n_base": 16,
     "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:29+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:56+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legacy-of-darkness/yata-garasu-1st-edition-lod-000"
    },
    "PSA 10": {
@@ -1427,7 +1432,7 @@
     "n_base": 22,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:30+00:00",
+    "sales_fetched_at": "2026-12-16T20:20:58+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-25th-anniversary-rarity-collection/ash-blossom-&-joyous-spring-quarter-century-secret-rare-ra01-en008"
    },
    "PSA 10": {
@@ -1460,7 +1465,7 @@
     "n_base": 20,
     "confirm": "2 of 9 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:32+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:00+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/larry-bird-9"
    },
    "PSA 10": {
@@ -1483,17 +1488,17 @@
    "name": "Magic Johnson 1986 Fleer #53",
    "Ungraded": {
     "flag": "normal",
-    "pct": 8.2,
-    "now": 59.5,
-    "base": 55.0,
-    "floor": 5.5,
+    "pct": 11.3,
+    "now": 59.0,
+    "base": 53.02,
+    "floor": 5.3,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 25,
-    "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 5,
+    "n_base": 24,
+    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:33+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:01+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/magic-johnson-53"
    },
    "PSA 10": {
@@ -1589,7 +1594,7 @@
     "n_base": 15,
     "confirm": "0 of 10 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:35+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:03+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1996-topps/kobe-bryant-138"
    }
   },
@@ -1597,17 +1602,17 @@
    "name": "Kobe Bryant 1997 Metal Universe #81",
    "Ungraded": {
     "flag": "normal",
-    "pct": 7.0,
+    "pct": -3.6,
     "now": 270.94,
-    "base": 253.25,
-    "floor": 25.33,
+    "base": 281.0,
+    "floor": 28.1,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 18,
-    "n_base": 12,
-    "confirm": "3 of 18 recent sales beyond \u00b125% of baseline",
+    "n_short": 22,
+    "n_base": 7,
+    "confirm": "5 of 22 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:36+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:03+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1997-metal-universe/kobe-bryant-81"
    },
    "PSA 10": {
@@ -1640,7 +1645,7 @@
     "n_base": 21,
     "confirm": "3 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:38+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:05+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2009-topps/stephen-curry-321"
    },
    "PSA 10": {
@@ -1662,18 +1667,18 @@
   "basketball-cards-2013-panini-prizm/giannis-antetokounmpo-290": {
    "name": "Giannis Antetokounmpo 2013 Prizm #290",
    "Ungraded": {
-    "flag": "normal",
-    "pct": -1.9,
-    "now": 126.98,
+    "flag": "SPIKE_ALERT",
+    "pct": 54.4,
+    "now": 199.99,
     "base": 129.5,
     "floor": 12.95,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 3,
+    "n_short": 5,
     "n_base": 8,
-    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
+    "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:39+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:07+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2013-panini-prizm/giannis-antetokounmpo-290"
    },
    "PSA 10": {
@@ -1688,7 +1693,7 @@
     "n_base": 20,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 23,
-    "sales_fetched_at": "2026-12-16T05:05:39+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:07+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2013-panini-prizm/giannis-antetokounmpo-290"
    }
   },
@@ -1706,22 +1711,22 @@
     "n_base": 23,
     "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:40+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:08+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2017-panini-prizm/jayson-tatum-16"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": 10.6,
+    "pct": 15.4,
     "now": 119.5,
-    "base": 108.0,
-    "floor": 10.8,
+    "base": 103.51,
+    "floor": 10.35,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 9,
-    "n_base": 17,
-    "confirm": "0 of 9 recent sales beyond \u00b125% of baseline",
+    "n_short": 12,
+    "n_base": 14,
+    "confirm": "2 of 12 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 26,
-    "sales_fetched_at": "2026-12-16T05:05:40+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:08+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2017-panini-prizm/jayson-tatum-16"
    }
   },
@@ -1733,22 +1738,22 @@
     "now": 0.99,
     "base": 2.85,
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:42+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:10+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/ja-morant-249"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -6.2,
-    "now": 21.09,
+    "pct": -6.7,
+    "now": 21.0,
     "base": 22.5,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 15,
-    "confirm": "3 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 11,
+    "n_base": 14,
+    "confirm": "3 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:05:42+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:10+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/ja-morant-249"
    }
   },
@@ -1757,10 +1762,10 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 3.25,
-    "base": 2.995,
+    "now": 3.375,
+    "base": 2.99,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:43+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:11+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/zion-williamson-248"
    },
    "PSA 10": {
@@ -1771,30 +1776,35 @@
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 6,
-    "n_base": 23,
-    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
+    "n_short": 8,
+    "n_base": 21,
+    "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:43+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:11+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/zion-williamson-248"
    }
   },
   "basketball-cards-2020-panini-prizm/anthony-edwards-258": {
    "name": "Anthony Edwards 2020 Prizm #258",
    "Ungraded": {
+    "variant": "snapshot",
+    "now": 9.41,
+    "n_snapshots": 57,
+    "n_changes": 20,
+    "days_of_history": 60,
+    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": -3.3,
-    "now": 9.66,
-    "base": 9.99,
+    "pct": 6.0,
+    "base": 9.3,
     "floor": 5.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 14,
-    "n_base": 8,
-    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:45+00:00",
-    "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/anthony-edwards-258"
+    "d30_pct": 1.2,
+    "d7_pct": 6.0,
+    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
+    "sales_check": {
+     "n_short": 24,
+     "n_base": 0,
+     "n_sales_listed": 30
+    }
    },
    "PSA 10": {
     "flag": "normal",
@@ -1808,7 +1818,7 @@
     "n_base": 9,
     "confirm": "0 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 24,
-    "sales_fetched_at": "2026-12-16T05:05:45+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:12+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/anthony-edwards-258"
    }
   },
@@ -1872,7 +1882,7 @@
     "d7_pct": 7.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 28,
+     "n_short": 27,
      "n_base": 0,
      "n_sales_listed": 29
     }
@@ -1972,18 +1982,18 @@
   "football-cards-2005-topps/aaron-rodgers-431": {
    "name": "Aaron Rodgers 2005 Topps #431",
    "Ungraded": {
-    "flag": "DROP_WATCH",
-    "pct": -30.0,
-    "now": 14.0,
+    "flag": "normal",
+    "pct": -15.0,
+    "now": 16.99,
     "base": 20.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
+    "n_short": 6,
     "n_base": 20,
-    "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
+    "confirm": "3 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:50+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:18+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2005-topps/aaron-rodgers-431"
    },
    "PSA 10": {
@@ -2036,7 +2046,7 @@
     "n_base": 6,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 11,
-    "sales_fetched_at": "2026-12-16T05:05:52+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:20+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2017-panini-prizm/christian-mccaffrey-249"
    }
   },
@@ -2044,17 +2054,17 @@
    "name": "Josh Allen 2018 Prizm #205",
    "Ungraded": {
     "flag": "normal",
-    "pct": 1.5,
-    "now": 139.5,
-    "base": 137.5,
-    "floor": 13.75,
+    "pct": 8.1,
+    "now": 146.0,
+    "base": 135.0,
+    "floor": 13.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 8,
-    "n_base": 20,
-    "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
+    "n_short": 12,
+    "n_base": 14,
+    "confirm": "1 of 12 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:53+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:21+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2018-panini-prizm/josh-allen-205"
    },
    "PSA 10": {
@@ -2069,7 +2079,7 @@
     "n_base": 18,
     "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 26,
-    "sales_fetched_at": "2026-12-16T05:05:53+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:21+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2018-panini-prizm/josh-allen-205"
    }
   },
@@ -2087,7 +2097,7 @@
     "n_base": 23,
     "confirm": "4 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:54+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:21+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2018-panini-prizm/lamar-jackson-212"
    },
    "PSA 10": {
@@ -2134,18 +2144,18 @@
     }
    },
    "PSA 10": {
-    "flag": "DROP_WATCH",
-    "pct": -28.8,
-    "now": 21.01,
-    "base": 29.5,
+    "flag": "normal",
+    "pct": -2.5,
+    "now": 19.99,
+    "base": 20.5,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 22,
-    "confirm": "3 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 10,
+    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:55+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:22+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2019-panini-prizm/kyler-murray-301"
    }
   },
@@ -2153,32 +2163,32 @@
    "name": "Justin Herbert 2020 Prizm #325",
    "Ungraded": {
     "flag": "normal",
-    "pct": -16.7,
+    "pct": -18.7,
     "now": 5.0,
-    "base": 6.0,
+    "base": 6.15,
+    "floor": 5.0,
+    "basis": "median of sold prices, last 7d vs prior 30d",
+    "variant": "sales",
+    "n_short": 10,
+    "n_base": 20,
+    "confirm": "2 of 10 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 30,
+    "sales_fetched_at": "2026-12-16T20:21:25+00:00",
+    "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/justin-herbert-325"
+   },
+   "PSA 10": {
+    "flag": "normal",
+    "pct": 23.5,
+    "now": 60.0,
+    "base": 48.6,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
     "n_short": 6,
     "n_base": 22,
-    "confirm": "1 of 6 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:57+00:00",
-    "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/justin-herbert-325"
-   },
-   "PSA 10": {
-    "flag": "normal",
-    "pct": 23.8,
-    "now": 60.0,
-    "base": 48.45,
-    "floor": 5.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 5,
-    "n_base": 23,
-    "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
+    "confirm": "2 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:05:57+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:25+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/justin-herbert-325"
    }
   },
@@ -2186,17 +2196,17 @@
    "name": "Ja'Marr Chase 2021 Prizm #337",
    "Ungraded": {
     "flag": "normal",
-    "pct": 8.3,
-    "now": 3.25,
+    "pct": 17.8,
+    "now": 3.54,
     "base": 3.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 13,
-    "n_base": 17,
-    "confirm": "5 of 13 recent sales beyond \u00b125% of baseline",
+    "n_short": 16,
+    "n_base": 13,
+    "confirm": "7 of 16 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:58+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:26+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2021-panini-prizm/ja'marr-chase-337"
    },
    "PSA 10": {
@@ -2211,7 +2221,7 @@
     "n_base": 21,
     "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:05:58+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:26+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2021-panini-prizm/ja'marr-chase-337"
    }
   },
@@ -2223,7 +2233,7 @@
     "now": 1.95,
     "base": 1.225,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:05:59+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:27+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2023-panini-prizm/c-j-stroud-339"
    },
    "PSA 10": {
@@ -2238,7 +2248,7 @@
     "n_base": 22,
     "confirm": "1 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:05:59+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:27+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2023-panini-prizm/c-j-stroud-339"
    }
   },
@@ -2248,24 +2258,24 @@
     "flag": "below_price_floor",
     "variant": "sales",
     "now": 1.25,
-    "base": 1.25,
+    "base": 1.28,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:00+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:27+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2024-panini-prizm/jayden-daniels-347"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -10.2,
-    "now": 43.88,
-    "base": 48.88,
+    "pct": -15.4,
+    "now": 39.95,
+    "base": 47.24,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 3,
-    "n_base": 25,
-    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
+    "n_short": 5,
+    "n_base": 23,
+    "confirm": "1 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:00+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:27+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2024-panini-prizm/jayden-daniels-347"
    }
   },
@@ -2303,7 +2313,7 @@
     "n_base": 22,
     "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:06:01+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:29+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2024-panini-prizm/caleb-williams-301"
    }
   },
@@ -2311,9 +2321,9 @@
    "name": "Willie Mays 1951 Bowman #305",
    "Ungraded": {
     "variant": "snapshot",
-    "now": 3803.94,
+    "now": 3912.5,
     "n_snapshots": 57,
-    "n_changes": 9,
+    "n_changes": 10,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "insufficient_data",
@@ -2326,16 +2336,16 @@
    },
    "PSA 10": {
     "variant": "snapshot",
-    "now": 957811.96,
+    "now": 958277.23,
     "n_snapshots": 57,
-    "n_changes": 11,
+    "n_changes": 12,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": 0.6,
+    "pct": 0.7,
     "base": 952063.27,
     "floor": 95206.33,
-    "d30_pct": 0.6,
+    "d30_pct": 0.7,
     "d7_pct": 0.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
@@ -2476,9 +2486,9 @@
     "d7_pct": 0.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 29,
+     "n_short": 30,
      "n_base": 0,
-     "n_sales_listed": 29
+     "n_sales_listed": 30
     }
    },
    "PSA 10": {
@@ -2516,7 +2526,7 @@
     "n_base": 15,
     "confirm": "4 of 12 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:08+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:38+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-1993-sp/derek-jeter-foil-279"
    },
    "PSA 10": {
@@ -2539,17 +2549,17 @@
    "name": "Aaron Judge 2017 Topps Update Rookie Debut #US99",
    "Ungraded": {
     "flag": "normal",
-    "pct": -4.0,
-    "now": 23.99,
+    "pct": -8.0,
+    "now": 23.0,
     "base": 25.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 12,
-    "n_base": 15,
-    "confirm": "0 of 12 recent sales beyond \u00b125% of baseline",
+    "n_short": 13,
+    "n_base": 14,
+    "confirm": "0 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:10+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps-update/aaron-judge-rookie-debut-us99"
    },
    "PSA 10": {
@@ -2564,7 +2574,7 @@
     "n_base": 15,
     "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 26,
-    "sales_fetched_at": "2026-12-16T05:06:10+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps-update/aaron-judge-rookie-debut-us99"
    }
   },
@@ -2582,22 +2592,22 @@
     "n_base": 23,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:12+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:42+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-chrome-update/shohei-ohtani-hmt1"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -3.0,
+    "pct": -4.5,
     "now": 581.93,
-    "base": 600.0,
-    "floor": 60.0,
+    "base": 609.38,
+    "floor": 60.94,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
     "n_short": 8,
-    "n_base": 19,
+    "n_base": 18,
     "confirm": "0 of 8 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:06:12+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:42+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-chrome-update/shohei-ohtani-hmt1"
    }
   },
@@ -2615,7 +2625,7 @@
     "n_base": 24,
     "confirm": "4 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:13+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:43+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/ronald-acuna-jr-us250"
    },
    "PSA 10": {
@@ -2630,7 +2640,7 @@
     "n_base": 23,
     "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:13+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:43+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/ronald-acuna-jr-us250"
    }
   },
@@ -2639,10 +2649,10 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 0.54,
+    "now": 0.61,
     "base": 0.99,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:14+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:44+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2019-topps-update/pete-alonso-us47"
    },
    "PSA 10": {
@@ -2666,10 +2676,10 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 8.0,
+    "now": 5.245,
     "base": 1.25,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:15+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:44+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2022-topps-update/julio-rodriguez-us44"
    },
    "PSA 10": {
@@ -2684,7 +2694,7 @@
     "n_base": 15,
     "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:15+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:44+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2022-topps-update/julio-rodriguez-us44"
    }
   },
@@ -2693,10 +2703,10 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 1.99,
-    "base": 2.25,
+    "now": 2.245,
+    "base": 1.87,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:16+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:46+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-update/paul-skenes-us100"
    },
    "PSA 10": {
@@ -2719,17 +2729,17 @@
    "name": "Lugia #9 (Neo Genesis)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -15.9,
-    "now": 302.71,
+    "pct": -9.7,
+    "now": 325.0,
     "base": 360.0,
     "floor": 36.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 12,
-    "n_base": 17,
-    "confirm": "5 of 12 recent sales beyond \u00b125% of baseline",
+    "n_short": 17,
+    "n_base": 13,
+    "confirm": "6 of 17 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:17+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:47+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-9"
    },
    "PSA 10": {
@@ -2762,22 +2772,22 @@
     "n_base": 19,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:18+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:48+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-shining-fates/charizard-vmax-sv107"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -0.0,
-    "now": 229.99,
+    "pct": 1.6,
+    "now": 233.75,
     "base": 230.0,
     "floor": 23.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 18,
-    "n_base": 11,
-    "confirm": "0 of 18 recent sales beyond \u00b125% of baseline",
+    "n_short": 22,
+    "n_base": 7,
+    "confirm": "0 of 22 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:18+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:48+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-shining-fates/charizard-vmax-sv107"
    }
   },
@@ -2785,17 +2795,17 @@
    "name": "Team Rocket's Mewtwo ex #231 (Destined Rivals)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -6.5,
-    "now": 308.5,
+    "pct": -4.5,
+    "now": 315.0,
     "base": 329.99,
     "floor": 33.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 19,
-    "confirm": "0 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 17,
+    "n_base": 13,
+    "confirm": "1 of 17 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:19+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:49+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-mewtwo-ex-231"
    },
    "PSA 10": {
@@ -2823,17 +2833,17 @@
    "name": "Mega Charizard X ex #125 (Phantasmal Flames)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -2.2,
-    "now": 515.0,
-    "base": 526.36,
-    "floor": 52.64,
+    "pct": -1.5,
+    "now": 520.0,
+    "base": 527.71,
+    "floor": 52.77,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 11,
-    "n_base": 18,
-    "confirm": "0 of 11 recent sales beyond \u00b125% of baseline",
+    "n_short": 14,
+    "n_base": 15,
+    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:20+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:50+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-125"
    },
    "PSA 10": {
@@ -2851,7 +2861,7 @@
     "d7_pct": -1.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 30,
+     "n_short": 28,
      "n_base": 0,
      "n_sales_listed": 30
     }
@@ -2861,50 +2871,50 @@
    "name": "Mega Charizard X ex #130 (Phantasmal Flames)",
    "Ungraded": {
     "flag": "normal",
-    "pct": -3.0,
-    "now": 184.25,
-    "base": 190.0,
-    "floor": 19.0,
+    "pct": -4.7,
+    "now": 183.5,
+    "base": 192.5,
+    "floor": 19.25,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 14,
+    "n_short": 15,
     "n_base": 15,
-    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
+    "confirm": "1 of 15 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:21+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:51+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-130"
    },
    "PSA 10": {
     "flag": "DROP_WATCH",
-    "pct": -26.8,
-    "now": 1860.5,
-    "base": 2541.5,
-    "floor": 254.15,
+    "pct": -25.2,
+    "now": 1870.0,
+    "base": 2500.0,
+    "floor": 250.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 14,
-    "n_base": 16,
-    "confirm": "8 of 14 recent sales beyond \u00b125% of baseline",
+    "n_short": 15,
+    "n_base": 15,
+    "confirm": "8 of 15 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:21+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:51+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-130"
    }
   },
   "yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-lob-118": {
    "name": "Monster Reborn LOB-118 (Unlimited)",
    "Ungraded": {
-    "flag": "SPIKE_WATCH",
-    "pct": 42.9,
-    "now": 17.99,
-    "base": 12.59,
+    "flag": "normal",
+    "pct": -0.1,
+    "now": 13.23,
+    "base": 13.25,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 25,
-    "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 18,
+    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:22+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:52+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-lob-118"
    },
    "PSA 10": {
@@ -2927,17 +2937,17 @@
    "name": "Pot of Greed LOB-119 (Unlimited)",
    "Ungraded": {
     "flag": "normal",
-    "pct": 19.2,
-    "now": 5.95,
+    "pct": 60.1,
+    "now": 7.99,
     "base": 4.99,
     "floor": 5.0,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
-    "n_short": 3,
-    "n_base": 27,
-    "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
+    "n_short": 5,
+    "n_base": 25,
+    "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:23+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:53+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-lob-119"
    },
    "PSA 10": {
@@ -2975,14 +2985,14 @@
     "n_base": 9,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:24+00:00",
+    "sales_fetched_at": "2026-12-16T20:21:54+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-ghosts-from-the-past/dark-magician-gftp-en128"
    },
    "PSA 10": {
     "variant": "snapshot",
-    "now": 2699.99,
+    "now": 2686.5,
     "n_snapshots": 57,
-    "n_changes": 5,
+    "n_changes": 6,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "insufficient_data",
@@ -3216,7 +3226,7 @@
     "n_base": 23,
     "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:31+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:01+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-2025-mega-pack-tin/mulcharmy-fuwalos-mp25-en102"
    },
    "PSA 10": {
@@ -3254,7 +3264,7 @@
     "n_base": 20,
     "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:32+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:02+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2017-panini-donruss-optic/patrick-mahomes-ii-177"
    },
    "PSA 10": {
@@ -3269,7 +3279,7 @@
     "n_base": 22,
     "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:32+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:02+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2017-panini-donruss-optic/patrick-mahomes-ii-177"
    }
   },
@@ -3301,8 +3311,8 @@
     "n_short": 3,
     "n_base": 10,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 24,
-    "sales_fetched_at": "2026-12-16T05:06:33+00:00",
+    "n_sales_listed": 23,
+    "sales_fetched_at": "2026-12-16T20:22:03+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2000-bowman-chrome/tom-brady-236"
    }
   },
@@ -3310,17 +3320,17 @@
    "name": "Jalen Hurts 2020 Panini Prizm #343",
    "Ungraded": {
     "flag": "normal",
-    "pct": 15.6,
-    "now": 3.6,
-    "base": 3.11,
+    "pct": 0.0,
+    "now": 3.2,
+    "base": 3.2,
     "floor": 5.0,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 8,
-    "n_base": 22,
-    "confirm": "4 of 8 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 25,
+    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:34+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:04+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/jalen-hurts-343"
    },
    "PSA 10": {
@@ -3334,8 +3344,8 @@
     "n_short": 3,
     "n_base": 13,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:34+00:00",
+    "n_sales_listed": 29,
+    "sales_fetched_at": "2026-12-16T20:22:04+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/jalen-hurts-343"
    }
   },
@@ -3347,7 +3357,7 @@
     "now": 1.06,
     "base": 1.25,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:35+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:05+00:00",
     "sales_url": "https://www.sportscardspro.com/game/football-cards-2025-panini-prizm/cam-ward-352"
    },
    "PSA 10": {
@@ -3380,22 +3390,22 @@
     "n_base": 19,
     "confirm": "0 of 9 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:36+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:06+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2003-topps/lebron-james-221"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -21.3,
-    "now": 4471.0,
-    "base": 5677.5,
-    "floor": 567.75,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "pct": -2.3,
+    "now": 4600.0,
+    "base": 4710.0,
+    "floor": 471.0,
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 18,
-    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 7,
+    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:06:36+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:06+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2003-topps/lebron-james-221"
    }
   },
@@ -3438,17 +3448,17 @@
    "name": "Nikola Jokic 2015 Panini Prizm #335",
    "Ungraded": {
     "flag": "normal",
-    "pct": 3.0,
-    "now": 170.0,
+    "pct": 21.2,
+    "now": 200.0,
     "base": 165.0,
     "floor": 16.5,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 3,
+    "n_short": 5,
     "n_base": 21,
-    "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
+    "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:38+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:08+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2015-panini-prizm/nikola-jokic-335"
    },
    "PSA 10": {
@@ -3463,7 +3473,7 @@
     "n_base": 5,
     "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:38+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:08+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2015-panini-prizm/nikola-jokic-335"
    }
   },
@@ -3472,25 +3482,25 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 2.245,
+    "now": 1.55,
     "base": 1.65,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:39+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:09+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/lamelo-ball-278"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -1.8,
-    "now": 54.0,
+    "pct": -3.6,
+    "now": 53.0,
     "base": 55.0,
     "floor": 5.5,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 21,
-    "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 5,
+    "n_base": 20,
+    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:06:39+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:09+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/lamelo-ball-278"
    }
   },
@@ -3498,29 +3508,29 @@
    "name": "Cooper Flagg 2025 Topps Chrome #251",
    "Ungraded": {
     "variant": "snapshot",
-    "now": 19.74,
+    "now": 19.97,
     "n_snapshots": 57,
-    "n_changes": 23,
+    "n_changes": 24,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": 25.7,
+    "pct": 27.2,
     "base": 18.09,
     "floor": 5.0,
-    "d30_pct": 9.1,
-    "d7_pct": 25.7,
+    "d30_pct": 10.4,
+    "d7_pct": 27.2,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 30,
+     "n_short": 29,
      "n_base": 0,
-     "n_sales_listed": 30
+     "n_sales_listed": 29
     }
    },
    "PSA 10": {
     "variant": "snapshot",
     "now": 241.65,
     "n_snapshots": 57,
-    "n_changes": 23,
+    "n_changes": 24,
     "days_of_history": 60,
     "last_snapshot": "2026-12-16",
     "flag": "normal",
@@ -3531,9 +3541,9 @@
     "d7_pct": -10.5,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 25,
+     "n_short": 24,
      "n_base": 0,
-     "n_sales_listed": 26
+     "n_sales_listed": 25
     }
    }
   },
@@ -3551,7 +3561,7 @@
     "n_base": 6,
     "confirm": "3 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:06:41+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:11+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-1980-topps/larry-bird-julius-erving-magic-johnson-34-139-174"
    },
    "PSA 10": {
@@ -3614,17 +3624,17 @@
    "name": "Shohei Ohtani 2018 Topps Chrome #150",
    "Ungraded": {
     "flag": "normal",
-    "pct": 10.5,
-    "now": 469.81,
-    "base": 425.0,
-    "floor": 42.5,
+    "pct": 2.9,
+    "now": 450.4,
+    "base": 437.5,
+    "floor": 43.75,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 23,
-    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
+    "n_short": 8,
+    "n_base": 21,
+    "confirm": "1 of 8 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:43+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:13+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-chrome/shohei-ohtani-150"
    },
    "PSA 10": {
@@ -3642,9 +3652,9 @@
     "d7_pct": 3.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 22,
+     "n_short": 24,
      "n_base": 0,
-     "n_sales_listed": 22
+     "n_sales_listed": 24
     }
    }
   },
@@ -3662,7 +3672,7 @@
     "n_base": 20,
     "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:06:44+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:14+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/juan-soto-us300"
    },
    "PSA 10": {
@@ -3673,11 +3683,11 @@
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 6,
-    "n_base": 22,
-    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
+    "n_short": 9,
+    "n_base": 21,
+    "confirm": "0 of 9 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:44+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:14+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/juan-soto-us300"
    }
   },
@@ -3687,15 +3697,15 @@
     "flag": "normal",
     "pct": 20.0,
     "now": 29.99,
-    "base": 25.0,
+    "base": 24.99,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 7,
-    "n_base": 19,
-    "confirm": "2 of 7 recent sales beyond \u00b125% of baseline",
+    "n_short": 14,
+    "n_base": 12,
+    "confirm": "3 of 14 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:06:45+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:15+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps/aaron-judge-287"
    },
    "PSA 10": {
@@ -3710,7 +3720,7 @@
     "n_base": 18,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:45+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:15+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps/aaron-judge-287"
    }
   },
@@ -3722,7 +3732,7 @@
     "now": 6.665,
     "base": 2.0,
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:46+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:15+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2019-topps-chrome/vladimir-guerrero-jr-201"
    },
    "PSA 10": {
@@ -3737,7 +3747,7 @@
     "n_base": 17,
     "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:46+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:15+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2019-topps-chrome/vladimir-guerrero-jr-201"
    }
   },
@@ -3755,7 +3765,7 @@
     "n_base": 27,
     "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:47+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:17+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome-update/paul-skenes-usc88"
    },
    "PSA 10": {
@@ -3770,7 +3780,7 @@
     "n_base": 13,
     "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:06:47+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:17+00:00",
     "sales_url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome-update/paul-skenes-usc88"
    }
   },
@@ -3834,9 +3844,9 @@
     "flag": "insufficient_data",
     "basis": "cold start: 2 changed snapshots 8-37d old (need 5)",
     "sales_check": {
-     "n_short": 0,
+     "n_short": 1,
      "n_base": 4,
-     "n_sales_listed": 17
+     "n_sales_listed": 18
     }
    }
   },
@@ -3877,17 +3887,17 @@
    "name": "Mega Zygarde ex #124",
    "Ungraded": {
     "flag": "normal",
-    "pct": -9.6,
-    "now": 81.35,
-    "base": 89.99,
-    "floor": 9.0,
+    "pct": -12.9,
+    "now": 78.85,
+    "base": 90.5,
+    "floor": 9.05,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 19,
-    "confirm": "0 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 14,
+    "n_base": 14,
+    "confirm": "0 of 14 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:51+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:20+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-zygarde-ex-124"
    },
    "PSA 10": {
@@ -3902,7 +3912,7 @@
     "n_base": 20,
     "confirm": "10 of 10 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:51+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:20+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-zygarde-ex-124",
     "baseline_truncated": true
    }
@@ -3911,17 +3921,17 @@
    "name": "Venusaur ex #198",
    "Ungraded": {
     "flag": "normal",
-    "pct": -5.9,
-    "now": 79.99,
-    "base": 85.0,
-    "floor": 8.5,
+    "pct": -10.6,
+    "now": 80.0,
+    "base": 89.49,
+    "floor": 8.95,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 15,
-    "n_base": 15,
-    "confirm": "0 of 15 recent sales beyond \u00b125% of baseline",
+    "n_short": 23,
+    "n_base": 6,
+    "confirm": "1 of 23 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:52+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:22+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198"
    },
    "PSA 10": {
@@ -3936,7 +3946,7 @@
     "n_base": 7,
     "confirm": "2 of 19 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:52+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:22+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198"
    }
   },
@@ -3944,17 +3954,17 @@
    "name": "Ivysaur #167",
    "Ungraded": {
     "flag": "normal",
-    "pct": -0.1,
-    "now": 36.45,
-    "base": 36.5,
+    "pct": 1.7,
+    "now": 36.63,
+    "base": 36.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 10,
-    "n_base": 20,
-    "confirm": "0 of 10 recent sales beyond \u00b125% of baseline",
+    "n_short": 20,
+    "n_base": 10,
+    "confirm": "3 of 20 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:53+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:23+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/ivysaur-167"
    },
    "PSA 10": {
@@ -3969,7 +3979,7 @@
     "n_base": 22,
     "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:53+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:23+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/ivysaur-167"
    }
   },
@@ -3977,17 +3987,17 @@
    "name": "Charmeleon #169",
    "Ungraded": {
     "flag": "normal",
-    "pct": 3.7,
-    "now": 52.0,
-    "base": 50.14,
-    "floor": 5.01,
+    "pct": 4.2,
+    "now": 54.99,
+    "base": 52.78,
+    "floor": 5.28,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 9,
-    "n_base": 20,
-    "confirm": "0 of 9 recent sales beyond \u00b125% of baseline",
+    "n_short": 13,
+    "n_base": 16,
+    "confirm": "0 of 13 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:54+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:24+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmeleon-169"
    },
    "PSA 10": {
@@ -4002,7 +4012,7 @@
     "n_base": 20,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 25,
-    "sales_fetched_at": "2026-12-16T05:06:54+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:24+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmeleon-169"
    }
   },
@@ -4010,17 +4020,17 @@
    "name": "Charmander #168",
    "Ungraded": {
     "flag": "normal",
-    "pct": -2.8,
+    "pct": -3.3,
     "now": 70.0,
-    "base": 71.98,
-    "floor": 7.2,
+    "base": 72.37,
+    "floor": 7.24,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
     "n_short": 7,
-    "n_base": 18,
+    "n_base": 16,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:55+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:25+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmander-168"
    },
    "PSA 10": {
@@ -4035,7 +4045,7 @@
     "n_base": 20,
     "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 27,
-    "sales_fetched_at": "2026-12-16T05:06:55+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:25+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmander-168"
    }
   },
@@ -4053,7 +4063,7 @@
     "n_base": 27,
     "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:56+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:26+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-192"
    },
    "PSA 10": {
@@ -4081,17 +4091,17 @@
    "name": "Mew ex #205",
    "Ungraded": {
     "flag": "normal",
-    "pct": 4.3,
-    "now": 20.86,
+    "pct": 3.6,
+    "now": 20.72,
     "base": 20.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 15,
-    "n_base": 14,
-    "confirm": "3 of 15 recent sales beyond \u00b125% of baseline",
+    "n_short": 16,
+    "n_base": 10,
+    "confirm": "2 of 16 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:06:57+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:27+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/mew-ex-205"
    },
    "PSA 10": {
@@ -4106,7 +4116,7 @@
     "n_base": 22,
     "confirm": "1 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:57+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:27+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/mew-ex-205"
    }
   },
@@ -4114,17 +4124,17 @@
    "name": "Caterpie #172",
    "Ungraded": {
     "flag": "normal",
-    "pct": -17.5,
-    "now": 12.75,
-    "base": 15.46,
+    "pct": -22.1,
+    "now": 12.0,
+    "base": 15.41,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 7,
-    "n_base": 22,
-    "confirm": "2 of 7 recent sales beyond \u00b125% of baseline",
+    "n_short": 11,
+    "n_base": 19,
+    "confirm": "5 of 11 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:58+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:28+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/caterpie-172"
    },
    "PSA 10": {
@@ -4139,7 +4149,7 @@
     "n_base": 11,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:58+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:28+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/caterpie-172"
    }
   },
@@ -4147,17 +4157,17 @@
    "name": "Dragonair #181",
    "Ungraded": {
     "flag": "normal",
-    "pct": -8.0,
+    "pct": -11.7,
     "now": 33.11,
-    "base": 36.0,
+    "base": 37.5,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 6,
-    "n_base": 23,
-    "confirm": "0 of 6 recent sales beyond \u00b125% of baseline",
+    "n_short": 10,
+    "n_base": 18,
+    "confirm": "1 of 10 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:06:59+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:28+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/dragonair-181"
    },
    "PSA 10": {
@@ -4172,40 +4182,45 @@
     "n_base": 22,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:06:59+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:28+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/dragonair-181"
    }
   },
   "pokemon-destined-rivals/team-rocket's-meowth-203": {
    "name": "Team Rocket's Meowth #203",
    "Ungraded": {
+    "variant": "snapshot",
+    "now": 16.62,
+    "n_snapshots": 56,
+    "n_changes": 21,
+    "days_of_history": 59,
+    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": -2.8,
-    "now": 17.49,
-    "base": 17.99,
+    "pct": -5.5,
+    "base": 17.2,
     "floor": 5.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 15,
-    "n_base": 15,
-    "confirm": "2 of 15 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:00+00:00",
-    "sales_url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-meowth-203"
+    "d30_pct": -3.3,
+    "d7_pct": -5.5,
+    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
+    "sales_check": {
+     "n_short": 30,
+     "n_base": 0,
+     "n_sales_listed": 30
+    }
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -10.5,
-    "now": 166.0,
+    "pct": -16.3,
+    "now": 155.25,
     "base": 185.5,
     "floor": 18.55,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
+    "n_short": 6,
     "n_base": 19,
-    "confirm": "2 of 5 recent sales beyond \u00b125% of baseline",
+    "confirm": "2 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:07:00+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:30+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-meowth-203"
    }
   },
@@ -4213,32 +4228,32 @@
    "name": "Team Rocket's Houndoom #191",
    "Ungraded": {
     "flag": "normal",
-    "pct": 3.1,
-    "now": 9.83,
-    "base": 9.53,
+    "pct": 1.9,
+    "now": 9.79,
+    "base": 9.61,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 13,
-    "n_base": 16,
-    "confirm": "2 of 13 recent sales beyond \u00b125% of baseline",
+    "n_short": 16,
+    "n_base": 13,
+    "confirm": "2 of 16 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:01+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:31+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-houndoom-191"
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": -9.7,
-    "now": 140.0,
-    "base": 155.0,
-    "floor": 15.5,
-    "basis": "median of sold prices, last 14d vs prior 60d",
+    "pct": -15.2,
+    "now": 130.0,
+    "base": 153.25,
+    "floor": 15.33,
+    "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 7,
-    "n_base": 19,
-    "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
+    "n_short": 3,
+    "n_base": 16,
+    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:07:01+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:31+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket's-houndoom-191"
    }
   },
@@ -4256,7 +4271,7 @@
     "n_base": 25,
     "confirm": "3 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:02+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:32+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-ske-001"
    },
    "PSA 10": {
@@ -4289,7 +4304,7 @@
     "n_base": 15,
     "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:03+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:33+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legendary-duelists-season-2/blue-eyes-white-dragon-lds2-en001"
    },
    "PSA 10": {
@@ -4313,10 +4328,10 @@
    "Ungraded": {
     "flag": "below_price_floor",
     "variant": "sales",
-    "now": 3.0,
-    "base": 2.6,
+    "now": 2.99,
+    "base": 2.875,
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:07:04+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:34+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-starter-deck-pegasus/blue-eyes-toon-dragon-sdp-020"
    },
    "PSA 10": {
@@ -4405,17 +4420,17 @@
    "name": "Victor Wembanyama 2023-24 Hoops Premium Stock Silver Prizm #108 RC",
    "Ungraded": {
     "flag": "normal",
-    "pct": 8.3,
-    "now": 64.99,
+    "pct": -0.0,
+    "now": 59.99,
     "base": 60.0,
     "floor": 6.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
+    "n_short": 6,
     "n_base": 16,
-    "confirm": "1 of 5 recent sales beyond \u00b125% of baseline",
+    "confirm": "1 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:07+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:36+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-hoops-premium-stock/victor-wembanyama-silver-prizm-108"
    },
    "PSA 10": {
@@ -4438,17 +4453,17 @@
    "name": "Victor Wembanyama 2023-24 Mosaic Green #238 RC",
    "Ungraded": {
     "flag": "normal",
-    "pct": 6.3,
-    "now": 52.08,
+    "pct": 5.9,
+    "now": 51.91,
     "base": 49.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 3,
+    "n_short": 4,
     "n_base": 21,
-    "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
+    "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:08+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:38+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-mosaic/victor-wembanyama-green-238"
    },
    "PSA 10": {
@@ -4463,40 +4478,45 @@
     "n_base": 5,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:07:08+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:38+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-mosaic/victor-wembanyama-green-238"
    }
   },
   "basketball-cards-2023-panini-select/victor-wembanyama-87": {
    "name": "Victor Wembanyama 2023-24 Select Concourse #87 RC",
    "Ungraded": {
+    "variant": "snapshot",
+    "now": 17.82,
+    "n_snapshots": 56,
+    "n_changes": 19,
+    "days_of_history": 59,
+    "last_snapshot": "2026-12-16",
     "flag": "normal",
-    "pct": -5.7,
-    "now": 16.5,
-    "base": 17.5,
+    "pct": 9.0,
+    "base": 16.36,
     "floor": 5.0,
-    "basis": "median of sold prices, last 7d vs prior 30d",
-    "variant": "sales",
-    "n_short": 21,
-    "n_base": 9,
-    "confirm": "6 of 21 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:09+00:00",
-    "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-select/victor-wembanyama-87"
+    "d30_pct": 9.0,
+    "d7_pct": -0.9,
+    "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
+    "sales_check": {
+     "n_short": 26,
+     "n_base": 0,
+     "n_sales_listed": 30
+    }
    },
    "PSA 10": {
     "flag": "normal",
-    "pct": 5.3,
-    "now": 129.0,
+    "pct": 6.1,
+    "now": 130.0,
     "base": 122.5,
     "floor": 12.25,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 5,
+    "n_short": 6,
     "n_base": 18,
-    "confirm": "0 of 5 recent sales beyond \u00b125% of baseline",
+    "confirm": "1 of 6 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:07:09+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-select/victor-wembanyama-87"
    }
   },
@@ -4504,17 +4524,17 @@
    "name": "Victor Wembanyama 2023-24 Topps Chrome Roundball Royalty #RR-26 RC",
    "Ungraded": {
     "flag": "normal",
-    "pct": 1.0,
-    "now": 50.5,
+    "pct": 16.0,
+    "now": 58.0,
     "base": 50.0,
     "floor": 5.0,
     "basis": "median of sold prices, last 7d vs prior 30d",
     "variant": "sales",
-    "n_short": 4,
-    "n_base": 22,
-    "confirm": "0 of 4 recent sales beyond \u00b125% of baseline",
+    "n_short": 7,
+    "n_base": 18,
+    "confirm": "0 of 7 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 26,
-    "sales_fetched_at": "2026-12-16T05:07:10+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:39+00:00",
     "sales_url": "https://www.sportscardspro.com/game/basketball-cards-2023-topps-chrome-roundball-royalty/victor-wembanyama-rr-26"
    },
    "PSA 10": {
@@ -4527,7 +4547,7 @@
     "flag": "insufficient_data",
     "basis": "cold start: 0 changed snapshots 8-37d old (need 5)",
     "sales_check": {
-     "n_short": 0,
+     "n_short": 1,
      "n_base": 4,
      "n_sales_listed": 26
     }
@@ -4536,18 +4556,18 @@
   "pokemon-base-set/charizard-1st-edition-4": {
    "name": "Charizard #4 (Base Set, 1st Edition)",
    "Ungraded": {
-    "flag": "SPIKE_WATCH",
-    "pct": 25.6,
+    "flag": "normal",
+    "pct": 15.9,
     "now": 5214.85,
-    "base": 4152.0,
-    "floor": 415.2,
+    "base": 4500.0,
+    "floor": 450.0,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
     "n_short": 3,
-    "n_base": 5,
-    "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
+    "n_base": 9,
+    "confirm": "1 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:07:11+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:41+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4"
    },
    "PSA 10": {
@@ -4630,7 +4650,7 @@
     "n_base": 9,
     "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 28,
-    "sales_fetched_at": "2026-12-16T05:07:13+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:43+00:00",
     "sales_url": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15"
    },
    "PSA 10": {
@@ -4823,7 +4843,7 @@
     "d7_pct": 0.0,
     "basis": "median of last 3 changed snapshots vs median of changed snapshots 8-37d old",
     "sales_check": {
-     "n_short": 0,
+     "n_short": 2,
      "n_base": 17,
      "n_sales_listed": 30
     }
@@ -4848,17 +4868,17 @@
    "name": "Blue-Eyes White Dragon SDK-001 (1st Edition)",
    "Ungraded": {
     "flag": "SPIKE_WATCH",
-    "pct": 120.0,
-    "now": 550.0,
-    "base": 250.0,
-    "floor": 25.0,
+    "pct": 125.5,
+    "now": 575.0,
+    "base": 255.0,
+    "floor": 25.5,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
-    "n_short": 5,
-    "n_base": 24,
-    "confirm": "4 of 5 recent sales beyond \u00b125% of baseline",
-    "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:19+00:00",
+    "n_short": 6,
+    "n_base": 22,
+    "confirm": "5 of 6 recent sales beyond \u00b125% of baseline",
+    "n_sales_listed": 29,
+    "sales_fetched_at": "2026-12-16T20:22:49+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba/blue-eyes-white-dragon-1st-edition-sdk-001",
     "baseline_truncated": true
    },
@@ -4934,7 +4954,7 @@
     "n_base": 25,
     "confirm": "2 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 29,
-    "sales_fetched_at": "2026-12-16T05:07:21+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:51+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-pharaoh's-servant/jinzo-1st-edition-psv-000"
    },
    "PSA 10": {
@@ -5005,7 +5025,7 @@
     "n_base": 12,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:23+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:53+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-1st-edition-lob-119"
    },
    "PSA 10": {
@@ -5127,7 +5147,7 @@
     "n_base": 21,
     "confirm": "0 of 3 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:26+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:56+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-1st-edition-ske-001"
    },
    "PSA 10": {
@@ -5192,18 +5212,18 @@
   "yugioh-starter-deck-joey/red-eyes-black-dragon-1st-edition-sdj-001": {
    "name": "Red-Eyes B. Dragon SDJ-001 (1st Edition)",
    "Ungraded": {
-    "flag": "normal",
-    "pct": -16.9,
-    "now": 20.76,
+    "flag": "DROP_WATCH",
+    "pct": -29.7,
+    "now": 17.57,
     "base": 24.99,
     "floor": 5.0,
     "basis": "median of sold prices, last 14d vs prior 60d",
     "variant": "sales",
-    "n_short": 4,
+    "n_short": 5,
     "n_base": 12,
-    "confirm": "2 of 4 recent sales beyond \u00b125% of baseline",
+    "confirm": "3 of 5 recent sales beyond \u00b125% of baseline",
     "n_sales_listed": 30,
-    "sales_fetched_at": "2026-12-16T05:07:28+00:00",
+    "sales_fetched_at": "2026-12-16T20:22:58+00:00",
     "sales_url": "https://www.pricecharting.com/game/yugioh-starter-deck-joey/red-eyes-black-dragon-1st-edition-sdj-001"
    },
    "PSA 10": {

@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-28T21:33:08+00:00",
+ "updated": "2026-12-29T19:03:52+00:00",
  "items": [
   {
    "cat": "pokemon",
    "name": "Charizard #4 (Base Set, Unlimited)",
    "path": "pokemon-base-set/charizard-4",
    "tcgdex": "base1-4",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/hpgpcpsd42huitud/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/hpgpcpsd42huitud/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-4",
    "title": "Charizard #4 Prices",
    "set": "Pokemon Base Set",
@@ -345,11 +343,24 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.386Z",
+    "avg": 328.39,
+    "trend": 318.4,
+    "avg7": 280.36,
+    "avg30": 329.11,
+    "low": 80,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -14.8
+   },
+   "img": "https://assets.tcgdex.net/en/base/base1/4/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/base/base1/4/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -34.0,
+     "30d": -15.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -382,8 +393,6 @@
    "cat": "pokemon",
    "name": "Blastoise #2 (Base Set, Unlimited)",
    "path": "pokemon-base-set/blastoise-2",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fduultrrfpaofkxz/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fduultrrfpaofkxz/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/blastoise-2",
    "title": "Blastoise #2 Prices",
    "set": "Pokemon Base Set",
@@ -721,16 +730,18 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/fduultrrfpaofkxz/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -4.5,
-     "7d": -22.0,
+     "1d": 0.0,
+     "7d": -18.3,
      "30d": 14.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -6.7,
-     "7d": -6.7,
+     "1d": 0.0,
+     "7d": -0.0,
      "30d": -6.7,
      "30d_src": "daily snapshots"
     }
@@ -738,11 +749,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 10.7,
+     "pct": 8.7,
      "now": 89.39,
-     "base": 80.75,
+     "base": 82.22,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.08
+     "floor": 8.22
     },
     "PSA 10": {
      "flag": "normal",
@@ -758,8 +769,6 @@
    "cat": "pokemon",
    "name": "Venusaur #15 (Base Set, Unlimited)",
    "path": "pokemon-base-set/venusaur-15",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/jw45qdlqbx652hmf/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/jw45qdlqbx652hmf/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-15",
    "title": "Venusaur #15 Prices",
    "set": "Pokemon Base Set",
@@ -1097,16 +1106,18 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/jw45qdlqbx652hmf/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -18.0,
+     "7d": 3.1,
      "30d": 1.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -12.6,
+     "7d": 0.6,
      "30d": -10.3,
      "30d_src": "daily snapshots"
     }
@@ -1134,8 +1145,6 @@
    "cat": "pokemon",
    "name": "Mewtwo #10 (Base Set, Unlimited)",
    "path": "pokemon-base-set/mewtwo-10",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/0374cd52bb22be6591b9807241107c22c6f72b2f071869c6e6342a156be99e10/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/0374cd52bb22be6591b9807241107c22c6f72b2f071869c6e6342a156be99e10/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/mewtwo-10",
    "title": "Mewtwo #10 Prices",
    "set": "Pokemon Base Set",
@@ -1473,15 +1482,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/0374cd52bb22be6591b9807241107c22c6f72b2f071869c6e6342a156be99e10/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -12.2,
-     "7d": -4.2,
+     "1d": 0.0,
+     "7d": 6.8,
      "30d": 17.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.3,
+     "1d": 0.0,
      "7d": 0.5,
      "30d": -20.2,
      "30d_src": "daily snapshots"
@@ -1511,8 +1522,6 @@
    "name": "Umbreon VMAX #215 (Evolving Skies)",
    "path": "pokemon-evolving-skies/umbreon-vmax-215",
    "tcgdex": "swsh7-215",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/tbzk7g5d36blsr7e/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/tbzk7g5d36blsr7e/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-evolving-skies/umbreon-vmax-215",
    "title": "Umbreon VMAX #215 Prices",
    "set": "Pokemon Evolving Skies",
@@ -1850,6 +1859,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 1916.73,
+    "trend": 1871.42,
+    "avg7": 1659.09,
+    "avg30": 1785.32,
+    "low": 500,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -7.1
+   },
+   "img": "https://assets.tcgdex.net/en/swsh/swsh7/215/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/swsh/swsh7/215/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -1867,11 +1889,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 16.1,
+     "pct": 5.1,
      "now": 1800.0,
-     "base": 1762.5,
+     "base": 1722.98,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 176.25
+     "floor": 172.3
     },
     "PSA 10": {
      "flag": "normal",
@@ -1888,8 +1910,6 @@
    "name": "Rayquaza VMAX #218 (Evolving Skies)",
    "path": "pokemon-evolving-skies/rayquaza-vmax-218",
    "tcgdex": "swsh7-218",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/vmrc3cns3gy6ubqi/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/vmrc3cns3gy6ubqi/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-evolving-skies/rayquaza-vmax-218",
    "title": "Rayquaza VMAX #218 Prices",
    "set": "Pokemon Evolving Skies",
@@ -2227,15 +2247,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.412Z",
+    "avg": 664.25,
+    "trend": 681.89,
+    "avg7": 664.25,
+    "avg30": 988.91,
+    "low": 250,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -32.8
+   },
+   "img": "https://assets.tcgdex.net/en/swsh/swsh7/218/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/swsh/swsh7/218/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 10.0,
+     "1d": 0.0,
      "7d": 5.3,
      "30d": 5.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 2.5,
+     "1d": 0.0,
      "7d": 3.2,
      "30d": 0.6,
      "30d_src": "daily snapshots"
@@ -2265,8 +2298,6 @@
    "name": "Charizard ex #199 (151)",
    "path": "pokemon-scarlet-&-violet-151/charizard-ex-199",
    "tcgdex": "sv03.5-199",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/2z2r3eie25dtigmj/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/2z2r3eie25dtigmj/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charizard-ex-199",
    "title": "Charizard ex #199 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -2604,15 +2635,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.402Z",
+    "avg": 321.27,
+    "trend": 331.23,
+    "avg7": 378.07,
+    "avg30": 314.94,
+    "low": 198,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 20.0
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/199/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/199/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 3.1,
+     "1d": 0.0,
      "7d": 3.8,
      "30d": 11.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 2.5,
+     "1d": 0.0,
      "7d": 2.1,
      "30d": 1.8,
      "30d_src": "daily snapshots"
@@ -2642,8 +2686,6 @@
    "name": "Giratina VSTAR GG69 (Crown Zenith)",
    "path": "pokemon-crown-zenith/giratina-vstar-gg69",
    "tcgdex": "swsh12.5gg-GG69",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/xgwrvccftvhnxlzx/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/xgwrvccftvhnxlzx/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-crown-zenith/giratina-vstar-gg69",
    "title": "Giratina VSTAR #GG69 Prices",
    "set": "Pokemon Crown Zenith",
@@ -2981,16 +3023,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.408Z",
+    "avg": 285.46,
+    "trend": 258.68,
+    "avg7": 263.75,
+    "avg30": 284.03,
+    "low": 160,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -7.1
+   },
+   "img": "https://storage.googleapis.com/images.pricecharting.com/xgwrvccftvhnxlzx/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 2.1,
-     "7d": 4.6,
+     "1d": 0.0,
+     "7d": 2.1,
      "30d": -0.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 4.2,
+     "7d": 2.3,
      "30d": -7.4,
      "30d_src": "daily snapshots"
     }
@@ -3008,9 +3062,9 @@
      "flag": "normal",
      "pct": 2.3,
      "now": 437.5,
-     "base": 458.5,
+     "base": 451.39,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 45.85
+     "floor": 45.14
     }
    }
   },
@@ -3019,8 +3073,6 @@
    "name": "Giratina V #186 (Lost Origin)",
    "path": "pokemon-lost-origin/giratina-v-186",
    "tcgdex": "swsh11-186",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/e622ba2e940cc994306094e71915abe8dbe53a5ae6371eb2f2e969e2ba1b6e29/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/e622ba2e940cc994306094e71915abe8dbe53a5ae6371eb2f2e969e2ba1b6e29/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-lost-origin/giratina-v-186",
    "title": "Giratina V #186 Prices",
    "set": "Pokemon Lost Origin",
@@ -3358,15 +3410,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.407Z",
+    "avg": 771.84,
+    "trend": 773.01,
+    "avg7": 756.65,
+    "avg30": 836.7,
+    "low": 320,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -9.6
+   },
+   "img": "https://assets.tcgdex.net/en/swsh/swsh11/186/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/swsh/swsh11/186/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 0.4,
+     "1d": 0.0,
      "7d": 2.7,
      "30d": 3.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 3.3,
+     "1d": 0.0,
      "7d": 5.7,
      "30d": -4.6,
      "30d_src": "daily snapshots"
@@ -3385,9 +3450,9 @@
      "flag": "normal",
      "pct": 2.3,
      "now": 2724.5,
-     "base": 2704.0,
+     "base": 2702.14,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 270.4
+     "floor": 270.21
     }
    }
   },
@@ -3395,8 +3460,6 @@
    "cat": "pokemon",
    "name": "Lugia V #186 (Silver Tempest)",
    "path": "pokemon-silver-tempest/lugia-v-186",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/qpo3i3mlmiezitvq/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/qpo3i3mlmiezitvq/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-silver-tempest/lugia-v-186",
    "title": "Lugia V #186 Prices",
    "set": "Pokemon Silver Tempest",
@@ -3734,6 +3797,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/qpo3i3mlmiezitvq/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -3772,8 +3837,6 @@
    "name": "Gengar VMAX #271 (Fusion Strike)",
    "path": "pokemon-fusion-strike/gengar-vmax-271",
    "tcgdex": "swsh8-271",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/0a567e2f780e0f3a3bda3e169707d54bb8fbdf154a00f44fe77e6e598261a4bb/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/0a567e2f780e0f3a3bda3e169707d54bb8fbdf154a00f44fe77e6e598261a4bb/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-fusion-strike/gengar-vmax-271",
    "title": "Gengar VMAX #271 Prices",
    "set": "Pokemon Fusion Strike",
@@ -4111,17 +4174,30 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.386Z",
+    "avg": 770.24,
+    "trend": 758.97,
+    "avg7": 915.56,
+    "avg30": 709.43,
+    "low": 269,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 29.1
+   },
+   "img": "https://assets.tcgdex.net/en/swsh/swsh8/271/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/swsh/swsh8/271/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -2.9,
-     "30d": 1.5,
+     "30d": 7.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 1.2,
-     "30d": 7.0,
+     "30d": 7.9,
      "30d_src": "daily snapshots"
     }
    },
@@ -4148,8 +4224,6 @@
    "cat": "pokemon",
    "name": "Charizard GX #SV49 (Hidden Fates)",
    "path": "pokemon-hidden-fates/charizard-gx-sv49",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/556d3eab00d5ea76807dad43a619f39614dcb774d5e4334f97567526fed14741/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/556d3eab00d5ea76807dad43a619f39614dcb774d5e4334f97567526fed14741/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-hidden-fates/charizard-gx-sv49",
    "title": "Charizard GX #SV49 Prices",
    "set": "Pokemon Hidden Fates",
@@ -4487,11 +4561,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/556d3eab00d5ea76807dad43a619f39614dcb774d5e4334f97567526fed14741/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.4,
-     "30d": -1.6,
+     "30d": -0.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -4504,7 +4580,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.4,
+     "pct": 14.9,
      "now": 536.1,
      "base": 541.81,
      "basis": "median of our snapshots 8-37 days old",
@@ -4525,8 +4601,6 @@
    "name": "Umbreon ex #161 (Prismatic Evolutions)",
    "path": "pokemon-prismatic-evolutions/umbreon-ex-161",
    "tcgdex": "sv08.5-161",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/i75h7boqafwuy5tk/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/i75h7boqafwuy5tk/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-prismatic-evolutions/umbreon-ex-161",
    "title": "Umbreon ex #161 Prices",
    "set": "Pokemon Prismatic Evolutions",
@@ -4864,24 +4938,37 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.386Z",
+    "avg": 1480.37,
+    "trend": 1770.97,
+    "avg7": 1458,
+    "avg30": 1429.9,
+    "low": 690,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 2.0
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv08.5/161/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv08.5/161/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 2.7,
-     "30d": -10.9,
+     "30d": -5.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 2.4,
-     "30d": -0.8,
+     "30d": -2.8,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 2.7,
+     "pct": -4.9,
      "now": 950.0,
      "base": 963.59,
      "basis": "median of our snapshots 8-37 days old",
@@ -4889,7 +4976,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 2.4,
+     "pct": 1.1,
      "now": 3993.0,
      "base": 3964.5,
      "basis": "median of our snapshots 8-37 days old",
@@ -4902,8 +4989,6 @@
    "name": "Charizard ex #234 (Paldean Fates)",
    "path": "pokemon-paldean-fates/charizard-ex-234",
    "tcgdex": "sv04.5-234",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/9d4a3f91cb9ecb11ea767406bd89509e1e675edad05f6f91f296efb3b66b357c/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/9d4a3f91cb9ecb11ea767406bd89509e1e675edad05f6f91f296efb3b66b357c/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-paldean-fates/charizard-ex-234",
    "title": "Charizard ex #234 Prices",
    "set": "Pokemon Paldean Fates",
@@ -5241,6 +5326,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.396Z",
+    "avg": 229.55,
+    "trend": 285.2,
+    "avg7": 214.78,
+    "avg30": 242.63,
+    "low": 115.86,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -11.5
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv04.5/234/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv04.5/234/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -5260,17 +5358,17 @@
      "flag": "normal",
      "pct": 4.9,
      "now": 223.45,
-     "base": 215.75,
+     "base": 215.92,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 21.58
+     "floor": 21.59
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.6,
+     "pct": 1.5,
      "now": 615.5,
-     "base": 605.85,
+     "base": 606.67,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 60.59
+     "floor": 60.67
     }
    }
   },
@@ -5279,8 +5377,6 @@
    "name": "Pikachu ex #238 (Surging Sparks)",
    "path": "pokemon-surging-sparks/pikachu-ex-238",
    "tcgdex": "sv08-238",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ivoxvamihqbx3puv/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ivoxvamihqbx3puv/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-surging-sparks/pikachu-ex-238",
    "title": "Pikachu ex #238 Prices",
    "set": "Pokemon Surging Sparks",
@@ -5618,15 +5714,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.403Z",
+    "avg": 239.2,
+    "trend": 217.22,
+    "avg7": 266.57,
+    "avg30": 232.02,
+    "low": 145,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 14.9
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv08/238/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv08/238/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 1.5,
-     "7d": 5.0,
+     "1d": 0.0,
+     "7d": 1.5,
      "30d": 7.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 2.2,
+     "1d": 0.0,
      "7d": 3.8,
      "30d": 4.7,
      "30d_src": "daily snapshots"
@@ -5657,8 +5766,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/blue-eyes-white-dragon-lob-001",
    "ygo_id": 89631139,
    "ygo_set": "LOB-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/a16398d92c8d83e40b60b7115b6276f5d1b966a48eec48ad766dd3e3c3467120/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/a16398d92c8d83e40b60b7115b6276f5d1b966a48eec48ad766dd3e3c3467120/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/blue-eyes-white-dragon-lob-001",
    "title": "Blue-Eyes White Dragon LOB-001 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -5996,6 +6103,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-001",
     "set_price": 62.15,
@@ -6007,6 +6115,8 @@
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/89631139.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/89631139.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -6024,11 +6134,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 20.8,
+     "pct": 18.1,
      "now": 104.0,
-     "base": 86.07,
+     "base": 88.03,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.61
+     "floor": 8.8
     },
     "PSA 10": {
      "flag": "normal",
@@ -6046,8 +6156,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/dark-magician-1st-edition-lob-005",
    "ygo_id": 36996508,
    "ygo_set": "LOB-005",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/c211c374228fa6ef80f497daa6278a2990a98c5ef6d586eedd2bdd5d735a672a/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/c211c374228fa6ef80f497daa6278a2990a98c5ef6d586eedd2bdd5d735a672a/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/dark-magician-1st-edition-lob-005",
    "title": "Dark Magician [1st Edition] LOB-005 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -6385,6 +6493,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-005",
     "set_price": 46.71,
@@ -6396,6 +6505,8 @@
      "coolstuffinc": 0.39
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/36996508.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/36996508.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -6404,9 +6515,9 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.2,
+     "1d": 0.0,
      "7d": -4.3,
-     "30d": -8.2,
+     "30d": -8.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -6435,8 +6546,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/red-eyes-black-dragon-1st-edition-lob-070",
    "ygo_id": 74677426,
    "ygo_set": "LOB-070",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/e256af59ff6a3344a0086067074065707a189d5acc48f41d385a38c0f82c2eff/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/e256af59ff6a3344a0086067074065707a189d5acc48f41d385a38c0f82c2eff/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/red-eyes-black-dragon-1st-edition-lob-070",
    "title": "Red-Eyes Black Dragon [1st Edition] LOB-070 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -6774,6 +6883,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-070",
     "set_price": 39.69,
@@ -6785,11 +6895,13 @@
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/74677426.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/74677426.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": 3.0,
+     "30d": 3.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -6802,11 +6914,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 1.3,
+     "pct": 0.6,
      "now": 769.03,
-     "base": 759.24,
+     "base": 764.13,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 75.92
+     "floor": 76.41
     },
     "PSA 10": {
      "flag": "normal",
@@ -6824,8 +6936,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/exodia-the-forbidden-one-1st-edition-lob-124",
    "ygo_id": 33396948,
    "ygo_set": "LOB-124",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/18d42a5eec5c2600e24915f93b9d1af9bdd9d55ec3071049da5a0ae318bd5da8/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/18d42a5eec5c2600e24915f93b9d1af9bdd9d55ec3071049da5a0ae318bd5da8/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/exodia-the-forbidden-one-1st-edition-lob-124",
    "title": "Exodia the Forbidden One [1st Edition] LOB-124 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -7163,6 +7273,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-124",
     "set_price": 33.07,
@@ -7174,6 +7285,8 @@
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/33396948.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/33396948.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -7199,11 +7312,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.5,
+     "pct": -0.3,
      "now": 15000.0,
-     "base": 15075.0,
+     "base": 15050.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1507.5
+     "floor": 1505.0
     }
    }
   },
@@ -7211,8 +7324,6 @@
    "cat": "yugioh",
    "name": "Right Leg of the Forbidden One LOB-120 (Unlimited)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-lob-120",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ba0c2619210fa54fa9fad958ce8b38c354d0d8a09facf64a224fce5d12a02f62/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ba0c2619210fa54fa9fad958ce8b38c354d0d8a09facf64a224fce5d12a02f62/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-lob-120",
    "title": "Right Leg of the Forbidden One LOB-120 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -7550,15 +7661,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ba0c2619210fa54fa9fad958ce8b38c354d0d8a09facf64a224fce5d12a02f62/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 10.0,
+     "1d": 0.0,
      "7d": 6.1,
-     "30d": 4.8,
+     "30d": 12.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.2,
+     "1d": 0.0,
      "7d": 19.3,
      "30d": 16.9,
      "30d_src": "daily snapshots"
@@ -7587,8 +7700,6 @@
    "cat": "yugioh",
    "name": "Left Arm of the Forbidden One LOB-123 (Unlimited)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/left-arm-of-the-forbidden-one-lob-123",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/xlbkpgnjwoi6e67j/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/xlbkpgnjwoi6e67j/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/left-arm-of-the-forbidden-one-lob-123",
    "title": "Left Arm of the Forbidden One LOB-123 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -7926,6 +8037,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/xlbkpgnjwoi6e67j/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -7945,17 +8058,17 @@
      "flag": "normal",
      "pct": 15.9,
      "now": 17.42,
-     "base": 15.09,
+     "base": 15.04,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -1.3,
+     "pct": -0.7,
      "now": 1791.93,
-     "base": 1815.76,
+     "base": 1803.85,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 181.58
+     "floor": 180.38
     }
    }
   },
@@ -7963,8 +8076,6 @@
    "cat": "yugioh",
    "name": "Gaia the Fierce Knight LOB-006 (Unlimited)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/gaia-the-fierce-knight-lob-006",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fh7pliu26d46k2uj/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fh7pliu26d46k2uj/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/gaia-the-fierce-knight-lob-006",
    "title": "Gaia The Fierce Knight LOB-006 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -8302,11 +8413,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/fh7pliu26d46k2uj/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -10.6,
-     "30d": -11.6,
+     "30d": -4.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -8321,7 +8434,7 @@
      "flag": "normal",
      "pct": -10.6,
      "now": 13.8,
-     "base": 15.27,
+     "base": 15.35,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -8339,8 +8452,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon SDK-001 (Unlimited)",
    "path": "yugioh-starter-deck-kaiba/blue-eyes-white-dragon-sdk-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/4f4753a4580bf3bd2fb11cc7324bf00fa1a761ad015d55c30b5b7edc2d933432/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/4f4753a4580bf3bd2fb11cc7324bf00fa1a761ad015d55c30b5b7edc2d933432/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba/blue-eyes-white-dragon-sdk-001",
    "title": "Blue-Eyes White Dragon SDK-001 Prices",
    "set": "YuGiOh Starter Deck: Kaiba",
@@ -8678,6 +8789,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/4f4753a4580bf3bd2fb11cc7324bf00fa1a761ad015d55c30b5b7edc2d933432/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -8695,7 +8808,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 44.6,
+     "pct": 17.6,
      "now": 23.5,
      "base": 19.99,
      "basis": "median of our snapshots 8-37 days old",
@@ -8715,8 +8828,6 @@
    "cat": "yugioh",
    "name": "Summoned Skull 1st Ed MRD-003",
    "path": "yugioh-metal-raiders/summoned-skull-1st-edition-mrd-003",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/1c24e54719f38ec8b07d43da1ff3f13077c5c29373dc25f01d97c00fb081db11/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/1c24e54719f38ec8b07d43da1ff3f13077c5c29373dc25f01d97c00fb081db11/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-metal-raiders/summoned-skull-1st-edition-mrd-003",
    "title": "Summoned Skull [1st Edition] MRD-003 Prices",
    "set": "YuGiOh Metal Raiders",
@@ -9054,11 +9165,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/1c24e54719f38ec8b07d43da1ff3f13077c5c29373dc25f01d97c00fb081db11/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -7.0,
+     "30d": -8.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -9071,11 +9184,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -3.7,
+     "pct": 0.0,
      "now": 233.5,
-     "base": 242.36,
+     "base": 233.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.24
+     "floor": 23.35
     },
     "PSA 10": {
      "flag": "normal",
@@ -9091,8 +9204,6 @@
    "cat": "yugioh",
    "name": "Black Skull Dragon MRD-018 (Unlimited)",
    "path": "yugioh-metal-raiders/black-skull-dragon-mrd-018",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/22a9f943b3ebc429d6b91155a2b0f1f63a72adbef95a85b3fdac6e1223327125/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/22a9f943b3ebc429d6b91155a2b0f1f63a72adbef95a85b3fdac6e1223327125/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-metal-raiders/black-skull-dragon-mrd-018",
    "title": "Black Skull Dragon MRD-018 Prices",
    "set": "YuGiOh Metal Raiders",
@@ -9430,6 +9541,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/22a9f943b3ebc429d6b91155a2b0f1f63a72adbef95a85b3fdac6e1223327125/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -9455,11 +9568,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.3,
+     "pct": -0.2,
      "now": 581.98,
-     "base": 583.45,
+     "base": 583.34,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 58.35
+     "floor": 58.33
     }
    }
   },
@@ -9467,8 +9580,6 @@
    "cat": "yugioh",
    "name": "Relinquished 1st Ed MRL-029",
    "path": "yugioh-magic-ruler/relinquished-1st-edition-mrl-029",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/81b6c73e83e97b5d219fcffe73f8b227e748cbbfd2a0dab6c09f16234b5dc072/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/81b6c73e83e97b5d219fcffe73f8b227e748cbbfd2a0dab6c09f16234b5dc072/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-magic-ruler/relinquished-1st-edition-mrl-029",
    "title": "Relinquished [1st Edition] MRL-029 Prices",
    "set": "YuGiOh Magic Ruler",
@@ -9806,11 +9917,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/81b6c73e83e97b5d219fcffe73f8b227e748cbbfd2a0dab6c09f16234b5dc072/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -30.6,
-     "30d": -61.7,
+     "30d": -48.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -9845,8 +9958,6 @@
    "path": "yugioh-magician's-force/dark-magician-girl-1st-edition-mfc-000",
    "ygo_id": 38033126,
    "ygo_set": "MFC-000",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/6w3g3eebftssxzkb/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/6w3g3eebftssxzkb/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-magician%27s-force/dark-magician-girl-1st-edition-mfc-000",
    "title": "Dark Magician Girl [1st Edition] MFC-000 Prices",
    "set": "YuGiOh Magician's Force",
@@ -10184,22 +10295,25 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "MFC-000",
     "set_price": 530.15,
     "all_printings_low": {
-     "cardmarket": 0.11,
+     "cardmarket": 0.1,
      "tcgplayer": 0.44,
      "ebay": 27.99,
      "amazon": 2.14,
      "coolstuffinc": 0.39
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/38033126.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/38033126.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.9,
-     "30d": 4.8,
+     "30d": 8.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -10222,9 +10336,9 @@
      "flag": "normal",
      "pct": -1.0,
      "now": 44663.79,
-     "base": 45126.99,
+     "base": 45101.19,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 4512.7
+     "floor": 4510.12
     }
    }
   },
@@ -10232,8 +10346,6 @@
    "cat": "yugioh",
    "name": "Jinzo PSV-000 (Unlimited)",
    "path": "yugioh-pharaoh's-servant/jinzo-psv-000",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ad355477848dae4e71fa1d84194f921f360155efbbfe4cd26b3b9a20402ad770/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ad355477848dae4e71fa1d84194f921f360155efbbfe4cd26b3b9a20402ad770/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-pharaoh%27s-servant/jinzo-psv-000",
    "title": "Jinzo PSV-000 Prices",
    "set": "YuGiOh Pharaoh's Servant",
@@ -10571,6 +10683,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ad355477848dae4e71fa1d84194f921f360155efbbfe4cd26b3b9a20402ad770/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -10590,7 +10704,7 @@
      "flag": "normal",
      "pct": -6.6,
      "now": 42.03,
-     "base": 44.98,
+     "base": 44.96,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -10608,8 +10722,6 @@
    "cat": "yugioh",
    "name": "Yata-Garasu 1st Ed LOD-000",
    "path": "yugioh-legacy-of-darkness/yata-garasu-1st-edition-lod-000",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/b83acdc2e32799119a6c407c3ad8a569e515e72422c50b2c7ee2bfdd2f3d7ac2/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/b83acdc2e32799119a6c407c3ad8a569e515e72422c50b2c7ee2bfdd2f3d7ac2/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legacy-of-darkness/yata-garasu-1st-edition-lod-000",
    "title": "Yata-Garasu [1st Edition] LOD-000 Prices",
    "set": "YuGiOh Legacy of Darkness",
@@ -10947,6 +11059,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/b83acdc2e32799119a6c407c3ad8a569e515e72422c50b2c7ee2bfdd2f3d7ac2/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -10964,11 +11078,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.1,
+     "pct": -3.2,
      "now": 68.44,
-     "base": 71.34,
+     "base": 70.67,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.13
+     "floor": 7.07
     },
     "PSA 10": {
      "flag": "normal",
@@ -10984,8 +11098,6 @@
    "cat": "yugioh",
    "name": "Ash Blossom & Joyous Spring QCSR RA01-EN008",
    "path": "yugioh-25th-anniversary-rarity-collection/ash-blossom-&-joyous-spring-quarter-century-secret-rare-ra01-en008",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/b8f2ebb280e30ecdeaee8e9d1f0f30667d2a13a73b03eba3f85ad8d0cd9c8473/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/b8f2ebb280e30ecdeaee8e9d1f0f30667d2a13a73b03eba3f85ad8d0cd9c8473/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-25th-anniversary-rarity-collection/ash-blossom-&-joyous-spring-quarter-century-secret-rare-ra01-en008",
    "title": "Ash Blossom & Joyous Spring [Quarter Century Secret Rare] RA01-EN008 Prices",
    "set": "YuGiOh 25th Anniversary Rarity Collection",
@@ -11323,6 +11435,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/b8f2ebb280e30ecdeaee8e9d1f0f30667d2a13a73b03eba3f85ad8d0cd9c8473/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -11361,8 +11475,6 @@
    "sport": "NBA",
    "name": "Michael Jordan 1986 Fleer #57",
    "path": "basketball-cards-1986-fleer/michael-jordan-57",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/g6rm2ocsaugjzeot/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/g6rm2ocsaugjzeot/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/michael-jordan-57",
    "title": "Michael Jordan #57 Prices [Rookie]",
    "set": "1986 Fleer",
@@ -11700,17 +11812,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/g6rm2ocsaugjzeot/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -5.8,
-     "30d": -12.0,
+     "30d": -10.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 28.7,
-     "30d": -16.0,
+     "30d": 16.2,
      "30d_src": "daily snapshots"
     }
    },
@@ -11738,8 +11852,6 @@
    "sport": "NBA",
    "name": "Larry Bird 1986 Fleer #9",
    "path": "basketball-cards-1986-fleer/larry-bird-9",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrabbdj3wthw4mcvgy/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrabbdj3wthw4mcvgy/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/larry-bird-9",
    "title": "Larry Bird #9 Prices",
    "set": "1986 Fleer",
@@ -12077,6 +12189,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrabbdj3wthw4mcvgy/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -12094,11 +12208,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 4.7,
+     "pct": 4.0,
      "now": 78.0,
-     "base": 74.5,
+     "base": 74.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.45
+     "floor": 7.5
     },
     "PSA 10": {
      "flag": "normal",
@@ -12115,8 +12229,6 @@
    "sport": "NBA",
    "name": "Magic Johnson 1986 Fleer #53",
    "path": "basketball-cards-1986-fleer/magic-johnson-53",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrz7znjmvllvduqy7c/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrz7znjmvllvduqy7c/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1986-fleer/magic-johnson-53",
    "title": "Magic Johnson #53 Prices",
    "set": "1986 Fleer",
@@ -12454,11 +12566,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrz7znjmvllvduqy7c/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -2.9,
-     "30d": -20.1,
+     "30d": -5.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -12492,8 +12606,6 @@
    "sport": "NBA",
    "name": "Kobe Bryant 1996 Topps Chrome #138",
    "path": "basketball-cards-1996-topps-chrome/kobe-bryant-138",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ntdyha7srz2ocdgk/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ntdyha7srz2ocdgk/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1996-topps-chrome/kobe-bryant-138",
    "title": "Kobe Bryant #138 Prices [Rookie]",
    "set": "1996 Topps Chrome",
@@ -12831,6 +12943,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ntdyha7srz2ocdgk/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -12856,11 +12970,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -4.4,
+     "pct": -3.7,
      "now": 10669.0,
-     "base": 11158.5,
+     "base": 11079.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1115.85
+     "floor": 1107.95
     }
    }
   },
@@ -12869,8 +12983,6 @@
    "sport": "NBA",
    "name": "Kobe Bryant 1996 Topps #138",
    "path": "basketball-cards-1996-topps/kobe-bryant-138",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/35ftue6qtrlyjqbt/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/35ftue6qtrlyjqbt/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1996-topps/kobe-bryant-138",
    "title": "Kobe Bryant #138 Prices [Rookie]",
    "set": "1996 Topps",
@@ -13208,36 +13320,38 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/35ftue6qtrlyjqbt/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 11.5,
-     "30d": 26.6,
+     "30d": 9.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -1.1,
-     "30d": -2.6,
+     "30d": -2.4,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 11.5,
+     "pct": 12.1,
      "now": 112.71,
-     "base": 101.38,
+     "base": 100.53,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 10.14
+     "floor": 10.05
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -1.3,
+     "pct": 0.2,
      "now": 1754.29,
-     "base": 1777.76,
+     "base": 1775.07,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 177.78
+     "floor": 177.51
     }
    }
   },
@@ -13246,8 +13360,6 @@
    "sport": "NBA",
    "name": "Kobe Bryant 1997 Metal Universe #81",
    "path": "basketball-cards-1997-metal-universe/kobe-bryant-81",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr7yqr5g4ui2jiyybp/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr7yqr5g4ui2jiyybp/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1997-metal-universe/kobe-bryant-81",
    "title": "Kobe Bryant #81 Prices",
    "set": "1997 Metal Universe",
@@ -13585,6 +13697,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr7yqr5g4ui2jiyybp/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -13595,18 +13709,18 @@
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -4.2,
+     "30d": -18.9,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.9,
+     "pct": -6.2,
      "now": 236.53,
-     "base": 253.93,
+     "base": 252.22,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 25.39
+     "floor": 25.22
     },
     "PSA 10": {
      "flag": "normal",
@@ -13623,8 +13737,6 @@
    "sport": "NBA",
    "name": "LeBron James 2003 Topps Chrome #111",
    "path": "basketball-cards-2003-topps-chrome/lebron-james-111",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/jsjnkycbdyvvujfi/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/jsjnkycbdyvvujfi/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2003-topps-chrome/lebron-james-111",
    "title": "LeBron James #111 Prices [Rookie]",
    "set": "2003 Topps Chrome",
@@ -13962,6 +14074,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/jsjnkycbdyvvujfi/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -14000,8 +14114,6 @@
    "sport": "NBA",
    "name": "Stephen Curry 2009 Topps #321",
    "path": "basketball-cards-2009-topps/stephen-curry-321",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrrtz4m22hvzd5r4yw/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrrtz4m22hvzd5r4yw/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2009-topps/stephen-curry-321",
    "title": "Stephen Curry #321 Prices [Rookie]",
    "set": "2009 Topps",
@@ -14339,17 +14451,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrrtz4m22hvzd5r4yw/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 10.9,
-     "30d": -7.3,
+     "30d": -4.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.1,
-     "30d": 0.4,
+     "30d": 5.9,
      "30d_src": "daily snapshots"
     }
    },
@@ -14377,8 +14491,6 @@
    "sport": "NBA",
    "name": "Giannis Antetokounmpo 2013 Prizm #290",
    "path": "basketball-cards-2013-panini-prizm/giannis-antetokounmpo-290",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrzufcaxveaifjpjmt/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrzufcaxveaifjpjmt/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2013-panini-prizm/giannis-antetokounmpo-290",
    "title": "Giannis Antetokounmpo #290 Prices [Rookie]",
    "set": "2013 Panini Prizm",
@@ -14716,6 +14828,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrzufcaxveaifjpjmt/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -14733,7 +14847,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -13.6,
+     "pct": -9.0,
      "now": 145.83,
      "base": 160.32,
      "basis": "median of our snapshots 8-37 days old",
@@ -14754,8 +14868,6 @@
    "sport": "NBA",
    "name": "Jayson Tatum 2017 Prizm #16",
    "path": "basketball-cards-2017-panini-prizm/jayson-tatum-16",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxvesfbaoybrwneeb/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrxvesfbaoybrwneeb/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2017-panini-prizm/jayson-tatum-16",
    "title": "Jayson Tatum #16 Prices [Rookie]",
    "set": "2017 Panini Prizm",
@@ -15093,6 +15205,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxvesfbaoybrwneeb/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -15131,8 +15245,6 @@
    "sport": "NBA",
    "name": "Luka Doncic 2018 Prizm #280",
    "path": "basketball-cards-2018-panini-prizm/luka-doncic-280",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrb3x62mjviz7hqvce/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrb3x62mjviz7hqvce/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2018-panini-prizm/luka-doncic-280",
    "title": "Luka Doncic #280 Prices [Rookie]",
    "set": "2018 Panini Prizm",
@@ -15470,6 +15582,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrb3x62mjviz7hqvce/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -15487,15 +15601,15 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 2.7,
+     "pct": 7.0,
      "now": 66.77,
-     "base": 68.0,
+     "base": 67.69,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6.8
+     "floor": 6.77
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -1.0,
+     "pct": 0.5,
      "now": 234.0,
      "base": 235.27,
      "basis": "median of our snapshots 8-37 days old",
@@ -15508,8 +15622,6 @@
    "sport": "NBA",
    "name": "Ja Morant 2019 Prizm #249",
    "path": "basketball-cards-2019-panini-prizm/ja-morant-249",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrkgagy5dwmhb3yk5r/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrkgagy5dwmhb3yk5r/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/ja-morant-249",
    "title": "Ja Morant #249 Prices [Rookie]",
    "set": "2019 Panini Prizm",
@@ -15847,6 +15959,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrkgagy5dwmhb3yk5r/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -15864,17 +15978,17 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -40.5,
+     "pct": -36.1,
      "now": 2.15,
-     "base": 3.62,
+     "base": 3.37,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.8,
+     "pct": 1.5,
      "now": 21.83,
-     "base": 21.44,
+     "base": 21.5,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -15885,8 +15999,6 @@
    "sport": "NBA",
    "name": "Zion Williamson 2019 Prizm #248",
    "path": "basketball-cards-2019-panini-prizm/zion-williamson-248",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrzdfhy6utddrvas4a/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrzdfhy6utddrvas4a/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2019-panini-prizm/zion-williamson-248",
    "title": "Zion Williamson #248 Prices [Rookie]",
    "set": "2019 Panini Prizm",
@@ -16224,17 +16336,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrzdfhy6utddrvas4a/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 7.7,
-     "30d": 34.7,
+     "30d": 32.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -5.0,
-     "30d": 1.3,
+     "30d": 2.6,
      "30d_src": "daily snapshots"
     }
    },
@@ -16249,9 +16363,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -2.6,
+     "pct": -5.0,
      "now": 20.0,
-     "base": 20.53,
+     "base": 21.06,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -16262,8 +16376,6 @@
    "sport": "NBA",
    "name": "Anthony Edwards 2020 Prizm #258",
    "path": "basketball-cards-2020-panini-prizm/anthony-edwards-258",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrls53cmtskwfo3m3l/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrls53cmtskwfo3m3l/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/anthony-edwards-258",
    "title": "Anthony Edwards #258 Prices [Rookie]",
    "set": "2020 Panini Prizm",
@@ -16601,9 +16713,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrls53cmtskwfo3m3l/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -0.5,
+     "1d": 0.0,
      "7d": -2.0,
      "30d": 11.0,
      "30d_src": "daily snapshots"
@@ -16639,8 +16753,6 @@
    "sport": "NBA",
    "name": "Victor Wembanyama 2023 Prizm #136",
    "path": "basketball-cards-2023-panini-prizm/victor-wembanyama-136",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corruutfobstqidoziai/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corruutfobstqidoziai/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-prizm/victor-wembanyama-136",
    "title": "Victor Wembanyama #136 Prices [Rookie]",
    "set": "2023 Panini Prizm",
@@ -16978,6 +17090,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corruutfobstqidoziai/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -16995,11 +17109,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 15.4,
+     "pct": 14.8,
      "now": 84.08,
-     "base": 72.88,
+     "base": 73.25,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.29
+     "floor": 7.33
     },
     "PSA 10": {
      "flag": "normal",
@@ -17017,8 +17131,6 @@
    "name": "Jim Brown 1958 Topps #62",
    "path": "football-cards-1958-topps/jim-brown-62",
    "note": "PSA 10 history on this page includes low-grade and other-grader sales, so the PSA 10 number isn't reliable. Use the raw or mid-grade prices.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxw2ep5vesnnrowsw/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrxw2ep5vesnnrowsw/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-1958-topps/jim-brown-62",
    "title": "Jim Brown #62 Prices [Rookie]",
    "set": "1958 Topps",
@@ -17356,16 +17468,18 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxw2ep5vesnnrowsw/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 7.8,
+     "1d": 0.0,
      "7d": 7.8,
      "30d": 4.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 35.7,
+     "7d": -0.2,
      "30d": 26.3,
      "30d_src": "daily snapshots"
     }
@@ -17394,8 +17508,6 @@
    "sport": "NFL",
    "name": "Joe Montana 1981 Topps #216",
    "path": "football-cards-1981-topps/joe-montana-216",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrtkftkibt7wgwjnug/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrtkftkibt7wgwjnug/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-1981-topps/joe-montana-216",
    "title": "Joe Montana #216 Prices [Rookie]",
    "set": "1981 Topps",
@@ -17733,11 +17845,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrtkftkibt7wgwjnug/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -1.6,
-     "30d": -18.8,
+     "30d": -17.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -17750,19 +17864,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.9,
+     "pct": 8.2,
      "now": 103.49,
-     "base": 111.17,
+     "base": 110.7,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 11.12
+     "floor": 11.07
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 2.4,
      "now": 55632.0,
-     "base": 54719.35,
+     "base": 54610.07,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5471.93
+     "floor": 5461.01
     }
    }
   },
@@ -17771,8 +17885,6 @@
    "sport": "NFL",
    "name": "Jerry Rice 1986 Topps #161",
    "path": "football-cards-1986-topps/jerry-rice-161",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/v7vx3mgxutld2hrd/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/v7vx3mgxutld2hrd/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-1986-topps/jerry-rice-161",
    "title": "Jerry Rice #161 Prices [Rookie]",
    "set": "1986 Topps",
@@ -18110,15 +18222,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/v7vx3mgxutld2hrd/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 15.7,
+     "1d": 0.0,
      "7d": -1.7,
      "30d": 18.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 8.4,
+     "1d": 0.0,
      "7d": 8.4,
      "30d": 8.4,
      "30d_src": "daily snapshots"
@@ -18127,7 +18241,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -15.0,
+     "pct": -9.3,
      "now": 51.0,
      "base": 56.25,
      "basis": "median of our snapshots 8-37 days old",
@@ -18148,8 +18262,6 @@
    "sport": "NFL",
    "name": "Tom Brady 2000 Contenders Auto #144",
    "path": "football-cards-2000-playoff-contenders/tom-brady-autograph-144",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corru5iqzaiarj2g73sv/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corru5iqzaiarj2g73sv/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2000-playoff-contenders/tom-brady-autograph-144",
    "title": "Tom Brady [Autograph] #144 Prices [Rookie]",
    "set": "2000 Playoff Contenders",
@@ -18487,9 +18599,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corru5iqzaiarj2g73sv/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -10.5,
+     "1d": 0.0,
      "7d": -10.5,
      "30d": 3.3,
      "30d_src": "daily snapshots"
@@ -18525,8 +18639,6 @@
    "sport": "NFL",
    "name": "Aaron Rodgers 2005 Topps #431",
    "path": "football-cards-2005-topps/aaron-rodgers-431",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr6wlwvlbp5ue62ady/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr6wlwvlbp5ue62ady/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2005-topps/aaron-rodgers-431",
    "title": "Aaron Rodgers #431 Prices [Rookie]",
    "set": "2005 Topps",
@@ -18864,6 +18976,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr6wlwvlbp5ue62ady/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -18902,8 +19016,6 @@
    "sport": "NFL",
    "name": "Patrick Mahomes 2017 Prizm #269",
    "path": "football-cards-2017-panini-prizm/patrick-mahomes-ii-269",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrusglfwzlg5u7li2s/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrusglfwzlg5u7li2s/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2017-panini-prizm/patrick-mahomes-ii-269",
    "title": "Patrick Mahomes II #269 Prices [Rookie]",
    "set": "2017 Panini Prizm",
@@ -19241,6 +19353,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrusglfwzlg5u7li2s/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -19279,8 +19393,6 @@
    "sport": "NFL",
    "name": "Christian McCaffrey 2017 Prizm #249",
    "path": "football-cards-2017-panini-prizm/christian-mccaffrey-249",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrb64gchbtt466vidy/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrb64gchbtt466vidy/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2017-panini-prizm/christian-mccaffrey-249",
    "title": "Christian McCaffrey #249 Prices [Rookie]",
    "set": "2017 Panini Prizm",
@@ -19564,6 +19676,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrb64gchbtt466vidy/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -19581,19 +19695,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 15.8,
+     "pct": 12.9,
      "now": 48.56,
-     "base": 41.95,
+     "base": 43.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 16.8,
+     "pct": 16.4,
      "now": 256.06,
-     "base": 219.25,
+     "base": 219.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 21.92
+     "floor": 22.0
     }
    }
   },
@@ -19602,8 +19716,6 @@
    "sport": "NFL",
    "name": "Josh Allen 2018 Prizm #205",
    "path": "football-cards-2018-panini-prizm/josh-allen-205",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corry7cebqyosa3ekvjf/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corry7cebqyosa3ekvjf/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2018-panini-prizm/josh-allen-205",
    "title": "Josh Allen #205 Prices [Rookie]",
    "set": "2018 Panini Prizm",
@@ -19941,6 +20053,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corry7cebqyosa3ekvjf/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -19966,11 +20080,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.3,
+     "pct": 0.7,
      "now": 774.5,
-     "base": 774.09,
+     "base": 769.08,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 77.41
+     "floor": 76.91
     }
    }
   },
@@ -19979,8 +20093,6 @@
    "sport": "NFL",
    "name": "Lamar Jackson 2018 Prizm #212",
    "path": "football-cards-2018-panini-prizm/lamar-jackson-212",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrf3cdegz5rz7uvosu/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrf3cdegz5rz7uvosu/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2018-panini-prizm/lamar-jackson-212",
    "title": "Lamar Jackson #212 Prices [Rookie]",
    "set": "2018 Panini Prizm",
@@ -20318,9 +20430,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrf3cdegz5rz7uvosu/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -10.7,
+     "1d": 0.0,
      "7d": 2.4,
      "30d": 1.1,
      "30d_src": "daily snapshots"
@@ -20343,11 +20457,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.2,
+     "pct": -3.3,
      "now": 246.5,
-     "base": 262.7,
+     "base": 255.03,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 26.27
+     "floor": 25.5
     }
    }
   },
@@ -20356,8 +20470,6 @@
    "sport": "NFL",
    "name": "Kyler Murray 2019 Prizm #301",
    "path": "football-cards-2019-panini-prizm/kyler-murray-301",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr5xsd7hqlsy5yldor/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr5xsd7hqlsy5yldor/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2019-panini-prizm/kyler-murray-301",
    "title": "Kyler Murray #301 Prices [Rookie]",
    "set": "2019 Panini Prizm",
@@ -20695,6 +20807,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr5xsd7hqlsy5yldor/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -20730,8 +20844,6 @@
    "sport": "NFL",
    "name": "Joe Burrow 2020 Prizm #307",
    "path": "football-cards-2020-panini-prizm/joe-burrow-307",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrasp4utb65tjhgic2/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrasp4utb65tjhgic2/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/joe-burrow-307",
    "title": "Joe Burrow #307 Prices [Rookie]",
    "set": "2020 Panini Prizm",
@@ -21069,6 +21181,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrasp4utb65tjhgic2/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -21086,7 +21200,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.1,
+     "pct": 5.2,
      "now": 17.88,
      "base": 19.24,
      "basis": "median of our snapshots 8-37 days old",
@@ -21094,11 +21208,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -9.4,
+     "pct": 16.0,
      "now": 151.82,
-     "base": 166.33,
+     "base": 166.41,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 16.63
+     "floor": 16.64
     }
    }
   },
@@ -21107,8 +21221,6 @@
    "sport": "NFL",
    "name": "Justin Herbert 2020 Prizm #325",
    "path": "football-cards-2020-panini-prizm/justin-herbert-325",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr4lmldwnhau4gp2re/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr4lmldwnhau4gp2re/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/justin-herbert-325",
    "title": "Justin Herbert #325 Prices [Rookie]",
    "set": "2020 Panini Prizm",
@@ -21446,6 +21558,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr4lmldwnhau4gp2re/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -21484,8 +21598,6 @@
    "sport": "NFL",
    "name": "Ja'Marr Chase 2021 Prizm #337",
    "path": "football-cards-2021-panini-prizm/ja'marr-chase-337",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corryutigrdaiy2ehiqw/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corryutigrdaiy2ehiqw/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2021-panini-prizm/ja%27marr-chase-337",
    "title": "Ja'Marr Chase #337 Prices [Rookie]",
    "set": "2021 Panini Prizm",
@@ -21823,24 +21935,26 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corryutigrdaiy2ehiqw/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 7.1,
-     "30d": -4.8,
+     "30d": -11.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 6.9,
-     "30d": 27.7,
+     "30d": 28.3,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 7.1,
+     "pct": 11.9,
      "now": 3.0,
      "base": 3.33,
      "basis": "median of our snapshots 8-37 days old",
@@ -21861,8 +21975,6 @@
    "sport": "NFL",
    "name": "C.J. Stroud 2023 Prizm #339",
    "path": "football-cards-2023-panini-prizm/c-j-stroud-339",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxlxe2cw6655ewepg/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrxlxe2cw6655ewepg/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2023-panini-prizm/c-j-stroud-339",
    "title": "C. J. Stroud #339 Prices [Rookie]",
    "set": "2023 Panini Prizm",
@@ -22200,15 +22312,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxlxe2cw6655ewepg/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -2.5,
+     "1d": 0.0,
      "7d": 0.0,
      "30d": -23.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -5.9,
+     "1d": 0.0,
      "7d": 3.7,
      "30d": 3.5,
      "30d_src": "daily snapshots"
@@ -22222,9 +22336,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 6.0,
+     "pct": 7.2,
      "now": 33.0,
-     "base": 31.14,
+     "base": 30.79,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -22235,8 +22349,6 @@
    "sport": "NFL",
    "name": "Jayden Daniels 2024 Prizm #347",
    "path": "football-cards-2024-panini-prizm/jayden-daniels-347",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/vqxwiyzykvqizxes/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/vqxwiyzykvqizxes/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2024-panini-prizm/jayden-daniels-347",
    "title": "Jayden Daniels #347 Prices [Rookie]",
    "set": "2024 Panini Prizm",
@@ -22574,17 +22686,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/vqxwiyzykvqizxes/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -16.1,
-     "30d": -17.8,
+     "30d": -28.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -6.5,
-     "30d": 3.2,
+     "30d": -3.7,
      "30d_src": "daily snapshots"
     }
    },
@@ -22596,9 +22710,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.5,
+     "pct": -3.7,
      "now": 45.0,
-     "base": 46.72,
+     "base": 46.75,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -22609,8 +22723,6 @@
    "sport": "NFL",
    "name": "Caleb Williams 2024 Prizm #301",
    "path": "football-cards-2024-panini-prizm/caleb-williams-301",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxpg6u6epkbzrgn76/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrxpg6u6epkbzrgn76/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2024-panini-prizm/caleb-williams-301",
    "title": "Caleb Williams #301 Prices [Rookie]",
    "set": "2024 Panini Prizm",
@@ -22948,11 +23060,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxpg6u6epkbzrgn76/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 4.6,
-     "30d": 32.3,
+     "30d": 24.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -22973,11 +23087,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 6.2,
+     "pct": 4.8,
      "now": 384.99,
-     "base": 362.65,
+     "base": 367.35,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 36.27
+     "floor": 36.73
     }
    }
   },
@@ -22987,8 +23101,6 @@
    "name": "Willie Mays 1951 Bowman #305",
    "path": "baseball-cards-1951-bowman/willie-mays-305",
    "note": "PSA 10 history on this page includes low-grade and other-grader sales, so the PSA 10 number isn't reliable. Use the raw or mid-grade prices.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/u3ft7425ranmsnbq/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/u3ft7425ranmsnbq/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1951-bowman/willie-mays-305",
    "title": "Willie Mays #305 Prices [Rookie]",
    "set": "1951 Bowman",
@@ -23326,11 +23438,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/u3ft7425ranmsnbq/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 4.0,
-     "30d": 9.6,
+     "30d": 9.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -23365,8 +23479,6 @@
    "name": "Mickey Mantle 1952 Topps #311",
    "path": "baseball-cards-1952-topps/mickey-mantle-311",
    "note": "PSA 10 history on this page includes low-grade and other-grader sales, so the PSA 10 number isn't reliable. Use the raw or mid-grade prices.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrti6cn5ll6nfk6aj6/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrti6cn5ll6nfk6aj6/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1952-topps/mickey-mantle-311",
    "title": "Mickey Mantle #311 Prices",
    "set": "1952 Topps",
@@ -23704,6 +23816,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrti6cn5ll6nfk6aj6/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -23721,7 +23835,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 5.0,
+     "pct": -9.7,
      "now": 49969.41,
      "base": 55351.44,
      "basis": "median of our snapshots 8-37 days old",
@@ -23729,7 +23843,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.1,
+     "pct": -14.3,
      "now": 11705113.36,
      "base": 13651088.44,
      "basis": "median of our snapshots 8-37 days old",
@@ -23743,8 +23857,6 @@
    "name": "Willie Mays 1952 Topps #261",
    "path": "baseball-cards-1952-topps/willie-mays-261",
    "note": "PSA 10 history on this page includes low-grade and other-grader sales, so the PSA 10 number isn't reliable. Use the raw or mid-grade prices.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/mr4o5d6ifjrizwap/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/mr4o5d6ifjrizwap/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1952-topps/willie-mays-261",
    "title": "Willie Mays #261 Prices",
    "set": "1952 Topps",
@@ -24082,17 +24194,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/mr4o5d6ifjrizwap/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -0.6,
-     "30d": -14.7,
+     "30d": -7.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -4.4,
-     "30d": -9.4,
+     "30d": -14.3,
      "30d_src": "daily snapshots"
     }
    },
@@ -24109,9 +24223,9 @@
      "flag": "normal",
      "pct": -7.3,
      "now": 517386.92,
-     "base": 557913.32,
+     "base": 557844.42,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 55791.33
+     "floor": 55784.44
     }
    }
   },
@@ -24121,8 +24235,6 @@
    "name": "Hank Aaron 1954 Topps #128",
    "path": "baseball-cards-1954-topps/henry-'hank'-aaron-128",
    "note": "PSA 10 history on this page includes low-grade and other-grader sales, so the PSA 10 number isn't reliable. Use the raw or mid-grade prices.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/npnnsthqmynk24qw/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/npnnsthqmynk24qw/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1954-topps/henry-%27hank%27-aaron-128",
    "title": "Henry 'Hank' Aaron #128 Prices [Rookie]",
    "set": "1954 Topps",
@@ -24460,11 +24572,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/npnnsthqmynk24qw/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -3.7,
-     "30d": -28.3,
+     "30d": -12.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -24498,8 +24612,6 @@
    "sport": "MLB",
    "name": "Mark McGwire 1985 Topps #401",
    "path": "baseball-cards-1985-topps/mark-mcgwire-401",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrquaok2ebsq4pemnl/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrquaok2ebsq4pemnl/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1985-topps/mark-mcgwire-401",
    "title": "Mark McGwire #401 Prices [Rookie]",
    "set": "1985 Topps",
@@ -24837,11 +24949,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrquaok2ebsq4pemnl/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 17.2,
-     "30d": 4.3,
+     "30d": 2.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -24856,7 +24970,7 @@
      "flag": "normal",
      "pct": 5.2,
      "now": 12.52,
-     "base": 12.0,
+     "base": 11.9,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -24875,8 +24989,6 @@
    "sport": "MLB",
    "name": "Ken Griffey Jr. 1989 Upper Deck #1",
    "path": "baseball-cards-1989-upper-deck/ken-griffey-jr-1",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fu6g3bwjeni2m2py/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fu6g3bwjeni2m2py/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1989-upper-deck/ken-griffey-jr-1",
    "title": "Ken Griffey Jr. #1 Prices [Rookie]",
    "set": "1989 Upper Deck",
@@ -25214,15 +25326,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/fu6g3bwjeni2m2py/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -1.9,
+     "1d": 0.0,
      "7d": -9.2,
      "30d": -10.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -0.0,
+     "1d": 0.0,
      "7d": -0.1,
      "30d": -0.6,
      "30d_src": "daily snapshots"
@@ -25252,8 +25366,6 @@
    "sport": "MLB",
    "name": "Derek Jeter 1993 SP Foil #279",
    "path": "baseball-cards-1993-sp/derek-jeter-foil-279",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/eufql2gqijx3me5o/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/eufql2gqijx3me5o/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-1993-sp/derek-jeter-foil-279",
    "title": "Derek Jeter [Foil] #279 Prices [Rookie]",
    "set": "1993 SP",
@@ -25591,11 +25703,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/eufql2gqijx3me5o/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -6.9,
+     "30d": -6.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -25629,8 +25743,6 @@
    "sport": "MLB",
    "name": "Mike Trout 2011 Topps Update #US175",
    "path": "baseball-cards-2011-topps-update/mike-trout-us175",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr5ojn6uqqydomtonq/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr5ojn6uqqydomtonq/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2011-topps-update/mike-trout-us175",
    "title": "Mike Trout #US175 Prices [Rookie]",
    "set": "2011 Topps Update",
@@ -25968,11 +26080,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr5ojn6uqqydomtonq/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -2.3,
-     "30d": -5.9,
+     "30d": -12.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -25993,11 +26107,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -4.3,
+     "pct": -4.0,
      "now": 820.0,
-     "base": 857.22,
+     "base": 854.44,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 85.72
+     "floor": 85.44
     }
    }
   },
@@ -26006,8 +26120,6 @@
    "sport": "MLB",
    "name": "Aaron Judge 2017 Topps Update Rookie Debut #US99",
    "path": "baseball-cards-2017-topps-update/aaron-judge-rookie-debut-us99",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrw4bzi2dkxk2wnlrz/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrw4bzi2dkxk2wnlrz/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps-update/aaron-judge-rookie-debut-us99",
    "title": "Aaron Judge [Rookie Debut] #US99 Prices [Rookie]",
    "set": "2017 Topps Update",
@@ -26345,6 +26457,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrw4bzi2dkxk2wnlrz/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -26383,8 +26497,6 @@
    "sport": "MLB",
    "name": "Shohei Ohtani 2018 Topps Update #US1",
    "path": "baseball-cards-2018-topps-update/shohei-ohtani-us1",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/hwh3axscpzefjvhr/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/hwh3axscpzefjvhr/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/shohei-ohtani-us1",
    "title": "Shohei Ohtani #US1 Prices [Rookie]",
    "set": "2018 Topps Update",
@@ -26722,15 +26834,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/hwh3axscpzefjvhr/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 1.7,
+     "1d": 0.0,
      "7d": -0.5,
      "30d": 2.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 3.2,
+     "1d": 0.0,
      "7d": 3.1,
      "30d": -3.6,
      "30d_src": "daily snapshots"
@@ -26749,9 +26863,9 @@
      "flag": "normal",
      "pct": 0.9,
      "now": 367.62,
-     "base": 397.87,
+     "base": 397.14,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 39.79
+     "floor": 39.71
     }
    }
   },
@@ -26760,8 +26874,6 @@
    "sport": "MLB",
    "name": "Shohei Ohtani 2018 Topps Chrome Update #HMT1",
    "path": "baseball-cards-2018-topps-chrome-update/shohei-ohtani-hmt1",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ov7womdkogyhj7m7/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ov7womdkogyhj7m7/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-chrome-update/shohei-ohtani-hmt1",
    "title": "Shohei Ohtani #HMT1 Prices [Rookie]",
    "set": "2018 Topps Chrome Update",
@@ -27099,9 +27211,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ov7womdkogyhj7m7/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 0.4,
+     "1d": 0.0,
      "7d": 8.9,
      "30d": -6.1,
      "30d_src": "daily snapshots"
@@ -27118,17 +27232,17 @@
      "flag": "normal",
      "pct": 8.6,
      "now": 201.01,
-     "base": 205.0,
+     "base": 202.88,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 20.5
+     "floor": 20.29
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.4,
+     "pct": -4.8,
      "now": 600.0,
-     "base": 641.0,
+     "base": 630.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 64.1
+     "floor": 63.05
     }
    }
   },
@@ -27137,8 +27251,6 @@
    "sport": "MLB",
    "name": "Ronald Acuna Jr. 2018 Topps Update #US250",
    "path": "baseball-cards-2018-topps-update/ronald-acuna-jr-us250",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corroxmr7lcudms4m7pp/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corroxmr7lcudms4m7pp/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/ronald-acuna-jr-us250",
    "title": "Ronald Acuna Jr. #US250 Prices [Rookie]",
    "set": "2018 Topps Update",
@@ -27476,17 +27588,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corroxmr7lcudms4m7pp/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -3.5,
-     "30d": -22.5,
+     "30d": -25.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 6.7,
-     "30d": 14.1,
+     "30d": 11.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -27495,7 +27609,7 @@
      "flag": "normal",
      "pct": 8.0,
      "now": 4.17,
-     "base": 5.0,
+     "base": 4.92,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -27514,8 +27628,6 @@
    "sport": "MLB",
    "name": "Pete Alonso 2019 Topps Update #US47",
    "path": "baseball-cards-2019-topps-update/pete-alonso-us47",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr3xbcvwjqzrh7ma3m/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr3xbcvwjqzrh7ma3m/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2019-topps-update/pete-alonso-us47",
    "title": "Pete Alonso #US47 Prices",
    "set": "2019 Topps Update",
@@ -27853,6 +27965,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr3xbcvwjqzrh7ma3m/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -27888,8 +28002,6 @@
    "sport": "MLB",
    "name": "Julio Rodriguez 2022 Topps Update #US44",
    "path": "baseball-cards-2022-topps-update/julio-rodriguez-us44",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrchbrrsjk4irtmuka/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrchbrrsjk4irtmuka/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2022-topps-update/julio-rodriguez-us44",
    "title": "Julio Rodriguez #US44 Prices [Rookie]",
    "set": "2022 Topps Update",
@@ -28227,6 +28339,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrchbrrsjk4irtmuka/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -28262,8 +28376,6 @@
    "sport": "MLB",
    "name": "Paul Skenes 2024 Topps Update #US100",
    "path": "baseball-cards-2024-topps-update/paul-skenes-us100",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/yc6h3q3ucf2gvhn6/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/yc6h3q3ucf2gvhn6/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-update/paul-skenes-us100",
    "title": "Paul Skenes #US100 Prices [Rookie]",
    "set": "2024 Topps Update",
@@ -28601,6 +28713,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/yc6h3q3ucf2gvhn6/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -28619,11 +28733,11 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 2.0,
-     "base": 2.815
+     "base": 2.63
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.0,
+     "pct": 5.9,
      "now": 90.0,
      "base": 90.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -28636,8 +28750,6 @@
    "name": "Lugia #9 (Neo Genesis)",
    "path": "pokemon-neo-genesis/lugia-9",
    "tcgdex": "neo1-9",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/8f5089e3fdf8cbc1847df3bbc8d1a3ba1a3ac227a21c149e97cd0f642e252f34/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/8f5089e3fdf8cbc1847df3bbc8d1a3ba1a3ac227a21c149e97cd0f642e252f34/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-neo-genesis/lugia-9",
    "title": "Lugia #9 Prices",
    "set": "Pokemon Neo Genesis",
@@ -28975,11 +29087,24 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.396Z",
+    "avg": 315.32,
+    "trend": 336.38,
+    "avg7": 411.63,
+    "avg30": 320.6,
+    "low": 45,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 28.4
+   },
+   "img": "https://assets.tcgdex.net/en/neo/neo1/9/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/neo/neo1/9/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 27.4,
-     "30d": 29.4,
+     "30d": 12.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -29013,8 +29138,6 @@
    "name": "Charizard VMAX #SV107 (Shining Fates)",
    "path": "pokemon-shining-fates/charizard-vmax-sv107",
    "tcgdex": "swsh4.5sv-SV107",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/88e180870f682b6b3689617d8171200cb35af8f183a8bf68507f34c1c3d0862a/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/88e180870f682b6b3689617d8171200cb35af8f183a8bf68507f34c1c3d0862a/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-shining-fates/charizard-vmax-sv107",
    "title": "Charizard VMAX #SV107 Prices",
    "set": "Pokemon Shining Fates",
@@ -29352,6 +29475,18 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 129.52,
+    "trend": 121.64,
+    "avg7": 133.92,
+    "avg30": 144.67,
+    "low": 60,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -7.4
+   },
+   "img": "https://storage.googleapis.com/images.pricecharting.com/88e180870f682b6b3689617d8171200cb35af8f183a8bf68507f34c1c3d0862a/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -29371,7 +29506,7 @@
      "flag": "normal",
      "pct": -2.5,
      "now": 97.49,
-     "base": 100.02,
+     "base": 100.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 10.0
     },
@@ -29379,9 +29514,9 @@
      "flag": "normal",
      "pct": 3.2,
      "now": 234.61,
-     "base": 227.35,
+     "base": 227.37,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 22.73
+     "floor": 22.74
     }
    }
   },
@@ -29390,8 +29525,6 @@
    "name": "Team Rocket's Mewtwo ex #231 (Destined Rivals)",
    "path": "pokemon-destined-rivals/team-rocket's-mewtwo-ex-231",
    "tcgdex": "sv10-231",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrdxpvbeab6acgb5l4/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrdxpvbeab6acgb5l4/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-mewtwo-ex-231",
    "title": "Team Rocket's Mewtwo ex #231 Prices",
    "set": "Pokemon Destined Rivals",
@@ -29729,28 +29862,41 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 451.13,
+    "trend": 435.23,
+    "avg7": 444.22,
+    "avg30": 448.85,
+    "low": 300,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -1.0
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv10/231/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv10/231/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -1.0,
-     "30d": 4.5,
+     "30d": 3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 2.7,
-     "30d": 12.2,
+     "30d": 5.6,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -1.0,
+     "pct": -2.3,
      "now": 309.99,
-     "base": 310.0,
+     "base": 310.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 31.0
+     "floor": 31.05
     },
     "PSA 10": {
      "flag": "normal",
@@ -29767,8 +29913,6 @@
    "name": "Mega Charizard X ex #125 (Phantasmal Flames)",
    "path": "pokemon-phantasmal-flames/mega-charizard-x-ex-125",
    "tcgdex": "me02-125",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fsbqea5aod5mejp5/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fsbqea5aod5mejp5/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-125",
    "title": "Mega Charizard X ex #125 Prices",
    "set": "Pokemon Phantasmal Flames",
@@ -30102,17 +30246,30 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.396Z",
+    "avg": 531.15,
+    "trend": 525.07,
+    "avg7": 549.85,
+    "avg30": 518.02,
+    "low": 299.99,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 6.1
+   },
+   "img": "https://assets.tcgdex.net/en/me/me02/125/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/me/me02/125/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -1.7,
-     "30d": -3.6,
+     "30d": 3.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.3,
-     "30d": 6.4,
+     "30d": 7.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -30140,8 +30297,6 @@
    "name": "Mega Charizard X ex #130 (Phantasmal Flames)",
    "path": "pokemon-phantasmal-flames/mega-charizard-x-ex-130",
    "tcgdex": "me02-130",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ddhdbtifd3a7uzh3/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ddhdbtifd3a7uzh3/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-phantasmal-flames/mega-charizard-x-ex-130",
    "title": "Mega Charizard X ex #130 Prices",
    "set": "Pokemon Phantasmal Flames",
@@ -30475,6 +30630,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.402Z",
+    "avg": 416.79,
+    "trend": 233.61,
+    "avg7": 209.86,
+    "avg30": 400.52,
+    "low": 150,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -47.6
+   },
+   "img": "https://assets.tcgdex.net/en/me/me02/130/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/me/me02/130/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -30500,11 +30668,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.1,
+     "pct": -1.0,
      "now": 1979.66,
-     "base": 1978.42,
+     "base": 1989.21,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 197.84
+     "floor": 198.92
     }
    }
   },
@@ -30514,8 +30682,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-lob-118",
    "ygo_id": 83764718,
    "ygo_set": "LOB-118",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/78fcdf00b8046fa1b2181041709d32d8b6e5cd14f074c6d3a2a2228ebe64f168/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/78fcdf00b8046fa1b2181041709d32d8b6e5cd14f074c6d3a2a2228ebe64f168/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-lob-118",
    "title": "Monster Reborn LOB-118 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -30853,6 +31019,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-118",
     "set_price": 27.29,
@@ -30864,6 +31031,8 @@
      "coolstuffinc": 0.79
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/83764718.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/83764718.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -30881,7 +31050,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 1.4,
+     "pct": 10.4,
      "now": 14.95,
      "base": 14.75,
      "basis": "median of our snapshots 8-37 days old",
@@ -30903,8 +31072,6 @@
    "path": "yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-lob-119",
    "ygo_id": 55144522,
    "ygo_set": "LOB-119",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/e63b0699b953909717ea59f2e1fade2aa588bbff37a111057d74d53813bebe5f/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/e63b0699b953909717ea59f2e1fade2aa588bbff37a111057d74d53813bebe5f/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-lob-119",
    "title": "Pot of Greed LOB-119 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -31242,28 +31409,31 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LOB-119",
     "set_price": 4.2,
     "all_printings_low": {
      "cardmarket": 0.15,
-     "tcgplayer": 4.5,
+     "tcgplayer": 4.57,
      "ebay": 4.95,
      "amazon": 6.18,
      "coolstuffinc": 3.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/55144522.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/55144522.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 15.5,
-     "30d": 16.2,
+     "30d": 21.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.1,
-     "30d": 0.7,
+     "30d": 0.6,
      "30d_src": "daily snapshots"
     }
    },
@@ -31292,8 +31462,6 @@
    "path": "yugioh-ghosts-from-the-past/dark-magician-gftp-en128",
    "ygo_id": 36996508,
    "ygo_set": "GFTP-EN128",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/a1819dc7bad18f3a6d5d670b265682b72be363b9bbb03fdf86e8d22f03599249/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/a1819dc7bad18f3a6d5d670b265682b72be363b9bbb03fdf86e8d22f03599249/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-ghosts-from-the-past/dark-magician-gftp-en128",
    "title": "Dark Magician GFTP-EN128 Prices",
    "set": "YuGiOh Ghosts From the Past",
@@ -31631,6 +31799,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "GFTP-EN128",
     "set_price": 742.0,
@@ -31642,6 +31811,8 @@
      "coolstuffinc": 0.39
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/36996508.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/36996508.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -31681,8 +31852,6 @@
    "path": "yugioh-the-duelist-genesis/stardust-dragon-ghost-rare-tdgs-en040",
    "ygo_id": 44508094,
    "ygo_set": "TDGS-EN040",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/927a1adba67562b9aa5f6c9b60a5e7ec15a0c37b2c8e8fc9c3dfc4e02ee73fab/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/927a1adba67562b9aa5f6c9b60a5e7ec15a0c37b2c8e8fc9c3dfc4e02ee73fab/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-the-duelist-genesis/stardust-dragon-ghost-rare-tdgs-en040",
    "title": "Stardust Dragon [Ghost Rare] TDGS-EN040 Prices",
    "set": "YuGiOh The Duelist Genesis",
@@ -32020,22 +32189,25 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "TDGS-EN040",
     "set_price": 31.54,
     "all_printings_low": {
      "cardmarket": 0.85,
-     "tcgplayer": 0.63,
+     "tcgplayer": 0.62,
      "ebay": 355.0,
      "amazon": 2.49,
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 6.5,
-     "30d": 0.2,
+     "30d": -2.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -32056,11 +32228,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.9,
+     "pct": -3.2,
      "now": 11022.43,
-     "base": 11711.22,
+     "base": 11381.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 1171.12
+     "floor": 1138.2
     }
    }
   },
@@ -32070,8 +32242,6 @@
    "path": "yugioh-legendary-duelists-rage-of-ra/the-winged-dragon-of-ra-ghost-rare-led7-en000",
    "ygo_id": 10000011,
    "ygo_set": "LED7-EN000",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/806f12ec034e2a271550082969dd3e39df41655a8cab6aeaa2bb463c7f922fb1/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/806f12ec034e2a271550082969dd3e39df41655a8cab6aeaa2bb463c7f922fb1/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legendary-duelists-rage-of-ra/the-winged-dragon-of-ra-ghost-rare-led7-en000",
    "title": "The Winged Dragon Of Ra [Ghost Rare] LED7-EN000 Prices",
    "set": "YuGiOh Legendary Duelists: Rage of Ra",
@@ -32355,17 +32525,20 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "LED7-EN000",
     "set_price": 37.57,
     "all_printings_low": {
-     "cardmarket": 0.49,
-     "tcgplayer": 0.81,
+     "cardmarket": 0.45,
+     "tcgplayer": 0.8,
      "ebay": 1.33,
      "amazon": 3.59,
      "coolstuffinc": 1.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/10000011.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/10000011.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -32400,8 +32573,6 @@
    "path": "yugioh-maximum-crisis/ash-blossom-&-joyous-spring-macr-en036",
    "ygo_id": 14558128,
    "ygo_set": "MACR-EN036",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fd5bf9e1a20f08688774b9cf14743e39e432bec6832a8f4747df1f33d71a062d/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fd5bf9e1a20f08688774b9cf14743e39e432bec6832a8f4747df1f33d71a062d/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-maximum-crisis/ash-blossom-&-joyous-spring-macr-en036",
    "title": "Ash Blossom & Joyous Spring MACR-EN036 Prices",
    "set": "YuGiOh Maximum Crisis",
@@ -32739,17 +32910,20 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "MACR-EN036",
     "set_price": 98.04,
     "all_printings_low": {
-     "cardmarket": 0.39,
-     "tcgplayer": 0.46,
+     "cardmarket": 0.44,
+     "tcgplayer": 0.45,
      "ebay": 11.95,
      "amazon": 28.99,
      "coolstuffinc": 4.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/14558128.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/14558128.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -32789,8 +32963,6 @@
    "path": "yugioh-dimension-force/ghost-belle-&-haunted-mansion-1st-edition-difo-en100",
    "ygo_id": 73642296,
    "ygo_set": "DIFO-EN100",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/246cc9f726adf242182c1ddeb675ee3851d643934e231ccf5e50a138170933e0/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/246cc9f726adf242182c1ddeb675ee3851d643934e231ccf5e50a138170933e0/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-dimension-force/ghost-belle-&-haunted-mansion-1st-edition-difo-en100",
    "title": "Ghost Belle & Haunted Mansion [1st Edition] DIFO-EN100 Prices",
    "set": "YuGiOh Dimension Force",
@@ -33128,17 +33300,20 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "DIFO-EN100",
     "set_price": 478.09,
     "all_printings_low": {
      "cardmarket": 0.1,
-     "tcgplayer": 0.54,
+     "tcgplayer": 0.52,
      "ebay": 2.9,
      "amazon": 5.9,
      "coolstuffinc": 1.49
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/73642296.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/73642296.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -33158,17 +33333,17 @@
      "flag": "normal",
      "pct": 5.5,
      "now": 73.06,
-     "base": 75.22,
+     "base": 72.23,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.52
+     "floor": 7.22
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.9,
+     "pct": -0.6,
      "now": 195.14,
-     "base": 196.82,
+     "base": 196.22,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 19.68
+     "floor": 19.62
     }
    }
   },
@@ -33178,8 +33353,6 @@
    "path": "yugioh-dawn-of-majesty/stardust-dragon-1st-edition-dama-en100",
    "ygo_id": 44508094,
    "ygo_set": "DAMA-EN100",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/9659b2ea050ab9f4ed7aeb17f6c490729854044b6e5f54c21d4ad1b0095a60c4/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/9659b2ea050ab9f4ed7aeb17f6c490729854044b6e5f54c21d4ad1b0095a60c4/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-dawn-of-majesty/stardust-dragon-1st-edition-dama-en100",
    "title": "Stardust Dragon [1st Edition] DAMA-EN100 Prices",
    "set": "YuGiOh Dawn of Majesty",
@@ -33517,17 +33690,20 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "DAMA-EN100",
     "set_price": 635.43,
     "all_printings_low": {
      "cardmarket": 0.85,
-     "tcgplayer": 0.63,
+     "tcgplayer": 0.62,
      "ebay": 355.0,
      "amazon": 2.49,
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/44508094.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -33545,15 +33721,15 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -0.9,
+     "pct": -0.8,
      "now": 192.9,
-     "base": 194.6,
+     "base": 194.53,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 19.46
+     "floor": 19.45
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.8,
+     "pct": 3.2,
      "now": 577.36,
      "base": 559.61,
      "basis": "median of our snapshots 8-37 days old",
@@ -33567,8 +33743,6 @@
    "path": "yugioh-collectible-tins-2012/maxx-c-ct09-en012",
    "ygo_id": 23434538,
    "ygo_set": "CT09-EN012",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/3966f97fcf82a1d15ae910cbd6771d1c7c1825541cef11bc4facafa1220fbee4/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/3966f97fcf82a1d15ae910cbd6771d1c7c1825541cef11bc4facafa1220fbee4/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-collectible-tins-2012/maxx-c-ct09-en012",
    "title": "Maxx C CT09-EN012 Prices",
    "set": "YuGiOh Collectible Tins 2012",
@@ -33906,6 +34080,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "CT09-EN012",
     "set_price": 27.0,
@@ -33917,6 +34092,8 @@
      "coolstuffinc": 13.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/23434538.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/23434538.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -33934,7 +34111,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -8.8,
+     "pct": -2.0,
      "now": 5.91,
      "base": 6.03,
      "basis": "median of our snapshots 8-37 days old",
@@ -33956,8 +34133,6 @@
    "path": "yugioh-2025-mega-pack-tin/mulcharmy-fuwalos-mp25-en102",
    "ygo_id": 42141493,
    "ygo_set": "MP25-EN102",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/dv5qok2oc6romgtn/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/dv5qok2oc6romgtn/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-2025-mega-pack-tin/mulcharmy-fuwalos-mp25-en102",
    "title": "Mulcharmy Fuwalos MP25-EN102 Prices",
    "set": "YuGiOh 2025 Mega Pack Tin",
@@ -34295,24 +34470,27 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "MP25-EN102",
     "set_price": null,
     "all_printings_low": {
-     "cardmarket": 7.11,
-     "tcgplayer": 11.54
+     "cardmarket": 7.19,
+     "tcgplayer": 11.47
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/42141493.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/42141493.jpg",
    "change": {
     "Ungraded": {
-     "1d": -2.2,
-     "7d": -10.1,
+     "1d": 0.0,
+     "7d": -3.6,
      "30d": 1.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -1.3,
-     "7d": -6.6,
+     "1d": 0.0,
+     "7d": -6.8,
      "30d": 2.5,
      "30d_src": "daily snapshots"
     }
@@ -34328,11 +34506,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.8,
+     "pct": 0.5,
      "now": 158.87,
-     "base": 156.11,
+     "base": 158.03,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 15.61
+     "floor": 15.8
     }
    }
   },
@@ -34341,8 +34519,6 @@
    "sport": "NFL",
    "name": "Patrick Mahomes II 2017 Panini Donruss Optic #177",
    "path": "football-cards-2017-panini-donruss-optic/patrick-mahomes-ii-177",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr2rxaksjnstj4pjit/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr2rxaksjnstj4pjit/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2017-panini-donruss-optic/patrick-mahomes-ii-177",
    "title": "Patrick Mahomes II #177 Prices [Rookie]",
    "set": "2017 Panini Donruss Optic",
@@ -34680,17 +34856,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr2rxaksjnstj4pjit/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -6.8,
-     "30d": -12.9,
+     "30d": -9.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": -1.8,
-     "30d": -3.5,
+     "30d": -3.8,
      "30d_src": "daily snapshots"
     }
    },
@@ -34718,8 +34896,6 @@
    "sport": "NFL",
    "name": "Tom Brady 2000 Bowman Chrome #236",
    "path": "football-cards-2000-bowman-chrome/tom-brady-236",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/renec7wfkgqe3cib/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/renec7wfkgqe3cib/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2000-bowman-chrome/tom-brady-236",
    "title": "Tom Brady #236 Prices [Rookie]",
    "set": "2000 Bowman Chrome",
@@ -35057,6 +35233,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/renec7wfkgqe3cib/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -35095,8 +35273,6 @@
    "sport": "NFL",
    "name": "Jalen Hurts 2020 Panini Prizm #343",
    "path": "football-cards-2020-panini-prizm/jalen-hurts-343",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/zekz6oluizop55jt/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/zekz6oluizop55jt/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2020-panini-prizm/jalen-hurts-343",
    "title": "Jalen Hurts #343 Prices [Rookie]",
    "set": "2020 Panini Prizm",
@@ -35434,6 +35610,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/zekz6oluizop55jt/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -35451,15 +35629,15 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.9,
+     "pct": -7.7,
      "now": 2.99,
-     "base": 3.25,
+     "base": 3.24,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.5,
+     "pct": 6.0,
      "now": 49.0,
      "base": 49.25,
      "basis": "median of our snapshots 8-37 days old",
@@ -35472,8 +35650,6 @@
    "sport": "NFL",
    "name": "Cam Ward 2025 Panini Prizm #352",
    "path": "football-cards-2025-panini-prizm/cam-ward-352",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/3nrdmwxtad5zuzu6/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/3nrdmwxtad5zuzu6/1600.jpg",
    "url": "https://www.sportscardspro.com/game/football-cards-2025-panini-prizm/cam-ward-352",
    "title": "Cam Ward #352 Prices [Rookie]",
    "set": "2025 Panini Prizm",
@@ -35767,9 +35943,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/3nrdmwxtad5zuzu6/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 11.9,
+     "1d": 0.0,
      "7d": 17.8,
      "30d": 44.4,
      "30d_src": "daily snapshots"
@@ -35785,7 +35963,7 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 1.6,
-     "base": 1.415
+     "base": 1.42
     },
     "PSA 10": {
      "flag": "normal",
@@ -35802,8 +35980,6 @@
    "sport": "NBA",
    "name": "LeBron James 2003 Topps #221",
    "path": "basketball-cards-2003-topps/lebron-james-221",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrave7qgyhvjx5dkoo/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrave7qgyhvjx5dkoo/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2003-topps/lebron-james-221",
    "title": "LeBron James #221 Prices [Rookie]",
    "set": "2003 Topps",
@@ -36141,6 +36317,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrave7qgyhvjx5dkoo/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -36158,19 +36336,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.6,
+     "pct": 0.4,
      "now": 596.13,
-     "base": 605.27,
+     "base": 604.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 60.53
+     "floor": 60.48
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -17.5,
+     "pct": -15.2,
      "now": 4631.45,
-     "base": 5612.0,
+     "base": 5464.72,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 561.2
+     "floor": 546.47
     }
    }
   },
@@ -36179,8 +36357,6 @@
    "sport": "NBA",
    "name": "Stephen Curry 2009 Topps Chrome #101",
    "path": "basketball-cards-2009-topps-chrome/stephen-curry-101",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/2tw47cuouxpeyuha/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/2tw47cuouxpeyuha/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2009-topps-chrome/stephen-curry-101",
    "title": "Stephen Curry #101 Prices [Rookie]",
    "set": "2009 Topps Chrome",
@@ -36518,6 +36694,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/2tw47cuouxpeyuha/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -36543,11 +36721,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.0,
+     "pct": 0.5,
      "now": 60675.0,
-     "base": 60050.05,
+     "base": 60387.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6005.01
+     "floor": 6038.75
     }
    }
   },
@@ -36556,8 +36734,6 @@
    "sport": "NBA",
    "name": "Nikola Jokic 2015 Panini Prizm #335",
    "path": "basketball-cards-2015-panini-prizm/nikola-jokic-335",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/rs5w6zox6drpvftd/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/rs5w6zox6drpvftd/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2015-panini-prizm/nikola-jokic-335",
    "title": "Nikola Jokic #335 Prices [Rookie]",
    "set": "2015 Panini Prizm",
@@ -36895,6 +37071,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/rs5w6zox6drpvftd/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -36920,11 +37098,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -2.9,
+     "pct": -2.7,
      "now": 881.5,
-     "base": 907.99,
+     "base": 905.97,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 90.8
+     "floor": 90.6
     }
    }
   },
@@ -36933,8 +37111,6 @@
    "sport": "NBA",
    "name": "LaMelo Ball 2020 Panini Prizm #278",
    "path": "basketball-cards-2020-panini-prizm/lamelo-ball-278",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corruz4ijun3afvnebz6/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corruz4ijun3afvnebz6/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2020-panini-prizm/lamelo-ball-278",
    "title": "LaMelo Ball #278 Prices [Rookie]",
    "set": "2020 Panini Prizm",
@@ -37272,17 +37448,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corruz4ijun3afvnebz6/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 19.6,
-     "30d": 49.5,
+     "30d": 32.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -7.7,
+     "30d": -11.1,
      "30d_src": "daily snapshots"
     }
    },
@@ -37307,8 +37485,6 @@
    "sport": "NBA",
    "name": "Cooper Flagg 2025 Topps Chrome #251",
    "path": "basketball-cards-2025-topps-chrome/cooper-flagg-251",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ffaoqaqof2r5gxiu/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ffaoqaqof2r5gxiu/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2025-topps-chrome/cooper-flagg-251",
    "title": "Cooper Flagg #251 Prices [Rookie]",
    "set": "2025 Topps Chrome",
@@ -37638,17 +37814,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ffaoqaqof2r5gxiu/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 44.6,
-     "7d": 56.3,
-     "30d": 63.8,
+     "1d": 0.0,
+     "7d": 31.2,
+     "30d": 50.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 0.5,
-     "7d": 12.7,
-     "30d": 13.3,
+     "1d": 0.0,
+     "7d": 1.2,
+     "30d": 5.5,
      "30d_src": "daily snapshots"
     }
    },
@@ -37664,11 +37842,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 7.3,
+     "pct": 9.7,
      "now": 288.5,
-     "base": 268.76,
+     "base": 263.04,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 26.88
+     "floor": 26.3
     }
    }
   },
@@ -37677,8 +37855,6 @@
    "sport": "NBA",
    "name": "Larry Bird / Julius Erving / Magic Johnson 1980 Topps #34/139/174 (panel) Bird / Erving / Magic panel",
    "path": "basketball-cards-1980-topps/larry-bird-julius-erving-magic-johnson-34-139-174",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrlv6da3exoykrpbrj/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrlv6da3exoykrpbrj/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-1980-topps/larry-bird-julius-erving-magic-johnson-34-139-174",
    "title": "Larry Bird / Julius Erving / Magic Johnson #34 / 139 / 174 Prices [Rookie]",
    "set": "1980 Topps",
@@ -38016,15 +38192,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrlv6da3exoykrpbrj/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 10.9,
+     "1d": 0.0,
      "7d": -5.2,
      "30d": -18.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -4.2,
+     "1d": 0.0,
      "7d": 1.0,
      "30d": -9.1,
      "30d_src": "daily snapshots"
@@ -38033,19 +38211,19 @@
    "signal": {
     "Ungraded": {
      "flag": "DROP_WATCH",
-     "pct": -29.5,
+     "pct": -28.4,
      "now": 447.48,
-     "base": 634.45,
+     "base": 624.73,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 63.45
+     "floor": 62.47
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 5.5,
      "now": 74246.36,
-     "base": 79036.16,
+     "base": 78644.52,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7903.62
+     "floor": 7864.45
     }
    }
   },
@@ -38054,8 +38232,6 @@
    "sport": "MLB",
    "name": "Mike Trout 2009 Bowman Chrome Draft Picks & Prospects #BDPP89 Autograph",
    "path": "baseball-cards-2009-bowman-chrome-draft-picks-&-prospects/mike-trout-autograph-bdpp89",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr2knww3s5wz6rz4h7/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr2knww3s5wz6rz4h7/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2009-bowman-chrome-draft-picks-&-prospects/mike-trout-autograph-bdpp89",
    "title": "Mike Trout [Autograph] #BDPP89 Prices",
    "set": "2009 Bowman Chrome Draft Picks & Prospects",
@@ -38368,6 +38544,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr2knww3s5wz6rz4h7/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -38406,8 +38584,6 @@
    "sport": "MLB",
    "name": "Shohei Ohtani 2018 Topps Chrome #150",
    "path": "baseball-cards-2018-topps-chrome/shohei-ohtani-150",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corronnlewzpqfsuxueg/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corronnlewzpqfsuxueg/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-chrome/shohei-ohtani-150",
    "title": "Shohei Ohtani #150 Prices [Rookie]",
    "set": "2018 Topps Chrome",
@@ -38745,6 +38921,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corronnlewzpqfsuxueg/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -38753,7 +38931,7 @@
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 1.2,
+     "1d": 0.0,
      "7d": -0.7,
      "30d": -2.2,
      "30d_src": "daily snapshots"
@@ -38770,11 +38948,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.4,
+     "pct": -2.6,
      "now": 850.12,
-     "base": 879.78,
+     "base": 872.89,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 87.98
+     "floor": 87.29
     }
    }
   },
@@ -38783,8 +38961,6 @@
    "sport": "MLB",
    "name": "Juan Soto 2018 Topps Update #US300",
    "path": "baseball-cards-2018-topps-update/juan-soto-us300",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/d4krifratupec7rf/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/d4krifratupec7rf/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-topps-update/juan-soto-us300",
    "title": "Juan Soto #US300 Prices [Rookie]",
    "set": "2018 Topps Update",
@@ -39122,6 +39298,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/d4krifratupec7rf/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -39160,8 +39338,6 @@
    "sport": "MLB",
    "name": "Aaron Judge 2017 Topps #287",
    "path": "baseball-cards-2017-topps/aaron-judge-287",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrq7vrk5gmnkbextga/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrq7vrk5gmnkbextga/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2017-topps/aaron-judge-287",
    "title": "Aaron Judge #287 Prices [Rookie]",
    "set": "2017 Topps",
@@ -39499,6 +39675,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrq7vrk5gmnkbextga/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -39516,19 +39694,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.4,
+     "pct": -3.9,
      "now": 28.08,
-     "base": 29.11,
+     "base": 29.22,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.2,
+     "pct": -3.9,
      "now": 237.88,
-     "base": 246.25,
+     "base": 247.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.62
+     "floor": 24.75
     }
    }
   },
@@ -39537,8 +39715,6 @@
    "sport": "MLB",
    "name": "Vladimir Guerrero Jr. 2019 Topps Chrome #201",
    "path": "baseball-cards-2019-topps-chrome/vladimir-guerrero-jr-201",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxupaezm6mojoeqdv/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrxupaezm6mojoeqdv/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2019-topps-chrome/vladimir-guerrero-jr-201",
    "title": "Vladimir Guerrero Jr. #201 Prices [Rookie]",
    "set": "2019 Topps Chrome",
@@ -39876,6 +40052,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrxupaezm6mojoeqdv/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -39911,8 +40089,6 @@
    "sport": "MLB",
    "name": "Paul Skenes 2024 Topps Chrome Update #USC88",
    "path": "baseball-cards-2024-topps-chrome-update/paul-skenes-usc88",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/emj3bheblt5v7buj/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/emj3bheblt5v7buj/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome-update/paul-skenes-usc88",
    "title": "Paul Skenes #USC88 Prices [Rookie]",
    "set": "2024 Topps Chrome Update",
@@ -40250,16 +40426,18 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/emj3bheblt5v7buj/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 11.2,
-     "7d": -12.5,
+     "1d": 0.0,
+     "7d": 6.5,
      "30d": 3.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -4.0,
+     "7d": 0.0,
      "30d": -2.1,
      "30d_src": "daily snapshots"
     }
@@ -40288,8 +40466,6 @@
    "sport": "MLB",
    "name": "Jackson Holliday 2024 Topps Chrome Update #USC89",
    "path": "baseball-cards-2024-topps-chrome-update/jackson-holliday-usc89",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrh7sjm4ig3oquiwsd/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrh7sjm4ig3oquiwsd/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2024-topps-chrome-update/jackson-holliday-usc89",
    "title": "Jackson Holliday #USC89 Prices [Rookie]",
    "set": "2024 Topps Chrome Update",
@@ -40595,6 +40771,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrh7sjm4ig3oquiwsd/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -40630,8 +40808,6 @@
    "sport": "MLB",
    "name": "Fernando Tatis Jr. 2018 Bowman Chrome Prospects #BCP-114",
    "path": "baseball-cards-2018-bowman-chrome-prospects/fernando-tatis-jr-bcp-114",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/w7m5bpmbtpeukxto/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/w7m5bpmbtpeukxto/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2018-bowman-chrome-prospects/fernando-tatis-jr-bcp-114",
    "title": "Fernando Tatis Jr. #BCP-114 Prices",
    "set": "2018 Bowman Chrome Prospects",
@@ -40915,6 +41091,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/w7m5bpmbtpeukxto/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -40933,7 +41111,7 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 1.18,
-     "base": 1.59
+     "base": 1.445
     },
     "PSA 10": {
      "flag": "normal",
@@ -40950,8 +41128,6 @@
    "sport": "MLB",
    "name": "Albert Pujols 2001 Bowman Chrome #340 Refractor Autograph",
    "path": "baseball-cards-2001-bowman-chrome/albert-pujols-refractor-autograph-340",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrnj6sh63flezawoqh/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrnj6sh63flezawoqh/1600.jpg",
    "url": "https://www.sportscardspro.com/game/baseball-cards-2001-bowman-chrome/albert-pujols-refractor-autograph-340",
    "title": "Albert Pujols [Refractor Autograph] #340 Prices",
    "set": "2001 Bowman Chrome",
@@ -41289,6 +41465,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrnj6sh63flezawoqh/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -41327,8 +41505,6 @@
    "name": "Mega Zygarde ex #124",
    "path": "pokemon-perfect-order/mega-zygarde-ex-124",
    "tcgdex": "me03-124",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/plnhpzwn5jpycuqx/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/plnhpzwn5jpycuqx/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-perfect-order/mega-zygarde-ex-124",
    "title": "Mega Zygarde ex #124 Prices",
    "set": "Pokemon Perfect Order",
@@ -41574,16 +41750,29 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.408Z",
+    "avg": 84.77,
+    "trend": 77.92,
+    "avg7": 87.75,
+    "avg30": 93.71,
+    "low": 67.99,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -6.4
+   },
+   "img": "https://assets.tcgdex.net/en/me/me03/124/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/me/me03/124/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.0,
+     "7d": 2.4,
      "30d": -3.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 7.6,
+     "7d": 16.1,
      "30d": -15.2,
      "30d_src": "daily snapshots"
     }
@@ -41612,8 +41801,6 @@
    "name": "Venusaur ex #198",
    "path": "pokemon-scarlet-&-violet-151/venusaur-ex-198",
    "tcgdex": "sv03.5-198",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/uubvqrwrpwgbwilf/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/uubvqrwrpwgbwilf/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198",
    "title": "Venusaur ex #198 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -41951,6 +42138,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.412Z",
+    "avg": 103.58,
+    "trend": 106.75,
+    "avg7": 114.24,
+    "avg30": 104.2,
+    "low": 65,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 9.6
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/198/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/198/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -41960,7 +42160,7 @@
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": 1.6,
      "30d": 1.2,
      "30d_src": "daily snapshots"
     }
@@ -41970,9 +42170,9 @@
      "flag": "normal",
      "pct": 0.0,
      "now": 85.0,
-     "base": 85.1,
+     "base": 85.04,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.51
+     "floor": 8.5
     },
     "PSA 10": {
      "flag": "normal",
@@ -41989,8 +42189,6 @@
    "name": "Ivysaur #167",
    "path": "pokemon-scarlet-&-violet-151/ivysaur-167",
    "tcgdex": "sv03.5-167",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/753c41875c6f114fa8eb35a6b6c8de5a771c51ba6f37fe14a1b3701ead444872/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/753c41875c6f114fa8eb35a6b6c8de5a771c51ba6f37fe14a1b3701ead444872/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/ivysaur-167",
    "title": "Ivysaur #167 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -42328,9 +42526,22 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 44,
+    "trend": 48.17,
+    "avg7": 52.38,
+    "avg30": 44.23,
+    "low": 20,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 18.4
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/167/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/167/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 0.8,
+     "1d": 0.0,
      "7d": 1.2,
      "30d": 2.2,
      "30d_src": "daily snapshots"
@@ -42353,11 +42564,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 21.9,
+     "pct": 21.7,
      "now": 277.43,
-     "base": 227.5,
+     "base": 228.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 22.75
+     "floor": 22.8
     }
    }
   },
@@ -42366,8 +42577,6 @@
    "name": "Charmeleon #169",
    "path": "pokemon-scarlet-&-violet-151/charmeleon-169",
    "tcgdex": "sv03.5-169",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/99d29b2c013c04deba12f09dec673c66a1de72f786c76bedc333e9f6200a3c77/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/99d29b2c013c04deba12f09dec673c66a1de72f786c76bedc333e9f6200a3c77/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmeleon-169",
    "title": "Charmeleon #169 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -42705,6 +42914,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.412Z",
+    "avg": 54.18,
+    "trend": 53.18,
+    "avg7": 53.67,
+    "avg30": 54.43,
+    "low": 29.99,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -1.4
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/169/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/169/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -42730,7 +42952,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -1.5,
+     "pct": -1.4,
      "now": 388.0,
      "base": 390.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -42743,8 +42965,6 @@
    "name": "Charmander #168",
    "path": "pokemon-scarlet-&-violet-151/charmander-168",
    "tcgdex": "sv03.5-168",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/qazyxjoymdmuxeq4/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/qazyxjoymdmuxeq4/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/charmander-168",
    "title": "Charmander #168 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -43082,16 +43302,29 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 82.38,
+    "trend": 80.11,
+    "avg7": 78.69,
+    "avg30": 80.07,
+    "low": 55,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -1.7
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/168/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/168/high.webp",
    "change": {
     "Ungraded": {
-     "1d": -2.3,
-     "7d": 0.1,
+     "1d": 0.0,
+     "7d": -2.3,
      "30d": 0.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -8.8,
-     "7d": -10.2,
+     "1d": 0.0,
+     "7d": -8.8,
      "30d": -11.1,
      "30d_src": "daily snapshots"
     }
@@ -43120,8 +43353,6 @@
    "name": "Zapdos ex #192",
    "path": "pokemon-scarlet-&-violet-151/zapdos-ex-192",
    "tcgdex": "sv03.5-192",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/11fc347e1d9edaeb2bf410c055d826bcd5506e8cd1a9369c58e002ae64b68d65/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/11fc347e1d9edaeb2bf410c055d826bcd5506e8cd1a9369c58e002ae64b68d65/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/zapdos-ex-192",
    "title": "Zapdos ex #192 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -43459,6 +43690,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 12.54,
+    "trend": 12.31,
+    "avg7": 12.43,
+    "avg30": 12.65,
+    "low": 7.99,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -1.7
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/192/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/192/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -43476,7 +43720,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.4,
+     "pct": 0.6,
      "now": 10.04,
      "base": 10.16,
      "basis": "median of our snapshots 8-37 days old",
@@ -43497,8 +43741,6 @@
    "name": "Mew ex #205",
    "path": "pokemon-scarlet-&-violet-151/mew-ex-205",
    "tcgdex": "sv03.5-205",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/x3eikmhww6ph7tzt/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/x3eikmhww6ph7tzt/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/mew-ex-205",
    "title": "Mew ex #205 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -43836,10 +44078,23 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.412Z",
+    "avg": 20.62,
+    "trend": 26.48,
+    "avg7": 27,
+    "avg30": 17.98,
+    "low": 12,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 50.2
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/205/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/205/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 1.4,
-     "7d": 0.9,
+     "1d": 0.0,
+     "7d": -0.1,
      "30d": -1.3,
      "30d_src": "daily snapshots"
     },
@@ -43853,9 +44108,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -2.5,
+     "pct": -2.1,
      "now": 21.9,
-     "base": 22.46,
+     "base": 22.37,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -43874,8 +44129,6 @@
    "name": "Caterpie #172",
    "path": "pokemon-scarlet-&-violet-151/caterpie-172",
    "tcgdex": "sv03.5-172",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/5b33e4d579ed6948845761eb4f2042bfb5aaccfbad0030667fb4655a174a15ed/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/5b33e4d579ed6948845761eb4f2042bfb5aaccfbad0030667fb4655a174a15ed/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/caterpie-172",
    "title": "Caterpie #172 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -44213,6 +44466,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 22.94,
+    "trend": 30.51,
+    "avg7": 31.19,
+    "avg30": 23.01,
+    "low": 8,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 35.5
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/172/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/172/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -44230,9 +44496,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 5.0,
+     "pct": -3.1,
      "now": 14.87,
-     "base": 15.36,
+     "base": 15.35,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -44251,8 +44517,6 @@
    "name": "Dragonair #181",
    "path": "pokemon-scarlet-&-violet-151/dragonair-181",
    "tcgdex": "sv03.5-181",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/23bfe9a34d4029d10f6ec44a973e896027880e7846ca8b51454bfcc8b0264569/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/23bfe9a34d4029d10f6ec44a973e896027880e7846ca8b51454bfcc8b0264569/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/dragonair-181",
    "title": "Dragonair #181 Prices",
    "set": "Pokemon Scarlet & Violet 151",
@@ -44590,15 +44854,28 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.403Z",
+    "avg": 43.2,
+    "trend": 45.36,
+    "avg7": 45.43,
+    "avg30": 43.41,
+    "low": 15,
+    "suspect": false,
+    "avg7_vs_avg30_pct": 4.7
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv03.5/181/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/181/high.webp",
    "change": {
     "Ungraded": {
-     "1d": -2.2,
+     "1d": 0.0,
      "7d": 0.1,
      "30d": -3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -1.7,
+     "1d": 0.0,
      "7d": -1.0,
      "30d": -5.5,
      "30d_src": "daily snapshots"
@@ -44615,7 +44892,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.7,
+     "pct": -3.9,
      "now": 191.16,
      "base": 199.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -44628,8 +44905,6 @@
    "name": "Team Rocket's Meowth #203",
    "path": "pokemon-destined-rivals/team-rocket's-meowth-203",
    "tcgdex": "sv10-203",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/xtdnakbeqzhacii2/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/xtdnakbeqzhacii2/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-meowth-203",
    "title": "Team Rocket's Meowth #203 Prices",
    "set": "Pokemon Destined Rivals",
@@ -44967,16 +45242,29 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.403Z",
+    "avg": 16.67,
+    "trend": 17.84,
+    "avg7": 16.3,
+    "avg30": 17.1,
+    "low": 6.93,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -4.7
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv10/203/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv10/203/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 8.7,
-     "7d": 6.2,
+     "1d": 0.0,
+     "7d": 7.0,
      "30d": 2.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": 2.1,
-     "7d": 9.8,
+     "1d": 0.0,
+     "7d": 22.1,
      "30d": -4.5,
      "30d_src": "daily snapshots"
     }
@@ -44994,9 +45282,9 @@
      "flag": "normal",
      "pct": 19.6,
      "now": 177.73,
-     "base": 186.11,
+     "base": 185.8,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 18.61
+     "floor": 18.58
     }
    }
   },
@@ -45005,8 +45293,6 @@
    "name": "Team Rocket's Houndoom #191",
    "path": "pokemon-destined-rivals/team-rocket's-houndoom-191",
    "tcgdex": "sv10-191",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/yzmtb2xykc42nxh5/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/yzmtb2xykc42nxh5/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-destined-rivals/team-rocket%27s-houndoom-191",
    "title": "Team Rocket's Houndoom #191 Prices",
    "set": "Pokemon Destined Rivals",
@@ -45344,16 +45630,29 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "tcgdex_cardmarket": {
+    "updated": "2026-12-29T14:33:53.411Z",
+    "avg": 10.73,
+    "trend": 9.04,
+    "avg7": 9.99,
+    "avg30": 11.03,
+    "low": 4.37,
+    "suspect": false,
+    "avg7_vs_avg30_pct": -9.4
+   },
+   "img": "https://assets.tcgdex.net/en/sv/sv10/191/low.webp",
+   "img_lg": "https://assets.tcgdex.net/en/sv/sv10/191/high.webp",
    "change": {
     "Ungraded": {
-     "1d": 6.8,
-     "7d": 2.3,
+     "1d": 0.0,
+     "7d": 8.5,
      "30d": 4.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -2.3,
-     "7d": -3.3,
+     "1d": 0.0,
+     "7d": -2.3,
      "30d": -14.0,
      "30d_src": "daily snapshots"
     }
@@ -45369,11 +45668,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.1,
+     "pct": -5.7,
      "now": 137.25,
-     "base": 146.2,
+     "base": 145.6,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 14.62
+     "floor": 14.56
     }
    }
   },
@@ -45381,8 +45680,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon SKE-001 (Unlimited)",
    "path": "yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-ske-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/9ede9d7b432e9759f766d002efcd625eb0577a79207cf7778612fc71a539d9cc/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/9ede9d7b432e9759f766d002efcd625eb0577a79207cf7778612fc71a539d9cc/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-ske-001",
    "title": "Blue-Eyes White Dragon SKE-001 Prices",
    "set": "YuGiOh Starter Deck: Kaiba Evolution",
@@ -45720,6 +46017,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/9ede9d7b432e9759f766d002efcd625eb0577a79207cf7778612fc71a539d9cc/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -45757,8 +46056,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon LDS2-EN001",
    "path": "yugioh-legendary-duelists-season-2/blue-eyes-white-dragon-lds2-en001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/f1e2cf3064134a7986c34003324dec0e879a29941ad9bafbbc2ff7bac809edfc/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/f1e2cf3064134a7986c34003324dec0e879a29941ad9bafbbc2ff7bac809edfc/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legendary-duelists-season-2/blue-eyes-white-dragon-lds2-en001",
    "title": "Blue-Eyes White Dragon LDS2-EN001 Prices",
    "set": "YuGiOh Legendary Duelists: Season 2",
@@ -46096,6 +46393,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/f1e2cf3064134a7986c34003324dec0e879a29941ad9bafbbc2ff7bac809edfc/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -46135,8 +46434,6 @@
    "path": "yugioh-starter-deck-pegasus/blue-eyes-toon-dragon-sdp-020",
    "ygo_id": 53183600,
    "ygo_set": "SDP-020",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/bb5ce193b784fe9454c5d4011b8e035d1b4f8aeab1818888aea570fa52d71626/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/bb5ce193b784fe9454c5d4011b8e035d1b4f8aeab1818888aea570fa52d71626/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-pegasus/blue-eyes-toon-dragon-sdp-020",
    "title": "Blue-Eyes Toon Dragon SDP-020 Prices",
    "set": "YuGiOh Starter Deck: Pegasus",
@@ -46474,17 +46771,20 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "SDP-020",
     "set_price": 5.27,
     "all_printings_low": {
-     "cardmarket": 0.32,
-     "tcgplayer": 3.49,
+     "cardmarket": 0.42,
+     "tcgplayer": 3.44,
      "ebay": 14.95,
      "amazon": 4.98,
      "coolstuffinc": 1.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/53183600.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/53183600.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -46521,8 +46821,6 @@
    "path": "yugioh-starter-deck-joey/red-eyes-black-dragon-sdj-001",
    "ygo_id": 74677422,
    "ygo_set": "SDJ-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/b72f8a6df0e03837c9302dd85a7d6fa9cf6246ec3e64961d1a1a69054df3096f/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/b72f8a6df0e03837c9302dd85a7d6fa9cf6246ec3e64961d1a1a69054df3096f/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-joey/red-eyes-black-dragon-sdj-001",
    "title": "Red-Eyes Black Dragon SDJ-001 Prices",
    "set": "YuGiOh Starter Deck: Joey",
@@ -46860,6 +47158,7 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
    "ygoprodeck": {
     "set_code": "SDJ-001",
     "set_price": 18.76,
@@ -46871,6 +47170,8 @@
      "coolstuffinc": 0.99
     }
    },
+   "img": "https://images.ygoprodeck.com/images/cards_small/74677422.jpg",
+   "img_lg": "https://images.ygoprodeck.com/images/cards_small/74677422.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -46888,19 +47189,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.7,
+     "pct": -16.8,
      "now": 8.31,
-     "base": 8.65,
+     "base": 8.78,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.4,
+     "pct": 1.1,
      "now": 1212.19,
-     "base": 1195.14,
+     "base": 1199.42,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 119.51
+     "floor": 119.94
     }
    }
   },
@@ -46909,8 +47210,6 @@
    "name": "2002 Collector's Tin (sealed; generic tin page)",
    "path": "yugioh-2002-collector's-tin/sealed-tin",
    "note": "PriceCharting page is a generic 2002 sealed tin and doesn't identify the Joey tin. Confirm the tin before relying on this price.",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/umycdx3i4orntj4y/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/umycdx3i4orntj4y/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-2002-collector%27s-tin/sealed-tin",
    "title": "Sealed Tin  Prices",
    "set": "YuGiOh 2002 Collector's Tin",
@@ -46978,6 +47277,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/umycdx3i4orntj4y/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -47011,8 +47312,6 @@
    "name": "Victor Wembanyama 2023-24 Hoops Premium Stock Silver Prizm #108 RC",
    "path": "basketball-cards-2023-panini-hoops-premium-stock/victor-wembanyama-silver-prizm-108",
    "sport": "NBA",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/d52ux3rbqqb6657p/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/d52ux3rbqqb6657p/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-hoops-premium-stock/victor-wembanyama-silver-prizm-108",
    "title": "Victor Wembanyama [Silver Prizm] #108 Prices",
    "set": "2023 Panini Hoops Premium Stock",
@@ -47296,6 +47595,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/d52ux3rbqqb6657p/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -47313,11 +47614,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 13.4,
+     "pct": 11.4,
      "now": 65.44,
-     "base": 57.72,
+     "base": 58.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5.77
+     "floor": 5.88
     },
     "PSA 10": {
      "flag": "normal",
@@ -47334,8 +47635,6 @@
    "name": "Victor Wembanyama 2023-24 Mosaic Green #238 RC",
    "path": "basketball-cards-2023-panini-mosaic/victor-wembanyama-green-238",
    "sport": "NBA",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrlk4t32laaurkq3hu/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrlk4t32laaurkq3hu/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-mosaic/victor-wembanyama-green-238",
    "title": "Victor Wembanyama [Green] #238 Prices [Rookie]",
    "set": "2023 Panini Mosaic",
@@ -47673,6 +47972,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrlk4t32laaurkq3hu/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -47690,9 +47991,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 5.3,
+     "pct": 4.9,
      "now": 50.88,
-     "base": 48.33,
+     "base": 48.49,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -47711,8 +48012,6 @@
    "name": "Victor Wembanyama 2023-24 Select Concourse #87 RC",
    "path": "basketball-cards-2023-panini-select/victor-wembanyama-87",
    "sport": "NBA",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corrqxrxwzisxdpyzanv/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corrqxrxwzisxdpyzanv/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2023-panini-select/victor-wembanyama-87",
    "title": "Victor Wembanyama #87 Prices [Rookie]",
    "set": "2023 Panini Select",
@@ -48050,15 +48349,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corrqxrxwzisxdpyzanv/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 7.5,
-     "7d": 15.4,
+     "1d": 0.0,
+     "7d": 1.9,
      "30d": 22.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -10.7,
+     "1d": 0.0,
      "7d": 3.9,
      "30d": 14.0,
      "30d_src": "daily snapshots"
@@ -48067,9 +48368,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 8.5,
+     "pct": 7.9,
      "now": 18.24,
-     "base": 16.81,
+     "base": 16.91,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -48088,8 +48389,6 @@
    "name": "Victor Wembanyama 2023-24 Topps Chrome Roundball Royalty #RR-26 RC",
    "path": "basketball-cards-2023-topps-chrome-roundball-royalty/victor-wembanyama-rr-26",
    "sport": "NBA",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/corr3d7ef5d5gxl7auie/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/corr3d7ef5d5gxl7auie/1600.jpg",
    "url": "https://www.sportscardspro.com/game/basketball-cards-2023-topps-chrome-roundball-royalty/victor-wembanyama-rr-26",
    "title": "Victor Wembanyama #RR-26 Prices [Rookie]",
    "set": "2023 Topps Chrome Roundball Royalty",
@@ -48427,9 +48726,11 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/corr3d7ef5d5gxl7auie/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": 0.5,
+     "1d": 0.0,
      "7d": 1.7,
      "30d": 11.2,
      "30d_src": "daily snapshots"
@@ -48464,8 +48765,6 @@
    "cat": "pokemon",
    "name": "Charizard #4 (Base Set, 1st Edition)",
    "path": "pokemon-base-set/charizard-1st-edition-4",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/vsxpa45dsfhgzzrf/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/vsxpa45dsfhgzzrf/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/charizard-1st-edition-4",
    "title": "Charizard [1st Edition] #4 Prices",
    "set": "Pokemon Base Set",
@@ -48803,6 +49102,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/vsxpa45dsfhgzzrf/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -48820,19 +49121,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.2,
+     "pct": 2.9,
      "now": 4632.03,
-     "base": 4625.0,
+     "base": 4656.25,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 462.5
+     "floor": 465.62
     },
     "PSA 10": {
      "flag": "DROP_ALERT",
-     "pct": -89.2,
+     "pct": -86.6,
      "now": 60958.0,
-     "base": 343098.0,
+     "base": 453267.34,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 34309.8,
+     "floor": 45326.73,
      "day_jump": "confirmed"
     }
    }
@@ -48841,8 +49142,6 @@
    "cat": "pokemon",
    "name": "Blastoise #2 (Base Set, 1st Edition)",
    "path": "pokemon-base-set/blastoise-1st-edition-2",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/d6b3d8aa2831f1e34e9480af1358692508e1d3070050e728bda8d5edbca95f9e/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/d6b3d8aa2831f1e34e9480af1358692508e1d3070050e728bda8d5edbca95f9e/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/blastoise-1st-edition-2",
    "title": "Blastoise [1st Edition] #2 Prices",
    "set": "Pokemon Base Set",
@@ -49180,17 +49479,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/d6b3d8aa2831f1e34e9480af1358692508e1d3070050e728bda8d5edbca95f9e/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 11.5,
-     "30d": 51.5,
+     "30d": 41.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 54.4,
-     "30d": 25.0,
+     "30d": 40.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -49204,8 +49505,8 @@
      "floor": 91.49
     },
     "PSA 10": {
-     "flag": "SPIKE_ALERT",
-     "pct": 54.4,
+     "flag": "normal",
+     "pct": 25.0,
      "now": 17604.69,
      "base": 14087.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -49217,8 +49518,6 @@
    "cat": "pokemon",
    "name": "Venusaur #15 (Base Set, 1st Edition)",
    "path": "pokemon-base-set/venusaur-1st-edition-15",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/qcyg7xxwfqtqqkhj/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/qcyg7xxwfqtqqkhj/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15",
    "title": "Venusaur [1st Edition] #15 Prices",
    "set": "Pokemon Base Set",
@@ -49556,6 +49855,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/qcyg7xxwfqtqqkhj/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -49573,7 +49874,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -2.6,
+     "pct": 0.6,
      "now": 994.5,
      "base": 994.5,
      "basis": "median of our snapshots 8-37 days old",
@@ -49581,11 +49882,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.4,
+     "pct": -2.3,
      "now": 62499.99,
-     "base": 64691.21,
+     "base": 63960.81,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6469.12
+     "floor": 6396.08
     }
    }
   },
@@ -49593,8 +49894,6 @@
    "cat": "pokemon",
    "name": "Mewtwo #10 (Base Set, 1st Edition)",
    "path": "pokemon-base-set/mewtwo-1st-edition-10",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/03c624cc81ad08565897666463df4fa337def12262431f6e447924f3977b4856/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/03c624cc81ad08565897666463df4fa337def12262431f6e447924f3977b4856/1600.jpg",
    "url": "https://www.pricecharting.com/game/pokemon-base-set/mewtwo-1st-edition-10",
    "title": "Mewtwo [1st Edition] #10 Prices",
    "set": "Pokemon Base Set",
@@ -49932,11 +50231,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/03c624cc81ad08565897666463df4fa337def12262431f6e447924f3977b4856/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -30.0,
-     "30d": -25.4,
+     "30d": -27.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -49969,8 +50270,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon LOB-001 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/blue-eyes-white-dragon-1st-edition-lob-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ec1170f04e0b02ada3978417b4cfd7838ac257f24722c5c07344c28479fa23f1/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ec1170f04e0b02ada3978417b4cfd7838ac257f24722c5c07344c28479fa23f1/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/blue-eyes-white-dragon-1st-edition-lob-001",
    "title": "Blue-Eyes White Dragon [1st Edition] LOB-001 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -50308,6 +50607,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ec1170f04e0b02ada3978417b4cfd7838ac257f24722c5c07344c28479fa23f1/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -50335,9 +50636,9 @@
      "flag": "normal",
      "pct": 0.0,
      "now": 45000.0,
-     "base": 44999.27,
+     "base": 44999.45,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 4499.93
+     "floor": 4499.94
     }
    }
   },
@@ -50345,8 +50646,6 @@
    "cat": "yugioh",
    "name": "Right Leg of the Forbidden One LOB-120 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-1st-edition-lob-120",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/ed8eb27df120fd639d30d6b760669a128958ffe7a5869974a68147de1935b1db/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/ed8eb27df120fd639d30d6b760669a128958ffe7a5869974a68147de1935b1db/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/right-leg-of-the-forbidden-one-1st-edition-lob-120",
    "title": "Right Leg of the Forbidden One [1st Edition] LOB-120 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -50684,6 +50983,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/ed8eb27df120fd639d30d6b760669a128958ffe7a5869974a68147de1935b1db/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -50701,11 +51002,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.9,
+     "pct": -1.4,
      "now": 243.27,
-     "base": 241.0,
+     "base": 246.67,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.1
+     "floor": 24.67
     },
     "PSA 10": {
      "flag": "normal",
@@ -50721,8 +51022,6 @@
    "cat": "yugioh",
    "name": "Left Arm of the Forbidden One LOB-123 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/left-arm-of-the-forbidden-one-1st-edition-lob-123",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/7fae8e2eab3114d85e702e7df4d040ef9f256ff27b49019125367f1ee9f36c93/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/7fae8e2eab3114d85e702e7df4d040ef9f256ff27b49019125367f1ee9f36c93/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/left-arm-of-the-forbidden-one-1st-edition-lob-123",
    "title": "Left Arm of the Forbidden One [1st Edition] LOB-123 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -51060,11 +51359,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/7fae8e2eab3114d85e702e7df4d040ef9f256ff27b49019125367f1ee9f36c93/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -7.0,
-     "30d": 29.8,
+     "30d": 14.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -51097,8 +51398,6 @@
    "cat": "yugioh",
    "name": "Gaia the Fierce Knight LOB-006 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/gaia-the-fierce-knight-1st-edition-lob-006",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/5a342d621f8ee4862e06f2a4d282a1afc384dd7a478bd6093a06c8fb05bb72d9/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/5a342d621f8ee4862e06f2a4d282a1afc384dd7a478bd6093a06c8fb05bb72d9/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/gaia-the-fierce-knight-1st-edition-lob-006",
    "title": "Gaia The Fierce Knight [1st Edition] LOB-006 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -51436,6 +51735,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/5a342d621f8ee4862e06f2a4d282a1afc384dd7a478bd6093a06c8fb05bb72d9/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -51473,8 +51774,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon SDK-001 (1st Edition)",
    "path": "yugioh-starter-deck-kaiba/blue-eyes-white-dragon-1st-edition-sdk-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/e15914d3143868a99e3014bbedf8ab49e75007cae7e764983785e6ff64484e8d/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/e15914d3143868a99e3014bbedf8ab49e75007cae7e764983785e6ff64484e8d/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba/blue-eyes-white-dragon-1st-edition-sdk-001",
    "title": "Blue-Eyes White Dragon [1st Edition] SDK-001 Prices",
    "set": "YuGiOh Starter Deck: Kaiba",
@@ -51812,28 +52111,30 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/e15914d3143868a99e3014bbedf8ab49e75007cae7e764983785e6ff64484e8d/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -5.4,
-     "30d": 33.6,
+     "30d": 33.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": -0.4,
+     "30d": 15.3,
      "30d_src": "daily snapshots"
     }
    },
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 12.5,
+     "pct": 2.8,
      "now": 273.85,
-     "base": 243.35,
+     "base": 266.35,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.34
+     "floor": 26.64
     },
     "PSA 10": {
      "flag": "normal",
@@ -51849,8 +52150,6 @@
    "cat": "yugioh",
    "name": "Black Skull Dragon MRD-018 (1st Edition)",
    "path": "yugioh-metal-raiders/black-skull-dragon-1st-edition-mrd-018",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/927056fa32345799e9f3409c9f25edd8f4b8188a57e646556ef6890db3c9fa7c/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/927056fa32345799e9f3409c9f25edd8f4b8188a57e646556ef6890db3c9fa7c/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-metal-raiders/black-skull-dragon-1st-edition-mrd-018",
    "title": "Black Skull Dragon [1st Edition] MRD-018 Prices",
    "set": "YuGiOh Metal Raiders",
@@ -52188,6 +52487,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/927056fa32345799e9f3409c9f25edd8f4b8188a57e646556ef6890db3c9fa7c/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -52225,8 +52526,6 @@
    "cat": "yugioh",
    "name": "Jinzo PSV-000 (1st Edition)",
    "path": "yugioh-pharaoh's-servant/jinzo-1st-edition-psv-000",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/4b41a0124a9377c4342d5192fd81a2d0788beb9cf3dbda33872da3e3715a7829/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/4b41a0124a9377c4342d5192fd81a2d0788beb9cf3dbda33872da3e3715a7829/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-pharaoh%27s-servant/jinzo-1st-edition-psv-000",
    "title": "Jinzo [1st Edition] PSV-000 Prices",
    "set": "YuGiOh Pharaoh's Servant",
@@ -52564,11 +52863,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/4b41a0124a9377c4342d5192fd81a2d0788beb9cf3dbda33872da3e3715a7829/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": -0.4,
-     "30d": -20.9,
+     "30d": -29.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -52581,7 +52882,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -15.9,
+     "pct": 3.8,
      "now": 246.71,
      "base": 293.5,
      "basis": "median of our snapshots 8-37 days old",
@@ -52601,8 +52902,6 @@
    "cat": "yugioh",
    "name": "Monster Reborn LOB-118 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-1st-edition-lob-118",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/a1959f257d471cafe5bf8eff3c775454192d2e6bb84edf17bdf8223d282a97f2/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/a1959f257d471cafe5bf8eff3c775454192d2e6bb84edf17bdf8223d282a97f2/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/monster-reborn-1st-edition-lob-118",
    "title": "Monster Reborn [1st Edition] LOB-118 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -52940,6 +53239,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/a1959f257d471cafe5bf8eff3c775454192d2e6bb84edf17bdf8223d282a97f2/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -52977,8 +53278,6 @@
    "cat": "yugioh",
    "name": "Pot of Greed LOB-119 (1st Edition)",
    "path": "yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-1st-edition-lob-119",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/45595799107597919f61fd5aa12e6433090824aac5eb7186148e3e601679dc0a/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/45595799107597919f61fd5aa12e6433090824aac5eb7186148e3e601679dc0a/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-legend-of-blue-eyes-white-dragon/pot-of-greed-1st-edition-lob-119",
    "title": "Pot of Greed [1st Edition] LOB-119 Prices",
    "set": "YuGiOh Legend of Blue Eyes White Dragon",
@@ -53316,11 +53615,13 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/45595799107597919f61fd5aa12e6433090824aac5eb7186148e3e601679dc0a/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": 0.4,
+     "30d": -12.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
@@ -53353,8 +53654,6 @@
    "cat": "yugioh",
    "name": "Stardust Dragon Ghost Rare TDGS-EN040 (1st Edition)",
    "path": "yugioh-the-duelist-genesis/stardust-dragon-ghost-rare-1st-edition-tdgs-en040",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/1385c6db0f5b95c02121300bc55b7fca21c9e8772e32d35fa8ae4863f0a021d5/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/1385c6db0f5b95c02121300bc55b7fca21c9e8772e32d35fa8ae4863f0a021d5/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-the-duelist-genesis/stardust-dragon-ghost-rare-1st-edition-tdgs-en040",
    "title": "Stardust Dragon [Ghost Rare 1st Edition] TDGS-EN040 Prices",
    "set": "YuGiOh The Duelist Genesis",
@@ -53668,6 +53967,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/1385c6db0f5b95c02121300bc55b7fca21c9e8772e32d35fa8ae4863f0a021d5/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -53705,8 +54006,6 @@
    "cat": "yugioh",
    "name": "Ash Blossom & Joyous Spring MACR-EN036 (1st Edition)",
    "path": "yugioh-maximum-crisis/ash-blossom-&-joyous-spring-1st-edition-macr-en036",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/afda0ff47c966c322a17be535e3b416a0a6787fc7712b55e4e92e8b27af6c624/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/afda0ff47c966c322a17be535e3b416a0a6787fc7712b55e4e92e8b27af6c624/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-maximum-crisis/ash-blossom-&-joyous-spring-1st-edition-macr-en036",
    "title": "Ash Blossom & Joyous Spring [1st Edition] MACR-EN036 Prices",
    "set": "YuGiOh Maximum Crisis",
@@ -54044,6 +54343,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/afda0ff47c966c322a17be535e3b416a0a6787fc7712b55e4e92e8b27af6c624/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -54069,11 +54370,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 2.5,
+     "pct": 1.5,
      "now": 895.6,
-     "base": 873.63,
+     "base": 882.42,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 87.36
+     "floor": 88.24
     }
    }
   },
@@ -54081,8 +54382,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes White Dragon SKE-001 (1st Edition)",
    "path": "yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-1st-edition-ske-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/df638e71599a58146981c37d2b8ab555e69069e31029c2a1a9bbae717621a78c/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/df638e71599a58146981c37d2b8ab555e69069e31029c2a1a9bbae717621a78c/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-kaiba-evolution/blue-eyes-white-dragon-1st-edition-ske-001",
    "title": "Blue-Eyes White Dragon [1st Edition] SKE-001 Prices",
    "set": "YuGiOh Starter Deck: Kaiba Evolution",
@@ -54420,17 +54719,19 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/df638e71599a58146981c37d2b8ab555e69069e31029c2a1a9bbae717621a78c/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -1.1,
+     "1d": 0.0,
      "7d": -1.4,
-     "30d": 5.7,
+     "30d": -0.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
      "7d": 0.0,
-     "30d": 2.0,
+     "30d": 0.0,
      "30d_src": "daily snapshots"
     }
    },
@@ -54457,8 +54758,6 @@
    "cat": "yugioh",
    "name": "Blue-Eyes Toon Dragon SDP-020 (1st Edition)",
    "path": "yugioh-starter-deck-pegasus/blue-eyes-toon-dragon-1st-edition-sdp-020",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/fab33e32b6095f92c769d435179724a389e81b09d0326b0df1d6a02456203a52/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/fab33e32b6095f92c769d435179724a389e81b09d0326b0df1d6a02456203a52/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-pegasus/blue-eyes-toon-dragon-1st-edition-sdp-020",
    "title": "Blue-Eyes Toon Dragon [1st Edition] SDP-020 Prices",
    "set": "YuGiOh Starter Deck: Pegasus",
@@ -54796,15 +55095,17 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/fab33e32b6095f92c769d435179724a389e81b09d0326b0df1d6a02456203a52/240.jpg",
    "change": {
     "Ungraded": {
-     "1d": -7.4,
+     "1d": 0.0,
      "7d": -15.0,
      "30d": -7.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
-     "1d": -1.3,
+     "1d": 0.0,
      "7d": -1.1,
      "30d": -1.0,
      "30d_src": "daily snapshots"
@@ -54833,8 +55134,6 @@
    "cat": "yugioh",
    "name": "Red-Eyes B. Dragon SDJ-001 (1st Edition)",
    "path": "yugioh-starter-deck-joey/red-eyes-black-dragon-1st-edition-sdj-001",
-   "img": "https://storage.googleapis.com/images.pricecharting.com/0839256e6e52ac364e4f68f2316941475b7ca91f6bda87bcc286777fff6dcdcc/240.jpg",
-   "img_lg": "https://storage.googleapis.com/images.pricecharting.com/0839256e6e52ac364e4f68f2316941475b7ca91f6bda87bcc286777fff6dcdcc/1600.jpg",
    "url": "https://www.pricecharting.com/game/yugioh-starter-deck-joey/red-eyes-black-dragon-1st-edition-sdj-001",
    "title": "Red-Eyes Black Dragon  [1st Edition] SDJ-001 Prices",
    "set": "YuGiOh Starter Deck: Joey",
@@ -55172,6 +55471,8 @@
      ]
     ]
    },
+   "stale_since": "2026-12-28T21:33:08+00:00",
+   "img": "https://storage.googleapis.com/images.pricecharting.com/0839256e6e52ac364e4f68f2316941475b7ca91f6bda87bcc286777fff6dcdcc/240.jpg",
    "change": {
     "Ungraded": {
      "1d": 0.0,
@@ -55206,5 +55507,746 @@
    }
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "item": "Charizard #4 (Base Set, Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blastoise #2 (Base Set, Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Venusaur #15 (Base Set, Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mewtwo #10 (Base Set, Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Umbreon VMAX #215 (Evolving Skies)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Rayquaza VMAX #218 (Evolving Skies)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charizard ex #199 (151)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Giratina VSTAR GG69 (Crown Zenith)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Giratina V #186 (Lost Origin)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Lugia V #186 (Silver Tempest)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Gengar VMAX #271 (Fusion Strike)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charizard GX #SV49 (Hidden Fates)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Umbreon ex #161 (Prismatic Evolutions)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charizard ex #234 (Paldean Fates)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Pikachu ex #238 (Surging Sparks)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon LOB-001 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Dark Magician 1st Ed LOB-005",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Red-Eyes Black Dragon 1st Ed LOB-070",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Exodia the Forbidden One 1st Ed LOB-124",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Right Leg of the Forbidden One LOB-120 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Left Arm of the Forbidden One LOB-123 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Gaia the Fierce Knight LOB-006 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon SDK-001 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Summoned Skull 1st Ed MRD-003",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Black Skull Dragon MRD-018 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Relinquished 1st Ed MRL-029",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Dark Magician Girl 1st Ed MFC-000",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jinzo PSV-000 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Yata-Garasu 1st Ed LOD-000",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ash Blossom & Joyous Spring QCSR RA01-EN008",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Michael Jordan 1986 Fleer #57",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Larry Bird 1986 Fleer #9",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Magic Johnson 1986 Fleer #53",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Kobe Bryant 1996 Topps Chrome #138",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Kobe Bryant 1996 Topps #138",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Kobe Bryant 1997 Metal Universe #81",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "LeBron James 2003 Topps Chrome #111",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Stephen Curry 2009 Topps #321",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Giannis Antetokounmpo 2013 Prizm #290",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jayson Tatum 2017 Prizm #16",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Luka Doncic 2018 Prizm #280",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ja Morant 2019 Prizm #249",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Zion Williamson 2019 Prizm #248",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Anthony Edwards 2020 Prizm #258",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Victor Wembanyama 2023 Prizm #136",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jim Brown 1958 Topps #62",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Joe Montana 1981 Topps #216",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jerry Rice 1986 Topps #161",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Tom Brady 2000 Contenders Auto #144",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Aaron Rodgers 2005 Topps #431",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Patrick Mahomes 2017 Prizm #269",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Christian McCaffrey 2017 Prizm #249",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Josh Allen 2018 Prizm #205",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Lamar Jackson 2018 Prizm #212",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Kyler Murray 2019 Prizm #301",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Joe Burrow 2020 Prizm #307",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Justin Herbert 2020 Prizm #325",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ja'Marr Chase 2021 Prizm #337",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "C.J. Stroud 2023 Prizm #339",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jayden Daniels 2024 Prizm #347",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Caleb Williams 2024 Prizm #301",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Willie Mays 1951 Bowman #305",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mickey Mantle 1952 Topps #311",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Willie Mays 1952 Topps #261",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Hank Aaron 1954 Topps #128",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mark McGwire 1985 Topps #401",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ken Griffey Jr. 1989 Upper Deck #1",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Derek Jeter 1993 SP Foil #279",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mike Trout 2011 Topps Update #US175",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Aaron Judge 2017 Topps Update Rookie Debut #US99",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Shohei Ohtani 2018 Topps Update #US1",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Shohei Ohtani 2018 Topps Chrome Update #HMT1",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ronald Acuna Jr. 2018 Topps Update #US250",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Pete Alonso 2019 Topps Update #US47",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Julio Rodriguez 2022 Topps Update #US44",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Paul Skenes 2024 Topps Update #US100",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Lugia #9 (Neo Genesis)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charizard VMAX #SV107 (Shining Fates)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Team Rocket's Mewtwo ex #231 (Destined Rivals)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mega Charizard X ex #125 (Phantasmal Flames)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mega Charizard X ex #130 (Phantasmal Flames)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Monster Reborn LOB-118 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Pot of Greed LOB-119 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Dark Magician Ghost Rare GFTP-EN128",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Stardust Dragon Ghost Rare TDGS-EN040 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Winged Dragon of Ra Ghost Rare LED7-EN000",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ash Blossom & Joyous Spring MACR-EN036 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ghost Belle Starlight Rare 1st Ed DIFO-EN100",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Stardust Dragon Starlight Rare 1st Ed DAMA-EN100",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Maxx \"C\" CT09-EN012",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mulcharmy Fuwalos MP25-EN102",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Patrick Mahomes II 2017 Panini Donruss Optic #177",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Tom Brady 2000 Bowman Chrome #236",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jalen Hurts 2020 Panini Prizm #343",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Cam Ward 2025 Panini Prizm #352",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "LeBron James 2003 Topps #221",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Stephen Curry 2009 Topps Chrome #101",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Nikola Jokic 2015 Panini Prizm #335",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "LaMelo Ball 2020 Panini Prizm #278",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Cooper Flagg 2025 Topps Chrome #251",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Larry Bird / Julius Erving / Magic Johnson 1980 Topps #34/139/174 (panel) Bird / Erving / Magic panel",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mike Trout 2009 Bowman Chrome Draft Picks & Prospects #BDPP89 Autograph",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Shohei Ohtani 2018 Topps Chrome #150",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Juan Soto 2018 Topps Update #US300",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Aaron Judge 2017 Topps #287",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Vladimir Guerrero Jr. 2019 Topps Chrome #201",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Paul Skenes 2024 Topps Chrome Update #USC88",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jackson Holliday 2024 Topps Chrome Update #USC89",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Fernando Tatis Jr. 2018 Bowman Chrome Prospects #BCP-114",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Albert Pujols 2001 Bowman Chrome #340 Refractor Autograph",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mega Zygarde ex #124",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Venusaur ex #198",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ivysaur #167",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charmeleon #169",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charmander #168",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Zapdos ex #192",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mew ex #205",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Caterpie #172",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Dragonair #181",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Team Rocket's Meowth #203",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Team Rocket's Houndoom #191",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon SKE-001 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon LDS2-EN001",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes Toon Dragon SDP-020 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Red-Eyes B. Dragon SDJ-001 (Unlimited)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "2002 Collector's Tin (sealed; generic tin page)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Victor Wembanyama 2023-24 Hoops Premium Stock Silver Prizm #108 RC",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Victor Wembanyama 2023-24 Mosaic Green #238 RC",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Victor Wembanyama 2023-24 Select Concourse #87 RC",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Victor Wembanyama 2023-24 Topps Chrome Roundball Royalty #RR-26 RC",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Charizard #4 (Base Set, 1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blastoise #2 (Base Set, 1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Venusaur #15 (Base Set, 1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Mewtwo #10 (Base Set, 1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon LOB-001 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Right Leg of the Forbidden One LOB-120 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Left Arm of the Forbidden One LOB-123 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Gaia the Fierce Knight LOB-006 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon SDK-001 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Black Skull Dragon MRD-018 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Jinzo PSV-000 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Monster Reborn LOB-118 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Pot of Greed LOB-119 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Stardust Dragon Ghost Rare TDGS-EN040 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Ash Blossom & Joyous Spring MACR-EN036 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes White Dragon SKE-001 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Blue-Eyes Toon Dragon SDP-020 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "item": "Red-Eyes B. Dragon SDJ-001 (1st Edition)",
+   "source": "pricecharting",
+   "error": "HTTP Error 403: Forbidden"
+  }
+ ]
 }

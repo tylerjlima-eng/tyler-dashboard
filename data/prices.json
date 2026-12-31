@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:51:36+00:00",
+ "updated": "2026-12-31T18:59:58+00:00",
  "items": [
   {
    "cat": "pokemon",
@@ -345,27 +345,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.566Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 328.39,
-    "trend": 367.41,
-    "avg7": 295.69,
-    "avg30": 324.55,
-    "low": 60,
+    "trend": 399.38,
+    "avg7": 393.47,
+    "avg30": 348.12,
+    "low": 80,
     "suspect": false,
-    "avg7_vs_avg30_pct": -8.9
+    "avg7_vs_avg30_pct": 13.0
    },
    "img": "https://assets.tcgdex.net/en/base/base1/4/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/base/base1/4/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.0,
+     "7d": -6.2,
      "30d": -15.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.5,
+     "7d": 0.0,
      "30d": 1.1,
      "30d_src": "daily snapshots"
     }
@@ -1125,7 +1125,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.8,
+     "pct": -0.3,
      "now": 72.5,
      "base": 72.73,
      "basis": "median of our snapshots 8-37 days old",
@@ -1133,11 +1133,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -12.6,
+     "pct": -10.3,
      "now": 3269.16,
-     "base": 3684.94,
+     "base": 3645.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 368.49
+     "floor": 364.58
     }
    }
   },
@@ -1501,19 +1501,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 21.1,
+     "pct": 20.5,
      "now": 29.46,
-     "base": 24.34,
+     "base": 24.45,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.2,
+     "pct": -5.7,
      "now": 4373.41,
-     "base": 4780.0,
+     "base": 4640.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 478.0
+     "floor": 464.0
     }
    }
   },
@@ -1861,27 +1861,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.530Z",
+    "updated": "2026-12-31T12:12:59.197Z",
     "avg": 1916.73,
-    "trend": 1871.42,
-    "avg7": 1659.09,
-    "avg30": 1785.32,
+    "trend": 1855.01,
+    "avg7": 1782.5,
+    "avg30": 1817.28,
     "low": 500,
     "suspect": false,
-    "avg7_vs_avg30_pct": -7.1
+    "avg7_vs_avg30_pct": -1.9
    },
    "img": "https://assets.tcgdex.net/en/swsh/swsh7/215/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/swsh/swsh7/215/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 16.1,
+     "7d": 5.1,
      "30d": 22.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": -0.4,
      "30d": -1.8,
      "30d_src": "daily snapshots"
     }
@@ -1889,11 +1889,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 6.9,
+     "pct": 8.0,
      "now": 1800.0,
-     "base": 1683.46,
+     "base": 1666.73,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 168.35
+     "floor": 166.67
     },
     "PSA 10": {
      "flag": "normal",
@@ -2249,14 +2249,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.566Z",
+    "updated": "2026-12-31T12:12:59.197Z",
     "avg": 664.25,
-    "trend": 681.89,
-    "avg7": 664.25,
-    "avg30": 988.91,
+    "trend": 649.53,
+    "avg7": 625.5,
+    "avg30": 938.91,
     "low": 250,
     "suspect": false,
-    "avg7_vs_avg30_pct": -32.8
+    "avg7_vs_avg30_pct": -33.4
    },
    "img": "https://assets.tcgdex.net/en/swsh/swsh7/218/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/swsh/swsh7/218/high.webp",
@@ -2637,27 +2637,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.500Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 321.27,
-    "trend": 324.2,
-    "avg7": 384.33,
-    "avg30": 316.94,
-    "low": 198,
+    "trend": 321.49,
+    "avg7": 306.37,
+    "avg30": 316.57,
+    "low": 150,
     "suspect": false,
-    "avg7_vs_avg30_pct": 21.3
+    "avg7_vs_avg30_pct": -3.2
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/199/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/199/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 3.8,
+     "7d": 3.4,
      "30d": 3.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.1,
+     "7d": 2.5,
      "30d": 5.5,
      "30d_src": "daily snapshots"
     }
@@ -2665,11 +2665,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 4.5,
+     "pct": 4.2,
      "now": 290.87,
-     "base": 278.22,
+     "base": 279.11,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 27.82
+     "floor": 27.91
     },
     "PSA 10": {
      "flag": "normal",
@@ -3025,14 +3025,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.500Z",
+    "updated": "2026-12-31T12:12:59.197Z",
     "avg": 285.46,
-    "trend": 286.4,
-    "avg7": 285.66,
-    "avg30": 288.25,
+    "trend": 295.88,
+    "avg7": 282.37,
+    "avg30": 283.36,
     "low": 160,
     "suspect": false,
-    "avg7_vs_avg30_pct": -0.9
+    "avg7_vs_avg30_pct": -0.3
    },
    "img": "https://storage.googleapis.com/images.pricecharting.com/xgwrvccftvhnxlzx/240.jpg",
    "change": {
@@ -3060,11 +3060,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -1.5,
+     "pct": 0.1,
      "now": 437.5,
-     "base": 444.29,
+     "base": 437.1,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 44.43
+     "floor": 43.71
     }
    }
   },
@@ -3412,14 +3412,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.539Z",
+    "updated": "2026-12-31T12:12:59.184Z",
     "avg": 771.84,
-    "trend": 773.01,
-    "avg7": 756.65,
-    "avg30": 836.7,
-    "low": 300,
+    "trend": 784.36,
+    "avg7": 834.16,
+    "avg30": 853.59,
+    "low": 320,
     "suspect": false,
-    "avg7_vs_avg30_pct": -9.6
+    "avg7_vs_avg30_pct": -2.3
    },
    "img": "https://assets.tcgdex.net/en/swsh/swsh11/186/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/swsh/swsh11/186/high.webp",
@@ -3448,11 +3448,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.9,
+     "pct": 1.1,
      "now": 2724.5,
-     "base": 2700.28,
+     "base": 2693.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 270.03
+     "floor": 269.4
     }
    }
   },
@@ -3802,13 +3802,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 3.9,
+     "7d": -1.3,
      "30d": -1.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 7.4,
+     "7d": 7.0,
      "30d": 12.8,
      "30d_src": "daily snapshots"
     }
@@ -4176,27 +4176,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.539Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 770.24,
-    "trend": 755.09,
-    "avg7": 738.45,
-    "avg30": 702.91,
-    "low": 230,
+    "trend": 745.11,
+    "avg7": 714.82,
+    "avg30": 699.46,
+    "low": 178,
     "suspect": false,
-    "avg7_vs_avg30_pct": 5.1
+    "avg7_vs_avg30_pct": 2.2
    },
    "img": "https://assets.tcgdex.net/en/swsh/swsh8/271/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/swsh/swsh8/271/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -2.9,
+     "7d": 0.0,
      "30d": 7.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 1.2,
+     "7d": 1.6,
      "30d": 7.9,
      "30d_src": "daily snapshots"
     }
@@ -4212,11 +4212,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.4,
+     "pct": 1.8,
      "now": 2050.0,
-     "base": 1982.71,
+     "base": 2013.83,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 198.27
+     "floor": 201.38
     }
    }
   },
@@ -4566,13 +4566,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.4,
+     "7d": 14.9,
      "30d": -0.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -0.7,
+     "7d": -1.3,
      "30d": -0.9,
      "30d_src": "daily snapshots"
     }
@@ -4580,19 +4580,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 14.9,
+     "pct": -0.8,
      "now": 536.1,
-     "base": 541.81,
+     "base": 540.42,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 54.18
+     "floor": 54.04
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.2,
+     "pct": -3.0,
      "now": 1282.78,
-     "base": 1325.87,
+     "base": 1322.74,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 132.59
+     "floor": 132.27
     }
    }
   },
@@ -4940,27 +4940,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 1480.37,
-    "trend": 1679.55,
-    "avg7": 1313.12,
-    "avg30": 1417.24,
+    "trend": 1569.51,
+    "avg7": 809.86,
+    "avg30": 1417.7,
     "low": 680,
     "suspect": false,
-    "avg7_vs_avg30_pct": -7.3
+    "avg7_vs_avg30_pct": -42.9
    },
    "img": "https://assets.tcgdex.net/en/sv/sv08.5/161/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv08.5/161/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 2.7,
+     "7d": -4.9,
      "30d": -5.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.4,
+     "7d": 1.1,
      "30d": -2.8,
      "30d_src": "daily snapshots"
     }
@@ -5328,14 +5328,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
-    "avg": 229.55,
-    "trend": 276.08,
-    "avg7": 211.19,
-    "avg30": 238.06,
+    "updated": "2026-12-31T12:12:59.171Z",
+    "avg": 248.43,
+    "trend": 276.27,
+    "avg7": 272.78,
+    "avg30": 243.67,
     "low": 115.86,
     "suspect": false,
-    "avg7_vs_avg30_pct": -11.3
+    "avg7_vs_avg30_pct": 11.9
    },
    "img": "https://assets.tcgdex.net/en/sv/sv04.5/234/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv04.5/234/high.webp",
@@ -5356,7 +5356,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 4.9,
+     "pct": 3.5,
      "now": 223.45,
      "base": 215.92,
      "basis": "median of our snapshots 8-37 days old",
@@ -5716,14 +5716,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.538Z",
+    "updated": "2026-12-31T12:12:59.162Z",
     "avg": 239.2,
-    "trend": 217.22,
-    "avg7": 266.57,
-    "avg30": 232.02,
+    "trend": 253.85,
+    "avg7": 316.18,
+    "avg30": 238.39,
     "low": 145,
     "suspect": false,
-    "avg7_vs_avg30_pct": 14.9
+    "avg7_vs_avg30_pct": 32.6
    },
    "img": "https://assets.tcgdex.net/en/sv/sv08/238/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv08/238/high.webp",
@@ -6109,7 +6109,7 @@
     "set_price": 62.15,
     "all_printings_low": {
      "cardmarket": 0.02,
-     "tcgplayer": 0.15,
+     "tcgplayer": 0.16,
      "ebay": 5.95,
      "amazon": 3.9,
      "coolstuffinc": 0.99
@@ -6120,13 +6120,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 2.1,
+     "7d": 0.8,
      "30d": 38.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -9.6,
+     "7d": -10.0,
      "30d": -10.1,
      "30d_src": "daily snapshots"
     }
@@ -6888,7 +6888,7 @@
     "set_code": "LOB-070",
     "set_price": 39.69,
     "all_printings_low": {
-     "cardmarket": 0.15,
+     "cardmarket": 0.12,
      "tcgplayer": 0.27,
      "ebay": 2.99,
      "amazon": 2.69,
@@ -8434,17 +8434,17 @@
      "flag": "normal",
      "pct": -10.6,
      "now": 13.8,
-     "base": 15.35,
+     "base": 15.39,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -2.3,
+     "pct": -1.5,
      "now": 642.58,
-     "base": 657.7,
+     "base": 652.66,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 65.77
+     "floor": 65.27
     }
    }
   },
@@ -8794,13 +8794,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 44.6,
+     "7d": -16.3,
      "30d": 56.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.2,
+     "7d": -0.1,
      "30d": 9.1,
      "30d_src": "daily snapshots"
     }
@@ -9192,11 +9192,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -5.5,
+     "pct": -5.4,
      "now": 5500.0,
-     "base": 5820.82,
+     "base": 5811.62,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 582.08
+     "floor": 581.16
     }
    }
   },
@@ -10300,7 +10300,7 @@
     "set_code": "MFC-000",
     "set_price": 530.15,
     "all_printings_low": {
-     "cardmarket": 0.1,
+     "cardmarket": 0.11,
      "tcgplayer": 0.44,
      "ebay": 27.99,
      "amazon": 2.14,
@@ -10312,13 +10312,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.9,
+     "7d": 0.0,
      "30d": 8.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -0.0,
+     "7d": -0.1,
      "30d": -12.0,
      "30d_src": "daily snapshots"
     }
@@ -10326,11 +10326,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 3.2,
+     "pct": 3.1,
      "now": 807.38,
-     "base": 782.43,
+     "base": 782.8,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 78.24
+     "floor": 78.28
     },
     "PSA 10": {
      "flag": "normal",
@@ -11841,9 +11841,9 @@
      "flag": "SPIKE_WATCH",
      "pct": 28.7,
      "now": 329400.0,
-     "base": 291399.45,
+     "base": 287474.72,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 29139.95
+     "floor": 28747.47
     }
    }
   },
@@ -12208,11 +12208,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 4.0,
+     "pct": 2.0,
      "now": 78.0,
-     "base": 74.99,
+     "base": 76.45,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.5
+     "floor": 7.64
     },
     "PSA 10": {
      "flag": "normal",
@@ -12571,7 +12571,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -2.9,
+     "7d": -1.6,
      "30d": -5.9,
      "30d_src": "daily snapshots"
     },
@@ -13325,13 +13325,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 11.5,
+     "7d": 1.5,
      "30d": 9.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.1,
+     "7d": 0.2,
      "30d": -2.4,
      "30d_src": "daily snapshots"
     }
@@ -13339,11 +13339,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 12.1,
+     "pct": 11.5,
      "now": 112.71,
-     "base": 100.53,
+     "base": 101.05,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 10.05
+     "floor": 10.11
     },
     "PSA 10": {
      "flag": "normal",
@@ -13702,7 +13702,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -4.9,
+     "7d": -4.8,
      "30d": -5.5,
      "30d_src": "daily snapshots"
     },
@@ -14079,7 +14079,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -6.8,
+     "7d": -0.0,
      "30d": -6.2,
      "30d_src": "daily snapshots"
     },
@@ -14833,7 +14833,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -13.6,
+     "7d": -5.5,
      "30d": -11.3,
      "30d_src": "daily snapshots"
     },
@@ -15224,15 +15224,15 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 6.7,
+     "pct": 6.1,
      "now": 24.99,
-     "base": 23.42,
+     "base": 23.55,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 8.4,
+     "pct": 3.3,
      "now": 108.48,
      "base": 105.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -15587,13 +15587,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 2.7,
+     "7d": 7.0,
      "30d": -5.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.0,
+     "7d": 0.5,
      "30d": -6.8,
      "30d_src": "daily snapshots"
     }
@@ -15603,9 +15603,9 @@
      "flag": "normal",
      "pct": 7.0,
      "now": 66.77,
-     "base": 67.13,
+     "base": 66.88,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6.71
+     "floor": 6.69
     },
     "PSA 10": {
      "flag": "normal",
@@ -15964,13 +15964,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -38.4,
+     "7d": -9.7,
      "30d": -46.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.6,
+     "7d": 1.3,
      "30d": -2.2,
      "30d_src": "daily snapshots"
     }
@@ -15986,9 +15986,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.5,
+     "pct": 1.3,
      "now": 21.83,
-     "base": 21.5,
+     "base": 21.62,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -17095,13 +17095,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 3.7,
+     "7d": 1.0,
      "30d": 20.1,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 10.1,
+     "7d": 4.2,
      "30d": 10.9,
      "30d_src": "daily snapshots"
     }
@@ -17109,11 +17109,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 14.8,
+     "pct": 12.7,
      "now": 84.08,
-     "base": 73.25,
+     "base": 74.62,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 7.33
+     "floor": 7.46
     },
     "PSA 10": {
      "flag": "normal",
@@ -17487,19 +17487,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.1,
+     "pct": -5.1,
      "now": 418.89,
-     "base": 450.99,
+     "base": 441.43,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 45.1
+     "floor": 44.14
     },
     "PSA 10": {
      "flag": "SPIKE_WATCH",
-     "pct": 26.3,
+     "pct": 25.1,
      "now": 115242.0,
-     "base": 91238.85,
+     "base": 92083.13,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 9123.89
+     "floor": 9208.31
     }
    }
   },
@@ -17850,7 +17850,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -1.6,
+     "7d": 8.2,
      "30d": 2.1,
      "30d_src": "daily snapshots"
     },
@@ -17866,17 +17866,17 @@
      "flag": "normal",
      "pct": 8.2,
      "now": 103.49,
-     "base": 109.31,
+     "base": 108.38,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 10.93
+     "floor": 10.84
     },
     "PSA 10": {
      "flag": "normal",
      "pct": 2.4,
      "now": 55632.0,
-     "base": 54548.63,
+     "base": 54526.34,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5454.86
+     "floor": 5452.63
     }
    }
   },
@@ -18227,7 +18227,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -1.7,
+     "7d": 11.3,
      "30d": 28.3,
      "30d_src": "daily snapshots"
     },
@@ -18628,9 +18628,9 @@
      "flag": "normal",
      "pct": 0.0,
      "now": 298139.21,
-     "base": 298104.51,
+     "base": 298116.11,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 29810.45
+     "floor": 29811.61
     }
    }
   },
@@ -18995,7 +18995,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 8.8,
+     "pct": -10.4,
      "now": 18.5,
      "base": 20.65,
      "basis": "median of our snapshots 8-37 days old",
@@ -19358,7 +19358,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -18.8,
+     "7d": -18.2,
      "30d": -15.5,
      "30d_src": "daily snapshots"
     },
@@ -19372,11 +19372,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -19.6,
+     "pct": -18.9,
      "now": 600.0,
-     "base": 746.67,
+     "base": 740.23,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 74.67
+     "floor": 74.02
     },
     "PSA 10": {
      "flag": "normal",
@@ -19687,7 +19687,7 @@
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.2,
+     "7d": -0.4,
      "30d": 23.4,
      "30d_src": "daily snapshots"
     }
@@ -19695,9 +19695,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 12.9,
+     "pct": 12.1,
      "now": 48.56,
-     "base": 43.0,
+     "base": 43.33,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -20058,13 +20058,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 2.1,
+     "7d": 2.2,
      "30d": 9.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 3.3,
+     "7d": 0.0,
      "30d": -0.0,
      "30d_src": "daily snapshots"
     }
@@ -20449,19 +20449,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 10.9,
+     "pct": 13.2,
      "now": 24.08,
-     "base": 21.7,
+     "base": 21.28,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -2.4,
+     "pct": -1.4,
      "now": 246.5,
-     "base": 252.51,
+     "base": 250.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 25.25
+     "floor": 25.0
     }
    }
   },
@@ -20812,7 +20812,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -9.2,
+     "7d": 0.0,
      "30d": -27.2,
      "30d_src": "daily snapshots"
     },
@@ -20831,9 +20831,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -12.0,
+     "pct": -8.5,
      "now": 22.0,
-     "base": 25.0,
+     "base": 24.05,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -21186,13 +21186,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -0.4,
+     "7d": 5.2,
      "30d": -10.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -9.4,
+     "7d": 16.0,
      "30d": -8.7,
      "30d_src": "daily snapshots"
     }
@@ -21210,9 +21210,9 @@
      "flag": "normal",
      "pct": 16.0,
      "now": 151.82,
-     "base": 166.84,
+     "base": 167.39,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 16.68
+     "floor": 16.74
     }
    }
   },
@@ -21563,13 +21563,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -5.7,
+     "7d": 1.1,
      "30d": 3.9,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -2.5,
+     "7d": -2.6,
      "30d": 20.7,
      "30d_src": "daily snapshots"
     }
@@ -21577,17 +21577,17 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 3.0,
+     "pct": 2.7,
      "now": 5.65,
-     "base": 5.48,
+     "base": 5.5,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 14.6,
+     "pct": 13.4,
      "now": 55.0,
-     "base": 48.0,
+     "base": 48.5,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -21940,13 +21940,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 7.1,
+     "7d": 11.9,
      "30d": -11.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 6.9,
+     "7d": 0.0,
      "30d": 28.3,
      "30d_src": "daily snapshots"
     }
@@ -22691,13 +22691,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -16.1,
+     "7d": 14.9,
      "30d": -28.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -6.5,
+     "7d": -1.2,
      "30d": -3.7,
      "30d_src": "daily snapshots"
     }
@@ -22710,9 +22710,9 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -4.9,
+     "pct": -6.0,
      "now": 45.0,
-     "base": 47.31,
+     "base": 47.88,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     }
@@ -23079,9 +23079,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 27.3,
+     "pct": 24.0,
      "now": 10.27,
-     "base": 8.07,
+     "base": 8.28,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -23443,13 +23443,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 4.0,
+     "7d": 0.0,
      "30d": 9.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.0,
+     "7d": 0.0,
      "30d": 5.6,
      "30d_src": "daily snapshots"
     }
@@ -23821,13 +23821,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 5.0,
+     "7d": 0.0,
      "30d": -9.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": 0.0,
      "30d": -14.3,
      "30d_src": "daily snapshots"
     }
@@ -24221,11 +24221,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -7.3,
+     "pct": -7.2,
      "now": 517386.92,
-     "base": 557844.42,
+     "base": 557707.31,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 55784.44
+     "floor": 55770.73
     }
    }
   },
@@ -24577,13 +24577,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -3.7,
+     "7d": -0.0,
      "30d": -12.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -3.1,
+     "7d": -0.1,
      "30d": -28.1,
      "30d_src": "daily snapshots"
     }
@@ -24591,19 +24591,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -12.1,
+     "pct": -8.1,
      "now": 1977.94,
-     "base": 2251.16,
+     "base": 2152.83,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 225.12
+     "floor": 215.28
     },
     "PSA 10": {
      "flag": "normal",
      "pct": -12.0,
      "now": 455933.92,
-     "base": 517960.43,
+     "base": 517936.67,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 51796.04
+     "floor": 51793.67
     }
    }
   },
@@ -24968,9 +24968,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 6.1,
+     "pct": 5.7,
      "now": 12.52,
-     "base": 11.8,
+     "base": 11.85,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -25345,11 +25345,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.0,
+     "pct": -7.4,
      "now": 91.63,
-     "base": 98.56,
+     "base": 98.99,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 9.86
+     "floor": 9.9
     },
     "PSA 10": {
      "flag": "normal",
@@ -25722,11 +25722,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -5.1,
+     "pct": -2.6,
      "now": 117.5,
-     "base": 121.38,
+     "base": 120.62,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 12.14
+     "floor": 12.06
     },
     "PSA 10": {
      "flag": "normal",
@@ -26099,11 +26099,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.4,
+     "pct": -2.9,
      "now": 249.92,
-     "base": 261.53,
+     "base": 257.4,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 26.15
+     "floor": 25.74
     },
     "PSA 10": {
      "flag": "normal",
@@ -26476,19 +26476,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -16.0,
+     "pct": -15.7,
      "now": 20.26,
-     "base": 24.13,
+     "base": 24.04,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.6,
+     "pct": -6.1,
      "now": 180.0,
-     "base": 191.84,
+     "base": 191.68,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 19.18
+     "floor": 19.17
     }
    }
   },
@@ -26853,7 +26853,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -4.9,
+     "pct": -2.2,
      "now": 85.61,
      "base": 87.5,
      "basis": "median of our snapshots 8-37 days old",
@@ -26861,7 +26861,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.9,
+     "pct": -7.3,
      "now": 367.62,
      "base": 396.41,
      "basis": "median of our snapshots 8-37 days old",
@@ -27230,7 +27230,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 8.6,
+     "pct": 0.1,
      "now": 201.01,
      "base": 200.75,
      "basis": "median of our snapshots 8-37 days old",
@@ -27607,7 +27607,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 8.0,
+     "pct": -13.8,
      "now": 4.17,
      "base": 4.84,
      "basis": "median of our snapshots 8-37 days old",
@@ -28344,7 +28344,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -37.8,
+     "7d": -8.3,
      "30d": 23.0,
      "30d_src": "daily snapshots"
     },
@@ -28718,13 +28718,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -15.3,
+     "7d": 0.0,
      "30d": -40.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.0,
+     "7d": 5.9,
      "30d": 0.0,
      "30d_src": "daily snapshots"
     }
@@ -29089,14 +29089,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.539Z",
+    "updated": "2026-12-31T12:12:59.184Z",
     "avg": 315.32,
-    "trend": 340.96,
-    "avg7": 371.2,
-    "avg30": 317.45,
+    "trend": 329.58,
+    "avg7": 316.7,
+    "avg30": 299.84,
     "low": 45,
     "suspect": false,
-    "avg7_vs_avg30_pct": 16.9
+    "avg7_vs_avg30_pct": 5.6
    },
    "img": "https://assets.tcgdex.net/en/neo/neo1/9/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/neo/neo1/9/high.webp",
@@ -29117,11 +29117,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 24.5,
+     "pct": 21.6,
      "now": 430.23,
-     "base": 345.7,
+     "base": 353.7,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 34.57
+     "floor": 35.37
     },
     "PSA 10": {
      "flag": "normal",
@@ -29477,14 +29477,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.538Z",
+    "updated": "2026-12-31T12:12:59.175Z",
     "avg": 129.52,
-    "trend": 118.8,
-    "avg7": 131.92,
-    "avg30": 142.66,
-    "low": 75,
+    "trend": 111.3,
+    "avg7": 126.43,
+    "avg30": 142.54,
+    "low": 65,
     "suspect": false,
-    "avg7_vs_avg30_pct": -7.5
+    "avg7_vs_avg30_pct": -11.3
    },
    "img": "https://storage.googleapis.com/images.pricecharting.com/88e180870f682b6b3689617d8171200cb35af8f183a8bf68507f34c1c3d0862a/240.jpg",
    "change": {
@@ -29512,11 +29512,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.2,
+     "pct": 2.7,
      "now": 234.61,
-     "base": 227.38,
+     "base": 228.45,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 22.74
+     "floor": 22.84
     }
    }
   },
@@ -29864,27 +29864,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.546Z",
+    "updated": "2026-12-31T12:12:59.162Z",
     "avg": 451.13,
-    "trend": 435.23,
-    "avg7": 444.22,
-    "avg30": 448.85,
+    "trend": 439.21,
+    "avg7": 460.07,
+    "avg30": 452.99,
     "low": 300,
     "suspect": false,
-    "avg7_vs_avg30_pct": -1.0
+    "avg7_vs_avg30_pct": 1.6
    },
    "img": "https://assets.tcgdex.net/en/sv/sv10/231/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv10/231/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -1.0,
+     "7d": -2.3,
      "30d": 3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 2.7,
+     "7d": 2.8,
      "30d": 5.6,
      "30d_src": "daily snapshots"
     }
@@ -30248,27 +30248,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.539Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 531.15,
-    "trend": 658.07,
-    "avg7": 599.85,
-    "avg30": 526.25,
+    "trend": 673.33,
+    "avg7": 648.61,
+    "avg30": 544.96,
     "low": 299.99,
     "suspect": false,
-    "avg7_vs_avg30_pct": 14.0
+    "avg7_vs_avg30_pct": 19.0
    },
    "img": "https://assets.tcgdex.net/en/me/me02/125/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/me/me02/125/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -1.7,
+     "7d": -2.6,
      "30d": 3.6,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.3,
+     "7d": -2.9,
      "30d": 7.0,
      "30d_src": "daily snapshots"
     }
@@ -30276,11 +30276,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 1.5,
+     "pct": 1.2,
      "now": 530.3,
-     "base": 522.62,
+     "base": 524.24,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 52.26
+     "floor": 52.42
     },
     "PSA 10": {
      "flag": "normal",
@@ -30632,21 +30632,21 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.490Z",
+    "updated": "2026-12-31T12:12:59.175Z",
     "avg": 416.79,
-    "trend": 190.16,
-    "avg7": 211.77,
-    "avg30": 406.51,
+    "trend": 166.56,
+    "avg7": 205.93,
+    "avg30": 396.54,
     "low": 150,
     "suspect": false,
-    "avg7_vs_avg30_pct": -47.9
+    "avg7_vs_avg30_pct": -48.1
    },
    "img": "https://assets.tcgdex.net/en/me/me02/130/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/me/me02/130/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -3.8,
+     "7d": -4.3,
      "30d": -14.7,
      "30d_src": "daily snapshots"
     },
@@ -30660,11 +30660,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -6.0,
+     "pct": -5.9,
      "now": 174.94,
-     "base": 186.06,
+     "base": 185.87,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 18.61
+     "floor": 18.59
     },
     "PSA 10": {
      "flag": "normal",
@@ -31036,7 +31036,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 1.4,
+     "7d": 10.4,
      "30d": 0.9,
      "30d_src": "daily snapshots"
     },
@@ -31426,7 +31426,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 15.5,
+     "7d": 0.0,
      "30d": 21.8,
      "30d_src": "daily snapshots"
     },
@@ -31450,9 +31450,9 @@
      "flag": "normal",
      "pct": 0.4,
      "now": 209.15,
-     "base": 208.31,
+     "base": 208.38,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 20.83
+     "floor": 20.84
     }
    }
   },
@@ -32195,7 +32195,7 @@
     "set_price": 31.54,
     "all_printings_low": {
      "cardmarket": 0.85,
-     "tcgplayer": 0.65,
+     "tcgplayer": 0.64,
      "ebay": 355.0,
      "amazon": 2.49,
      "coolstuffinc": 0.99
@@ -32206,7 +32206,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 6.5,
+     "7d": 0.0,
      "30d": -2.2,
      "30d_src": "daily snapshots"
     },
@@ -32530,8 +32530,8 @@
     "set_code": "LED7-EN000",
     "set_price": 37.57,
     "all_printings_low": {
-     "cardmarket": 0.42,
-     "tcgplayer": 0.8,
+     "cardmarket": 0.45,
+     "tcgplayer": 0.84,
      "ebay": 1.33,
      "amazon": 3.59,
      "coolstuffinc": 1.99
@@ -32915,8 +32915,8 @@
     "set_code": "MACR-EN036",
     "set_price": 98.04,
     "all_printings_low": {
-     "cardmarket": 0.44,
-     "tcgplayer": 0.48,
+     "cardmarket": 0.43,
+     "tcgplayer": 0.46,
      "ebay": 11.95,
      "amazon": 28.99,
      "coolstuffinc": 4.99
@@ -33306,7 +33306,7 @@
     "set_price": 478.09,
     "all_printings_low": {
      "cardmarket": 0.1,
-     "tcgplayer": 0.48,
+     "tcgplayer": 0.46,
      "ebay": 2.9,
      "amazon": 5.9,
      "coolstuffinc": 1.49
@@ -33696,7 +33696,7 @@
     "set_price": 635.43,
     "all_printings_low": {
      "cardmarket": 0.85,
-     "tcgplayer": 0.65,
+     "tcgplayer": 0.64,
      "ebay": 355.0,
      "amazon": 2.49,
      "coolstuffinc": 0.99
@@ -33707,13 +33707,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -0.8,
+     "7d": 0.0,
      "30d": -3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 3.8,
+     "7d": 0.0,
      "30d": 2.5,
      "30d_src": "daily snapshots"
     }
@@ -33731,9 +33731,9 @@
      "flag": "normal",
      "pct": 3.2,
      "now": 577.36,
-     "base": 559.41,
+     "base": 559.21,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 55.94
+     "floor": 55.92
     }
    }
   },
@@ -34086,7 +34086,7 @@
     "set_price": 27.0,
     "all_printings_low": {
      "cardmarket": 1.62,
-     "tcgplayer": 4.42,
+     "tcgplayer": 4.61,
      "ebay": 7.5,
      "amazon": 69.99,
      "coolstuffinc": 13.99
@@ -34097,13 +34097,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -8.8,
+     "7d": 0.0,
      "30d": -2.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 4.5,
+     "7d": 0.0,
      "30d": 7.0,
      "30d_src": "daily snapshots"
     }
@@ -34475,8 +34475,8 @@
     "set_code": "MP25-EN102",
     "set_price": null,
     "all_printings_low": {
-     "cardmarket": 7.23,
-     "tcgplayer": 11.49
+     "cardmarket": 7.27,
+     "tcgplayer": 11.69
     }
    },
    "img": "https://images.ygoprodeck.com/images/cards_small/42141493.jpg",
@@ -34498,9 +34498,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -0.4,
+     "pct": -1.0,
      "now": 20.68,
-     "base": 20.77,
+     "base": 20.88,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -34508,9 +34508,9 @@
      "flag": "normal",
      "pct": 0.5,
      "now": 158.87,
-     "base": 158.03,
+     "base": 158.1,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 15.8
+     "floor": 15.81
     }
    }
   },
@@ -34861,13 +34861,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -6.8,
+     "7d": 0.0,
      "30d": -9.3,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.8,
+     "7d": -1.7,
      "30d": -3.8,
      "30d_src": "daily snapshots"
     }
@@ -34875,11 +34875,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -9.1,
+     "pct": -9.0,
      "now": 330.0,
-     "base": 363.07,
+     "base": 362.5,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 36.31
+     "floor": 36.25
     },
     "PSA 10": {
      "flag": "normal",
@@ -35238,7 +35238,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -2.5,
+     "7d": 0.0,
      "30d": -9.2,
      "30d_src": "daily snapshots"
     },
@@ -35252,19 +35252,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -7.0,
+     "pct": -4.8,
      "now": 2500.0,
-     "base": 2689.38,
+     "base": 2626.25,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 268.94
+     "floor": 262.62
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -6.1,
+     "pct": -5.9,
      "now": 20601.59,
-     "base": 21942.03,
+     "base": 21884.07,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 2194.2
+     "floor": 2188.41
     }
    }
   },
@@ -35615,13 +35615,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -7.4,
+     "7d": -6.6,
      "30d": -7.4,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.0,
+     "7d": 6.0,
      "30d": 7.4,
      "30d_src": "daily snapshots"
     }
@@ -35948,7 +35948,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 17.8,
+     "7d": 11.9,
      "30d": 17.8,
      "30d_src": "daily snapshots"
     },
@@ -35963,7 +35963,7 @@
     "Ungraded": {
      "flag": "below_price_floor",
      "now": 1.6,
-     "base": 1.42
+     "base": 1.43
     },
     "PSA 10": {
      "flag": "normal",
@@ -36322,7 +36322,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.6,
+     "7d": 0.4,
      "30d": -1.3,
      "30d_src": "daily snapshots"
     },
@@ -36721,11 +36721,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 0.2,
+     "pct": 0.0,
      "now": 60675.0,
-     "base": 60531.25,
+     "base": 60675.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6053.12
+     "floor": 6067.5
     }
    }
   },
@@ -37076,13 +37076,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.5,
+     "7d": -0.5,
      "30d": -1.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -0.2,
+     "7d": 0.0,
      "30d": -5.1,
      "30d_src": "daily snapshots"
     }
@@ -37833,9 +37833,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 11.0,
+     "pct": 8.9,
      "now": 20.75,
-     "base": 18.7,
+     "base": 19.05,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0,
      "day_jump": "pending confirmation"
@@ -38211,11 +38211,11 @@
    "signal": {
     "Ungraded": {
      "flag": "DROP_WATCH",
-     "pct": -28.4,
+     "pct": -27.5,
      "now": 447.48,
-     "base": 624.73,
+     "base": 616.82,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 62.47
+     "floor": 61.68
     },
     "PSA 10": {
      "flag": "normal",
@@ -39680,13 +39680,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -6.4,
+     "7d": -1.9,
      "30d": -3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -5.2,
+     "7d": 0.0,
      "30d": -0.2,
      "30d_src": "daily snapshots"
     }
@@ -39694,19 +39694,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -3.9,
+     "pct": -4.3,
      "now": 28.08,
-     "base": 29.22,
+     "base": 29.35,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -3.9,
+     "pct": -4.0,
      "now": 237.88,
-     "base": 247.5,
+     "base": 247.78,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 24.75
+     "floor": 24.78
     }
    }
   },
@@ -40057,13 +40057,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 20.0,
+     "7d": 0.0,
      "30d": 6.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": -0.9,
      "30d": 1.7,
      "30d_src": "daily snapshots"
     }
@@ -40776,13 +40776,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 23.2,
+     "7d": 0.0,
      "30d": 17.7,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": 0.0,
      "30d": 0.4,
      "30d_src": "daily snapshots"
     }
@@ -41752,14 +41752,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.582Z",
+    "updated": "2026-12-31T12:12:59.162Z",
     "avg": 84.77,
-    "trend": 78.21,
-    "avg7": 90.09,
-    "avg30": 94.02,
-    "low": 67.99,
+    "trend": 84.64,
+    "avg7": 93.53,
+    "avg30": 88.35,
+    "low": 67.98,
     "suspect": false,
-    "avg7_vs_avg30_pct": -4.2
+    "avg7_vs_avg30_pct": 5.9
    },
    "img": "https://assets.tcgdex.net/en/me/me03/124/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/me/me03/124/high.webp",
@@ -41780,7 +41780,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.2,
+     "pct": -0.0,
      "now": 84.98,
      "base": 85.0,
      "basis": "median of our snapshots 8-37 days old",
@@ -41788,7 +41788,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 16.1,
+     "pct": -15.1,
      "now": 625.0,
      "base": 735.84,
      "basis": "median of our snapshots 8-37 days old",
@@ -42140,14 +42140,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.506Z",
+    "updated": "2026-12-31T12:12:59.163Z",
     "avg": 103.58,
-    "trend": 104.99,
-    "avg7": 117.42,
-    "avg30": 104.46,
+    "trend": 102.89,
+    "avg7": 108.94,
+    "avg30": 103.94,
     "low": 65,
     "suspect": false,
-    "avg7_vs_avg30_pct": 12.4
+    "avg7_vs_avg30_pct": 4.8
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/198/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/198/high.webp",
@@ -42168,7 +42168,7 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 5.5,
+     "pct": 0.0,
      "now": 85.0,
      "base": 84.99,
      "basis": "median of our snapshots 8-37 days old",
@@ -42176,7 +42176,7 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 3.8,
+     "pct": 1.2,
      "now": 345.5,
      "base": 341.24,
      "basis": "median of our snapshots 8-37 days old",
@@ -42528,14 +42528,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.553Z",
+    "updated": "2026-12-31T12:12:59.163Z",
     "avg": 44,
-    "trend": 48.28,
-    "avg7": 42.36,
-    "avg30": 44.27,
+    "trend": 47.91,
+    "avg7": 43.82,
+    "avg30": 44.32,
     "low": 20,
     "suspect": false,
-    "avg7_vs_avg30_pct": -4.3
+    "avg7_vs_avg30_pct": -1.1
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/167/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/167/high.webp",
@@ -42558,7 +42558,7 @@
      "flag": "normal",
      "pct": 1.4,
      "now": 36.62,
-     "base": 36.1,
+     "base": 36.12,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -42916,14 +42916,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
+    "updated": "2026-12-31T12:12:59.180Z",
     "avg": 54.18,
-    "trend": 55.18,
-    "avg7": 54.19,
-    "avg30": 54.63,
+    "trend": 55.92,
+    "avg7": 56.84,
+    "avg30": 55.06,
     "low": 29.99,
     "suspect": false,
-    "avg7_vs_avg30_pct": -0.8
+    "avg7_vs_avg30_pct": 3.2
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/169/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/169/high.webp",
@@ -42936,7 +42936,7 @@
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.5,
+     "7d": -1.4,
      "30d": -4.2,
      "30d_src": "daily snapshots"
     }
@@ -42944,11 +42944,11 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 0.7,
+     "pct": 0.5,
      "now": 51.01,
-     "base": 50.68,
+     "base": 50.75,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 5.07
+     "floor": 5.08
     },
     "PSA 10": {
      "flag": "normal",
@@ -43304,14 +43304,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
+    "updated": "2026-12-31T12:12:59.175Z",
     "avg": 82.38,
-    "trend": 79,
-    "avg7": 78.88,
-    "avg30": 80.12,
+    "trend": 79.45,
+    "avg7": 81.81,
+    "avg30": 80.66,
     "low": 50,
     "suspect": false,
-    "avg7_vs_avg30_pct": -1.5
+    "avg7_vs_avg30_pct": 1.4
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/168/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/168/high.webp",
@@ -43692,21 +43692,21 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
+    "updated": "2026-12-31T12:12:59.162Z",
     "avg": 12.54,
-    "trend": 12.54,
-    "avg7": 13,
-    "avg30": 12.7,
+    "trend": 12.79,
+    "avg7": 13.84,
+    "avg30": 12.91,
     "low": 7.99,
     "suspect": false,
-    "avg7_vs_avg30_pct": 2.4
+    "avg7_vs_avg30_pct": 7.2
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/192/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/192/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.4,
+     "7d": 0.6,
      "30d": -3.9,
      "30d_src": "daily snapshots"
     },
@@ -43722,17 +43722,17 @@
      "flag": "normal",
      "pct": 0.6,
      "now": 10.04,
-     "base": 10.16,
+     "base": 10.0,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -0.9,
+     "pct": -0.6,
      "now": 86.5,
-     "base": 87.25,
+     "base": 87.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8.72
+     "floor": 8.7
     }
    }
   },
@@ -44080,14 +44080,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.553Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 20.62,
-    "trend": 26.1,
-    "avg7": 24.66,
-    "avg30": 18,
-    "low": 12,
+    "trend": 25.66,
+    "avg7": 26.68,
+    "avg30": 18.07,
+    "low": 14.95,
     "suspect": false,
-    "avg7_vs_avg30_pct": 37.0
+    "avg7_vs_avg30_pct": 47.6
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/205/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/205/high.webp",
@@ -44468,21 +44468,21 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.582Z",
+    "updated": "2026-12-31T12:12:59.155Z",
     "avg": 22.94,
-    "trend": 29.78,
-    "avg7": 29.84,
-    "avg30": 22.97,
+    "trend": 29.55,
+    "avg7": 23.1,
+    "avg30": 23.19,
     "low": 8,
     "suspect": false,
-    "avg7_vs_avg30_pct": 29.9
+    "avg7_vs_avg30_pct": -0.4
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/172/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/172/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 5.0,
+     "7d": -0.8,
      "30d": -3.8,
      "30d_src": "daily snapshots"
     },
@@ -44504,11 +44504,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -4.3,
+     "pct": -2.5,
      "now": 150.0,
-     "base": 156.66,
+     "base": 153.82,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 15.67
+     "floor": 15.38
     }
    }
   },
@@ -44856,27 +44856,27 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.566Z",
+    "updated": "2026-12-31T12:12:59.174Z",
     "avg": 43.2,
-    "trend": 45.78,
-    "avg7": 45.86,
-    "avg30": 43.57,
+    "trend": 45.66,
+    "avg7": 44.57,
+    "avg30": 43.44,
     "low": 15,
     "suspect": false,
-    "avg7_vs_avg30_pct": 5.3
+    "avg7_vs_avg30_pct": 2.6
    },
    "img": "https://assets.tcgdex.net/en/sv/sv03.5/181/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv03.5/181/high.webp",
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.1,
+     "7d": -2.2,
      "30d": -3.2,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -1.0,
+     "7d": -1.7,
      "30d": -5.5,
      "30d_src": "daily snapshots"
     }
@@ -45244,14 +45244,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.494Z",
+    "updated": "2026-12-31T12:12:59.197Z",
     "avg": 16.67,
-    "trend": 17.6,
-    "avg7": 16.36,
-    "avg30": 17.3,
-    "low": 6.5,
+    "trend": 17.69,
+    "avg7": 17.05,
+    "avg30": 17.31,
+    "low": 6.93,
     "suspect": false,
-    "avg7_vs_avg30_pct": -5.4
+    "avg7_vs_avg30_pct": -1.5
    },
    "img": "https://assets.tcgdex.net/en/sv/sv10/203/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv10/203/high.webp",
@@ -45280,11 +45280,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -4.2,
+     "pct": -3.7,
      "now": 177.73,
-     "base": 185.48,
+     "base": 184.62,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 18.55
+     "floor": 18.46
     }
    }
   },
@@ -45632,14 +45632,14 @@
    },
    "stale_since": "2026-12-28T21:33:08+00:00",
    "tcgdex_cardmarket": {
-    "updated": "2026-12-30T12:12:37.566Z",
+    "updated": "2026-12-31T12:12:59.175Z",
     "avg": 10.73,
-    "trend": 8.61,
-    "avg7": 9.81,
-    "avg30": 10.97,
+    "trend": 9.42,
+    "avg7": 9.8,
+    "avg30": 10.82,
     "low": 4.37,
     "suspect": false,
-    "avg7_vs_avg30_pct": -10.6
+    "avg7_vs_avg30_pct": -9.4
    },
    "img": "https://assets.tcgdex.net/en/sv/sv10/191/low.webp",
    "img_lg": "https://assets.tcgdex.net/en/sv/sv10/191/high.webp",
@@ -45670,7 +45670,7 @@
      "flag": "normal",
      "pct": -5.3,
      "now": 137.25,
-     "base": 145.0,
+     "base": 144.97,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 14.5
     }
@@ -46776,7 +46776,7 @@
     "set_code": "SDP-020",
     "set_price": 5.27,
     "all_printings_low": {
-     "cardmarket": 0.4,
+     "cardmarket": 0.44,
      "tcgplayer": 3.44,
      "ebay": 14.95,
      "amazon": 4.98,
@@ -47163,7 +47163,7 @@
     "set_code": "SDJ-001",
     "set_price": 18.76,
     "all_printings_low": {
-     "cardmarket": 0.15,
+     "cardmarket": 0.12,
      "tcgplayer": 0.27,
      "ebay": 2.99,
      "amazon": 2.69,
@@ -47175,7 +47175,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -6.7,
+     "7d": -16.8,
      "30d": -10.7,
      "30d_src": "daily snapshots"
     },
@@ -49107,13 +49107,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -35.0,
+     "7d": 2.9,
      "30d": -33.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -89.2,
+     "7d": -82.8,
      "30d": -82.2,
      "30d_src": "daily snapshots"
     }
@@ -49490,7 +49490,7 @@
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 54.4,
+     "7d": 0.0,
      "30d": 40.0,
      "30d_src": "daily snapshots"
     }
@@ -49498,11 +49498,11 @@
    "signal": {
     "Ungraded": {
      "flag": "SPIKE_WATCH",
-     "pct": 32.2,
+     "pct": 25.1,
      "now": 1282.74,
-     "base": 969.94,
+     "base": 1025.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 96.99
+     "floor": 102.5
     },
     "PSA 10": {
      "flag": "normal",
@@ -49860,7 +49860,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -2.6,
+     "7d": 0.6,
      "30d": -5.3,
      "30d_src": "daily snapshots"
     },
@@ -49882,11 +49882,11 @@
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": -2.3,
+     "pct": -1.7,
      "now": 62499.99,
-     "base": 63960.81,
+     "base": 63595.6,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 6396.08
+     "floor": 6359.56
     }
    }
   },
@@ -50236,13 +50236,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -30.0,
+     "7d": 0.0,
      "30d": -27.0,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 22.9,
+     "7d": 0.4,
      "30d": 22.9,
      "30d_src": "daily snapshots"
     }
@@ -52116,7 +52116,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -5.4,
+     "7d": 0.0,
      "30d": 33.8,
      "30d_src": "daily snapshots"
     },
@@ -52492,7 +52492,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 0.6,
+     "7d": 0.0,
      "30d": -36.3,
      "30d_src": "daily snapshots"
     },
@@ -52868,13 +52868,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -0.4,
+     "7d": 3.8,
      "30d": -29.5,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": -0.8,
+     "7d": -0.7,
      "30d": -15.3,
      "30d_src": "daily snapshots"
     }
@@ -53972,7 +53972,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": 7.2,
+     "7d": 0.0,
      "30d": 48.2,
      "30d_src": "daily snapshots"
     },
@@ -53986,19 +53986,19 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": 7.8,
+     "pct": 7.2,
      "now": 2037.5,
-     "base": 1889.22,
+     "base": 1900.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 188.92
+     "floor": 190.0
     },
     "PSA 10": {
      "flag": "normal",
-     "pct": 1.6,
+     "pct": 0.0,
      "now": 90300.0,
-     "base": 88856.2,
+     "base": 90300.0,
      "basis": "median of our snapshots 8-37 days old",
-     "floor": 8885.62
+     "floor": 9030.0
     }
    }
   },
@@ -54348,13 +54348,13 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -8.3,
+     "7d": 0.0,
      "30d": -15.8,
      "30d_src": "daily snapshots"
     },
     "PSA 10": {
      "1d": 0.0,
-     "7d": 0.5,
+     "7d": 0.0,
      "30d": 7.9,
      "30d_src": "daily snapshots"
     }
@@ -54724,7 +54724,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -1.4,
+     "7d": -1.1,
      "30d": -0.1,
      "30d_src": "daily snapshots"
     },
@@ -55114,9 +55114,9 @@
    "signal": {
     "Ungraded": {
      "flag": "normal",
-     "pct": -5.4,
+     "pct": -5.7,
      "now": 4.59,
-     "base": 4.85,
+     "base": 4.87,
      "basis": "median of our snapshots 8-37 days old",
      "floor": 5.0
     },
@@ -55476,7 +55476,7 @@
    "change": {
     "Ungraded": {
      "1d": 0.0,
-     "7d": -12.0,
+     "7d": -11.6,
      "30d": -26.1,
      "30d_src": "daily snapshots"
     },
